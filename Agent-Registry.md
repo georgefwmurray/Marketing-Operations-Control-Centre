@@ -2,6 +2,7 @@
 permalink: /mocc/
 redirect_from:
   - "/Agent-Registry.html"
+layout: default
 title: "Marketing Operations Control Centre | Six-Layer Operating Model"
 description: "The six-layer architecture and governance principles behind an AI-enabled marketing operations model."
 ---
