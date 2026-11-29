@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Insights | George Murray"
+title: "Marketing Operations & MarTech Insights"
 description: "Practical articles on marketing operations leadership, MarTech, multi-brand operating models and AI agent governance."
 permalink: /insights/
 ---
