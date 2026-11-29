@@ -53,5 +53,5 @@ description: "Selected campaign, sales and platform projects across marketing au
   <p class="eyebrow">A consistent approach</p>
   <h2>Understand the friction. Fix the system. Measure the result.</h2>
   <p>Across campaigns, platforms and operations, the focus is on connecting customer experience, commercial outcomes and the systems that make consistent delivery possible.</p>
-  <a class="text-link" href="/leadership/">Read about the leadership approach <span aria-hidden="true">↗</span></a>
+  <a class="text-link" href="/mocc/case-study/">Read the MOCC marketing operations transformation case study <span aria-hidden="true">↗</span></a><br><a class="text-link" href="/leadership/">Read about the leadership approach <span aria-hidden="true">↗</span></a>
 </section>
