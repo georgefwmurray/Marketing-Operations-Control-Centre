@@ -180,6 +180,14 @@
       <article class="detail-content detail-content--project">{{ content }}</article>
     {% else %}
       {{ content }}
+      {% if page.path contains 'articles/' %}
+      <section class="closing-panel author-profile-panel">
+        <p class="eyebrow">About the author</p>
+        <h2>George Murray</h2>
+        <p>Marketing Operations and MarTech leader working across commercial strategy, multi-brand operating models, CRM, automation and governed AI transformation.</p>
+        <p>Read more about my <a href="{{ '/about/' | relative_url }}">experience</a>, explore my <a href="{{ '/leadership/' | relative_url }}">leadership approach</a>, or connect via <a href="https://www.linkedin.com/in/georgefwmurray/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.</p>
+      </section>
+      {% endif %}
     {% endif %}
   </main>
   <footer class="site-footer">
