@@ -99,5 +99,5 @@ description: "George Murray’s approach to marketing operations leadership, com
   <p class="eyebrow">The leadership philosophy</p>
   <h2>Automate the toil. Elevate the team.</h2>
   <p>Technology should handle repeatable work and surface useful insight, while people focus on strategy, relationships and decisions that require judgement.</p>
-  <a class="text-link" href="/mocc/">Explore the Marketing Operations Control Centre <span aria-hidden="true">↗</span></a>
+  <a class="text-link" href="/mocc/case-study/">Read the MOCC transformation case study <span aria-hidden="true">↗</span></a><br><a class="text-link" href="/mocc/">Explore the Marketing Operations Control Centre <span aria-hidden="true">↗</span></a>
 </section>
