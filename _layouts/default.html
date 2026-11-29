@@ -8,6 +8,7 @@
   {% assign page_seo_image = '/assets/images/george-murray-social-card.png' | absolute_url %}
   <title>{{ page_seo_title | escape }} | {{ site.title | escape }}</title>
   <meta name="description" content="{{ page_seo_description | strip_html | normalize_whitespace | escape }}">
+  <meta name="author" content="George Murray">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <meta property="og:locale" content="en_GB">
   <meta property="og:type" content="{% if page.path contains 'articles/' or page.path == 'How-to-Build.md' %}article{% else %}website{% endif %}">
