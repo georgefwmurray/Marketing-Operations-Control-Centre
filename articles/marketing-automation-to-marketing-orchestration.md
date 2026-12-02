@@ -3,8 +3,8 @@ layout: default
 title: "Marketing Automation vs Orchestration | George Murray"
 description: "Automation speeds up tasks. Orchestration coordinates platforms, AI agents and people around outcomes. Why Marketing Operations owns that layer."
 permalink: /insights/marketing-automation-to-marketing-orchestration/
-publish_date: "2026-11-29"
-datePublished: "2026-11-29"
+publish_date: "2026-11-21"
+datePublished: "2026-11-21"
 last_modified_at: "2026-12-02"
 author: George Murray
 category: Marketing operations
@@ -39,7 +39,7 @@ faq:
 <p class="page-lead">Marketing automation makes individual tasks faster. Marketing orchestration coordinates platforms, AI agents and people around a shared business outcome. As marketing technology becomes more connected, Marketing Operations is the function best placed to design, govern and measure that coordination.</p>
 <div class="page-hero-identity"><img src="/assets/images/george-murray-profile.jpg?v=2" alt="George Murray" width="76" height="76" loading="eager" decoding="async"><span><strong>George Murray</strong><small>Marketing Operations &amp; MarTech · South Wales</small></span></div>
 <div class="hero-tags"><span>Marketing orchestration</span><span>AI agents</span><span>Marketing operations</span><span>MarTech</span></div>
-<p class="article-meta">George Murray · Marketing operations and AI orchestration</p>
+<p class="article-meta">Published 21 November 2026 · George Murray · Marketing Operations &amp; MarTech</p>
 </section>
 
 <section class="content-section prose" markdown="1">
