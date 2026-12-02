@@ -3,9 +3,10 @@ layout: default
 title: "Measuring AI Automation's Business Value | George Murray"
 description: "How to measure AI automation through cost reduction, released capacity, quality and operational control without overstating financial impact."
 permalink: /insights/measuring-the-business-value-of-ai-automation/
-publish_date: "2026-11-14"
-datePublished: "2026-11-14"
-dateModified: "2026-11-19"
+publish_date: "2026-10-31"
+datePublished: "2026-10-31"
+last_modified_at: "2026-12-02"
+dateModified: "2026-12-02"
 ---
 
 <section class="page-hero">
@@ -14,7 +15,7 @@ dateModified: "2026-11-19"
   <p class="page-lead">The value of automation is broader than time saved. A credible business case distinguishes direct cost reduction from released capacity, improved quality and better operational control.</p>
   <div class="page-hero-identity"><img src="/assets/images/george-murray-profile.jpg?v=2" alt="George Murray" width="76" height="76" loading="eager" decoding="async"><span><strong>George Murray</strong><small>Marketing Operations &amp; MarTech · South Wales</small></span></div>
   <div class="hero-tags"><span>AI automation</span><span>Commercial value</span><span>Marketing operations</span></div>
-  <p class="article-meta">George Murray · Marketing Operations and Technology · Published 16 November 2026 · Updated 19 November 2026</p>
+  <p class="article-meta">Published 31 October 2026 · George Murray · Marketing Operations &amp; MarTech</p>
 </section>
 
 <section class="content-section prose">
