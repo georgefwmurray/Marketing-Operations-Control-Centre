@@ -3,8 +3,9 @@ layout: default
 title: "From Marketing Operations Delivery to Strategic Ownership | George Murray"
 description: "How a marketing operations leader turns commercial priorities into direction, investment decisions and measurable performance."
 permalink: /insights/marketing-operations-strategic-ownership/
-publish_date: "2026-10-24"
-datePublished: "2026-10-24"
+publish_date: "2026-10-10"
+datePublished: "2026-10-10"
+last_modified_at: "2026-12-02"
 ---
 
 <section class="page-hero">
@@ -13,7 +14,7 @@ datePublished: "2026-10-24"
   <p class="page-lead">How a marketing operations leader turns commercial priorities into direction, investment decisions and measurable performance.</p>
   <div class="page-hero-identity"><img src="/assets/images/george-murray-profile.jpg?v=2" alt="George Murray" width="76" height="76" loading="eager" decoding="async"><span><strong>George Murray</strong><small>Marketing Operations &amp; MarTech · South Wales</small></span></div>
   <div class="hero-tags"><span>Strategic ownership</span><span>Commercial judgement</span><span>Marketing operations</span></div>
-  <p class="article-meta">George Murray · 15 November 2026</p>
+  <p class="article-meta">Published 10 October 2026 · George Murray · Marketing Operations &amp; MarTech</p>
 </section>
 
 <section class="content-section prose">
