@@ -3,8 +3,8 @@ layout: default
 title: "Human in the Loop in Marketing Operations | George Murray"
 description: "AI agents can prepare, check and recommend. People stay accountable. How to decide where human review belongs in marketing operations."
 permalink: /insights/human-in-the-loop-marketing-operations/
-publish_date: "2026-12-01"
-datePublished: "2026-12-01"
+publish_date: "2026-11-28"
+datePublished: "2026-11-28"
 last_modified_at: "2026-12-02"
 author: George Murray
 category: AI governance
@@ -39,7 +39,7 @@ faq:
 <p class="page-lead">Human in the loop means a person reviews or approves AI work at defined points before it has an effect. The aim is not to slow automation down. It is to put human judgement where it carries the most value, and to make review quick enough that people do it properly.</p>
 <div class="page-hero-identity"><img src="/assets/images/george-murray-profile.jpg?v=2" alt="George Murray" width="76" height="76" loading="eager" decoding="async"><span><strong>George Murray</strong><small>Marketing Operations &amp; MarTech · South Wales</small></span></div>
 <div class="hero-tags"><span>Human in the loop</span><span>AI governance</span><span>AI agents</span><span>Marketing operations</span></div>
-<p class="article-meta">George Murray · AI governance and marketing operations</p>
+<p class="article-meta">Published 28 November 2026 · George Murray · Marketing Operations &amp; MarTech</p>
 </section>
 
 <section class="content-section prose" markdown="1">
