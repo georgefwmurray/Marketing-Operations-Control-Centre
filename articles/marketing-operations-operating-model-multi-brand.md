@@ -3,8 +3,9 @@ layout: default
 title: "Building a Multi-Brand Marketing Operations Model | George Murray"
 description: "How I balance shared standards, brand flexibility, team capability and technology ownership across a multi-brand marketing organisation."
 permalink: /insights/multi-brand-marketing-operations-operating-model/
-publish_date: "2026-10-31"
-datePublished: "2026-10-31"
+publish_date: "2026-10-17"
+datePublished: "2026-10-17"
+last_modified_at: "2026-12-02"
 ---
 
 <section class="page-hero">
@@ -13,7 +14,7 @@ datePublished: "2026-10-31"
 <p class="page-lead">Multi-brand marketing operations needs more than shared software. It needs a clear view of what to standardise, where brands need flexibility and who owns each decision.</p>
   <div class="page-hero-identity"><img src="/assets/images/george-murray-profile.jpg?v=2" alt="George Murray" width="76" height="76" loading="eager" decoding="async"><span><strong>George Murray</strong><small>Marketing Operations &amp; MarTech · South Wales</small></span></div>
 <div class="hero-tags"><span>Multi-brand operations</span><span>MarTech</span><span>Team leadership</span></div>
-<p class="article-meta">George Murray · Marketing operations and operating models · 15 November 2026</p>
+<p class="article-meta">Published 17 October 2026 · George Murray · Marketing Operations &amp; MarTech</p>
 </section>
 
 <section class="content-section prose">
