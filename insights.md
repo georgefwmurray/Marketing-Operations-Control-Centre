@@ -1,25 +1,116 @@
 ---
 layout: default
-title: "Marketing Operations & MarTech Insights"
-description: "Practical articles on marketing operations leadership, MarTech, multi-brand operating models and AI agent governance."
+title: "Marketing Operations, MarTech & AI Insights | George Murray"
+description: "Perspectives on Marketing Operations leadership, operating-model design, MarTech strategy, commercial performance and responsible AI-enabled transformation."
 permalink: /insights/
 ---
 
 <section class="page-hero">
   <p class="eyebrow">Insights</p>
-  <h1>Notes on marketing operations and technology.</h1>
-  <p class="page-lead">Practical thinking drawn from work across marketing operations, CRM, automation, multi-brand environments and AI governance.</p>
+  <h1>Building better Marketing Operations.</h1>
+  <p class="page-lead">Perspectives on the leadership, operating models, technology and governance that help marketing teams work more effectively and deliver measurable business value.</p>
 </section>
+
 <section class="content-section">
-  <div class="section-heading"><p class="eyebrow">Featured case study</p><h2>Marketing Operations transformation in practice.</h2><p>The Marketing Operations Control Centre connects the themes explored across these articles: operating-model design, MarTech, AI governance and measurable business value.</p><p><a href="{{ '/mocc/case-study/' | relative_url }}">Read the MOCC leadership case study ↗</a></p></div>
+  <div class="section-heading">
+    <p class="eyebrow">Featured case study</p>
+    <h2>Marketing Operations transformation in practice.</h2>
+    <p>The Marketing Operations Control Centre brings these themes together: operating-model design, MarTech, AI governance and measurable business value. Explore how the ideas translate into a working operational model.</p>
+    <p><a href="{{ '/mocc/case-study/' | relative_url }}">Read the MOCC leadership case study ↗</a></p>
+  </div>
+</section>
+
+<section class="content-section">
+  <div class="section-heading">
+    <p class="eyebrow">Leadership &amp; operating models</p>
+    <h2>Designing the function and how it works.</h2>
+    <p>Building the strategic ownership, team capability, structures and shared ways of working that connect marketing activity to business priorities.</p>
+  </div>
   <div class="cards">
-    <article class="card"><p class="kicker">AI governance · Marketing operations</p><h2><a href="{{ '/insights/human-in-the-loop-marketing-operations/' | relative_url }}">Human in the Loop: Where People Belong in AI-Enabled Marketing Operations</a></h2><p class="article-meta">Published 21 November 2026</p><p>Where human judgement belongs in AI-enabled workflows, how to design effective review and why accountability stays with people.</p><p class="section-cta"><a href="{{ '/insights/human-in-the-loop-marketing-operations/' | relative_url }}">Read article ↗</a></p></article>
-    <article class="card"><p class="kicker">Marketing operations · AI orchestration</p><h2><a href="{{ '/insights/marketing-automation-to-marketing-orchestration/' | relative_url }}">From Marketing Automation to Marketing Orchestration</a></h2><p class="article-meta">Published 14 November 2026</p><p>Why the next evolution is coordinating platforms, AI capabilities and people around complete business processes.</p><p class="section-cta"><a href="{{ '/insights/marketing-automation-to-marketing-orchestration/' | relative_url }}">Read article ↗</a></p></article>
-    <article class="card"><p class="kicker">MarTech strategy · AI-enabled marketing</p><h2><a href="{{ '/insights/headless-marketing-interface-independent/' | relative_url }}">Headless Marketing: Why the Future of Martech May Be Interface-Independent</a></h2><p class="article-meta">Published 7 November 2026</p><p>How AI assistants, agents and connected platforms are changing the way marketing work gets done — and why architecture, governance and Marketing Operations matter.</p><p class="section-cta"><a href="{{ '/insights/headless-marketing-interface-independent/' | relative_url }}">Read article ↗</a></p></article>
-    <article class="card"><p class="kicker">Leadership · Marketing Operations</p><h2><a href="{{ '/insights/high-performing-marketing-operations-function/' | relative_url }}">What does a high-performing Marketing Operations function actually look like?</a></h2><p class="article-meta">Published 31 October 2026</p><p>Seven characteristics that distinguish a strategic Marketing Operations capability: commercial alignment, operating-model design, performance insight, MarTech strategy, team capability and accountable AI.</p><p class="section-cta"><a href="{{ '/insights/high-performing-marketing-operations-function/' | relative_url }}">Read article ↗</a></p></article>
-    <article class="card"><p class="kicker">AI automation · Commercial value</p><h2><a href="{{ '/insights/measuring-the-business-value-of-ai-automation/' | relative_url }}">AI automation: what does the business actually get back?</a></h2><p class="article-meta">Published 24 October 2026</p><p>Five measures for assessing automation value, distinguishing direct cost reduction, released capacity and provisional estimates.</p><p class="section-cta"><a href="{{ '/insights/measuring-the-business-value-of-ai-automation/' | relative_url }}">Read article ↗</a></p></article>
-    <article class="card"><p class="kicker">AI governance</p><h2><a href="{{ '/insights/governing-ai-agents-marketing-operations/' | relative_url }}">Governing AI agents in marketing operations</a></h2><p class="article-meta">Published 17 October 2026</p><p>Ownership, risk, human review and lifecycle governance for agents used in marketing workflows.</p><p class="section-cta"><a href="{{ '/insights/governing-ai-agents-marketing-operations/' | relative_url }}">Read article ↗</a></p></article>
-    <article class="card"><p class="kicker">Operating model</p><h2><a href="{{ '/insights/multi-brand-marketing-operations-operating-model/' | relative_url }}">Building a marketing operations model across multiple brands</a></h2><p class="article-meta">Published 10 October 2026</p><p>How to balance shared standards, brand flexibility, team capability and technology ownership.</p><p class="section-cta"><a href="{{ '/insights/multi-brand-marketing-operations-operating-model/' | relative_url }}">Read article ↗</a></p></article>
-    <article class="card"><p class="kicker">Leadership · Strategic ownership</p><h2><a href="{{ '/insights/marketing-operations-strategic-ownership/' | relative_url }}">From marketing operations delivery to strategic ownership</a></h2><p class="article-meta">Published 3 October 2026</p><p>How commercial priorities translate into direction, investment decisions, team accountability and measurable performance.</p><p class="section-cta"><a href="{{ '/insights/marketing-operations-strategic-ownership/' | relative_url }}">Read article ↗</a></p></article>
+    <article class="card">
+      <p class="kicker">Leadership · Marketing Operations</p>
+      <h2><a href="{{ '/insights/high-performing-marketing-operations-function/' | relative_url }}">What does a high-performing Marketing Operations function actually look like?</a></h2>
+      <p class="article-meta">Published 31 October 2026</p>
+      <p>Seven characteristics that distinguish a strategic Marketing Operations capability: commercial alignment, operating-model design, performance insight, MarTech strategy, team capability and accountable AI.</p>
+      <p class="section-cta"><a href="{{ '/insights/high-performing-marketing-operations-function/' | relative_url }}">Read article ↗</a></p>
+    </article>
+    <article class="card">
+      <p class="kicker">Operating model</p>
+      <h2><a href="{{ '/insights/multi-brand-marketing-operations-operating-model/' | relative_url }}">Building a marketing operations model across multiple brands</a></h2>
+      <p class="article-meta">Published 10 October 2026</p>
+      <p>How to balance shared standards, brand flexibility, team capability and technology ownership.</p>
+      <p class="section-cta"><a href="{{ '/insights/multi-brand-marketing-operations-operating-model/' | relative_url }}">Read article ↗</a></p>
+    </article>
+    <article class="card">
+      <p class="kicker">Leadership · Strategic ownership</p>
+      <h2><a href="{{ '/insights/marketing-operations-strategic-ownership/' | relative_url }}">From marketing operations delivery to strategic ownership</a></h2>
+      <p class="article-meta">Published 3 October 2026</p>
+      <p>How commercial priorities translate into direction, investment decisions, team accountability and measurable performance.</p>
+      <p class="section-cta"><a href="{{ '/insights/marketing-operations-strategic-ownership/' | relative_url }}">Read article ↗</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="content-section">
+  <div class="section-heading">
+    <p class="eyebrow">MarTech &amp; transformation</p>
+    <h2>Connecting technology to outcomes.</h2>
+    <p>Exploring the architecture, platforms and orchestration approaches that shape how modern marketing work gets done.</p>
+  </div>
+  <div class="cards">
+    <article class="card">
+      <p class="kicker">Marketing operations · AI orchestration</p>
+      <h2><a href="{{ '/insights/marketing-automation-to-marketing-orchestration/' | relative_url }}">From Marketing Automation to Marketing Orchestration</a></h2>
+      <p class="article-meta">Published 14 November 2026</p>
+      <p>Why the next evolution is coordinating platforms, AI capabilities and people around complete business processes.</p>
+      <p class="section-cta"><a href="{{ '/insights/marketing-automation-to-marketing-orchestration/' | relative_url }}">Read article ↗</a></p>
+    </article>
+    <article class="card">
+      <p class="kicker">MarTech strategy · AI-enabled marketing</p>
+      <h2><a href="{{ '/insights/headless-marketing-interface-independent/' | relative_url }}">Headless Marketing: Why the Future of Martech May Be Interface-Independent</a></h2>
+      <p class="article-meta">Published 7 November 2026</p>
+      <p>How AI assistants, agents and connected platforms are changing the way marketing work gets done — and why architecture, governance and Marketing Operations matter.</p>
+      <p class="section-cta"><a href="{{ '/insights/headless-marketing-interface-independent/' | relative_url }}">Read article ↗</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="content-section">
+  <div class="section-heading">
+    <p class="eyebrow">AI governance &amp; business value</p>
+    <h2>Applying AI with purpose and accountability.</h2>
+    <p>Practical thinking on where AI belongs in marketing operations, how to govern it responsibly and how to understand the value it creates.</p>
+  </div>
+  <div class="cards">
+    <article class="card">
+      <p class="kicker">AI governance · Marketing operations</p>
+      <h2><a href="{{ '/insights/human-in-the-loop-marketing-operations/' | relative_url }}">Human in the Loop: Where People Belong in AI-Enabled Marketing Operations</a></h2>
+      <p class="article-meta">Published 21 November 2026</p>
+      <p>Where human judgement belongs in AI-enabled workflows, how to design effective review and why accountability stays with people.</p>
+      <p class="section-cta"><a href="{{ '/insights/human-in-the-loop-marketing-operations/' | relative_url }}">Read article ↗</a></p>
+    </article>
+    <article class="card">
+      <p class="kicker">AI automation · Commercial value</p>
+      <h2><a href="{{ '/insights/measuring-the-business-value-of-ai-automation/' | relative_url }}">AI automation: what does the business actually get back?</a></h2>
+      <p class="article-meta">Published 24 October 2026</p>
+      <p>Five measures for assessing automation value, distinguishing direct cost reduction, released capacity and provisional estimates.</p>
+      <p class="section-cta"><a href="{{ '/insights/measuring-the-business-value-of-ai-automation/' | relative_url }}">Read article ↗</a></p>
+    </article>
+    <article class="card">
+      <p class="kicker">AI governance</p>
+      <h2><a href="{{ '/insights/governing-ai-agents-marketing-operations/' | relative_url }}">Governing AI agents in marketing operations</a></h2>
+      <p class="article-meta">Published 17 October 2026</p>
+      <p>Ownership, risk, human review and lifecycle governance for agents used in marketing workflows.</p>
+      <p class="section-cta"><a href="{{ '/insights/governing-ai-agents-marketing-operations/' | relative_url }}">Read article ↗</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="content-section">
+  <div class="section-heading">
+    <p class="eyebrow">Explore further</p>
+    <h2>From ideas to practical application.</h2>
+    <p>If you're interested in how Marketing Operations leadership, technology and AI governance come together in practice, explore the work behind the Marketing Operations Control Centre or learn more about my experience.</p>
+    <p><a href="{{ '/mocc/case-study/' | relative_url }}">Explore the MOCC case study ↗</a> &nbsp; <a href="{{ '/about/' | relative_url }}">About my work and experience ↗</a></p>
   </div>
 </section>
