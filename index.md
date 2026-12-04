@@ -5,9 +5,11 @@ description: "George Murray is a marketing operations and MarTech leader special
 ---
 
 <section class="hero">
-  <p class="eyebrow">Strategic leadership · MarTech · Digital operations</p>
-  <h1>Leading marketing operations, HubSpot and AI-enabled transformation.</h1>
-  <h2>Setting the strategy, teams and operating models that turn commercial priorities into measurable performance — across HubSpot, MarTech and AI agents.</h2>
+  <p class="eyebrow">Marketing Operations &amp; MarTech leadership · Five brands · AI-enabled transformation</p>
+  <h1>Leading multi-brand Marketing Operations and MarTech transformation.</h1>
+  <h2>Setting direction, shaping technology investment and building the operating models that improve commercial performance.</h2>
+  <p class="lead"><strong>Five brands supported · Day-one contact improved from 32% to 87% · 13% higher revenue from pricing-page optimisation.</strong></p>
+  <p class="small-note">Open to senior Marketing Operations and MarTech leadership roles across the UK · South Wales, Cardiff, Bristol and hybrid.</p>
   <p class="lead">I'm George Murray, a strategic marketing technology and digital operations leader. I shape priorities, guide technology investment and lead operational change across complex, multi-brand marketing environments.</p>
   <p class="lead">My work connects commercial planning, people leadership, MarTech strategy and AI-enabled transformation — making marketing more effective, scalable and accountable.</p>
   <div class="page-hero-identity">
@@ -29,7 +31,7 @@ description: "George Murray is a marketing operations and MarTech leader special
 <section class="section" id="leadership">
   <p class="eyebrow">Leadership</p>
   <div class="split">
-    <div><h2>Set direction. Align investment. Lead transformation.</h2></div>
+    <div><h2>Build the function. Improve the system. Deliver measurable change.</h2></div>
     <div class="prose">
       <p>I work with marketing leadership to translate commercial ambition into technology and operational priorities — shaping roadmaps, evaluating investment, challenging assumptions and leading delivery across teams and brands.</p>
       <p>My focus is building a marketing operation that can scale: the right platforms, clear accountability, trusted data, capable people and governance that supports confident decisions.</p>
@@ -57,11 +59,11 @@ description: "George Murray is a marketing operations and MarTech leader special
 <section class="section" id="operating-model">
   <p class="eyebrow">Operating model at a glance</p>
   <h2>Practical change with measurable commercial impact.</h2>
-  <div class="metrics" aria-label="Selected operating model measure">
-    <div class="metric"><strong>50%</strong><span>Reduction in external content spend</span></div>
-    <div class="metric"><strong>6 layers</strong><span>A connected model spanning control, production, data, intelligence, governance and knowledge</span></div>
+  <div class="metrics" aria-label="Operating model scale">
+    <div class="metric"><strong>5 brands</strong><span>Supported across EMEA and North America</span></div>
+    <div class="metric"><strong>6 layers</strong><span>A connected model spanning control, production, data, insight, governance and knowledge</span></div>
   </div>
-  <p class="small-note">The public case study shares the operating model and selected outcomes. Supporting financial calculations and detailed agent implementation information can be discussed with relevant employers.</p>
+  <p class="small-note">The public case study explains the operating model and selected outcomes. Detailed financial calculations and implementation evidence can be discussed with relevant employers.</p>
 </section>
 
 <section class="section" id="impact">
@@ -75,7 +77,7 @@ description: "George Murray is a marketing operations and MarTech leader special
       <li><strong>40% reduction</strong> in lead-to-sales handover time through CRM integration.</li>
     </ul>
   </div>
-  <p class="section-cta"><a href="/results/">See the results and supporting detail ↗</a></p>
+  <p class="section-cta"><a href="/projects/">See project outcomes and supporting detail ↗</a></p>
 </section>
 
 <section class="section" id="recognition">
@@ -84,8 +86,7 @@ description: "George Murray is a marketing operations and MarTech leader special
   <div class="cards">
     <article class="card"><p class="kicker">Global recognition · 2026</p><h3>HubSpot Admin Arena</h3><p>Global Finalist (Top 8) in the 2026 competition.</p></article>
     <article class="card"><p class="kicker">Professional learning</p><h3>13 HubSpot Academy certifications</h3><p>Formal learning across HubSpot administration, reporting, revenue operations, marketing and sales disciplines.</p></article>
-    <article class="card"><p class="kicker">Mentoring and AI</p><h3>HubSpot AI Mentor</h3><p>Selected by HubSpot as an AI Mentor, alongside the Veriforce AI Mentor role in 2026.</p></article>
-    <article class="card"><p class="kicker">Development · 2025</p><h3>Rising Star Mentorship</h3><p>Selected for the 2025 Rising Star Mentorship programme.</p></article>
+    <article class="card"><p class="kicker">Mentoring and AI · 2026</p><h3>HubSpot Agents in Action</h3><p>Selected by HubSpot as a mentor for its Agents in Action programme, alongside the Veriforce AI Mentor role.</p></article>
   </div>
   <p class="section-cta"><a href="{{ '/about/' | relative_url }}">See certifications, mentoring and career experience ↗</a></p>
 </section>
