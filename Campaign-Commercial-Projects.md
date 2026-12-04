@@ -3,8 +3,10 @@ permalink: /projects/
 redirect_from:
   - "/Campaign-Commercial-Projects.html"
 layout: default
-title: "Campaign & Commercial Projects: Marketing and Sales Results"
-description: "Selected campaign, sales and platform projects across marketing automation, CRM integration, customer experience and commercial growth."
+title: "Marketing Operations & Commercial Projects | George Murray"
+seo_title: "Marketing Operations & Commercial Projects | George Murray"
+description: "Selected Marketing Operations, MarTech and commercial projects across CRM, automation, customer experience and measurable growth."
+image: /assets/images/george-murray-social-card.png
 ---
 
 <div class="page-hero">
@@ -22,15 +24,15 @@ description: "Selected campaign, sales and platform projects across marketing au
   </div>
   <div class="featured-project-grid">
     <article class="featured-project"><span class="project-category">Sales operations · Veriforce · 2026</span><strong class="project-result">32% → 87%</strong><h3><a href="/projects/responseiq-telephony-integration/">Day-one contact rate</a></h3><p>Designed and built a four-platform instant callback and lead-routing workflow; PPC lead-to-sale conversion also rose from 36% to 44%.</p><a class="text-link" href="/projects/responseiq-telephony-integration/">Read project <span aria-hidden="true">↗</span></a></article>
-    <article class="featured-project"><span class="project-category">Lifecycle marketing · Veriforce · 2025</span><strong class="project-result">+17%</strong><h3><a href="/projects/abandoned-cart-recovery/">E-commerce revenue</a></h3><p>Abandoned-cart recovery automation delivered a year-on-year revenue uplift.</p><a class="text-link" href="/projects/abandoned-cart-recovery/">Read project <span aria-hidden="true">↗</span></a></article>
-    <article class="featured-project"><span class="project-category">Partner ecosystem · Veriforce · 2025</span><strong class="project-result">+12%</strong><h3><a href="/projects/kiflo-prm-integration/">Revenue year on year</a></h3><p>Partner relationship management integration improved visibility and execution across the partner journey.</p><a class="text-link" href="/projects/kiflo-prm-integration/">Read project <span aria-hidden="true">↗</span></a></article>
+    <article class="featured-project"><span class="project-category">Conversion optimisation · Veriforce · 2026</span><strong class="project-result">+13% revenue</strong><h3><a href="/projects/pricing-page-ux-test/">Pricing-page optimisation</a></h3><p>The test also generated 63% more completed lead submissions; the revenue result supported rollout across brands.</p><a class="text-link" href="/projects/pricing-page-ux-test/">Read project <span aria-hidden="true">↗</span></a></article>
+    <article class="featured-project"><span class="project-category">Account-based marketing · 2026</span><strong class="project-result">~£40k</strong><h3><a href="/projects/abm-strategy-automation/">New-account revenue</a></h3><p>One previously unengaged account converted within 12 weeks of a focused 15-account programme.</p><a class="text-link" href="/projects/abm-strategy-automation/">Read project <span aria-hidden="true">↗</span></a></article>
   </div>
 </section>
 
 <section class="content-section">
   <div class="section-heading">
     <p class="eyebrow">Project portfolio</p>
-    <h2>More work across the funnel</h2>
+    <h2>Further work across the funnel</h2>
     <p>Explore the individual case studies for the context, approach and delivery detail behind each result.</p>
   </div>
   <div class="project-grid">
@@ -40,7 +42,7 @@ description: "Selected campaign, sales and platform projects across marketing au
     <article class="project-card"><span class="project-category">Conversion optimisation · Veriforce · 2026</span><h3><a href="/projects/pricing-page-ux-test/">Pricing Page UX Test</a></h3><strong>+13% revenue</strong><p>The interactive pricing test also generated 63% more completed lead submissions; the revenue result supported rollout across brands.</p></article>
     <article class="project-card"><span class="project-category">Digital experience · 2026</span><h3><a href="/projects/rebrand-website-update/">Rebrand — Website Update</a></h3><strong>Four websites coordinated</strong><p>Managed asset mapping, page reviews, prioritisation and content updates to deliver a consistent brand refresh across four Veriforce websites. A delivery case study, not a claimed revenue uplift.</p></article>
     <article class="project-card"><span class="project-category">Customer growth · 2025</span><h3><a href="/projects/cross-sell-campaign/">Cross-Sell Campaign</a></h3><strong>1.6 vs 1.2 products per customer</strong><p>Targeted customers averaged 33% more products than an untargeted control group after a three-month, multi-channel programme.</p></article>
-    <article class="project-card"><span class="project-category">Acquisition · 2025</span><h3><a href="/projects/free-trial-software-integration/">Free Trial Software Integration</a></h3><strong>4% more leads</strong><p>Improved lead volume through an optimised self-serve trial sign-up.</p></article>
+    <article class="project-card"><span class="project-category">Acquisition · 2025 · Supporting measure</span><h3><a href="/projects/free-trial-software-integration/">Free Trial Software Integration</a></h3><strong>4% more leads</strong><p>A supporting acquisition result from an optimised self-serve trial sign-up.</p></article>
     <article class="project-card"><span class="project-category">Customer retention · 2025</span><h3><a href="/projects/win-back-campaign/">Win-Back Campaign</a></h3><strong>+6% conversion uplift</strong><p>Value-led email and social retargeting for former customers, measured against an untargeted control group.</p></article>
     <article class="project-card"><span class="project-category">Lead management · 2024</span><h3><a href="/projects/lead-scoring-model/">Lead Scoring Model</a></h3><strong>7% more MQL-to-SQL conversion</strong><p>Improved qualification and handover through a refined scoring model.</p></article>
     <article class="project-card"><span class="project-category">CRM integration · 2024</span><h3><a href="/projects/microsoft-dynamics-hubspot-integration/">Microsoft Dynamics ↔ HubSpot Integration</a></h3><strong>40% less handover time</strong><p>Reduced lead-to-sales handover time through CRM integration.</p></article>
