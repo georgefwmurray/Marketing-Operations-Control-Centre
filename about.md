@@ -118,7 +118,7 @@ permalink: /about/
   </div>
   <div class="actions">
     <a class="button primary" href="https://www.linkedin.com/in/georgefwmurray/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
-    <a class="button secondary" href="mailto:georgefwmurray@gmail.com">Email George ↗</a>
+    <a class="button secondary" href="mailto:george@georgemurray.co.uk">Email George ↗</a>
     <a class="button secondary" href="{{ '/assets/files/George-Murray-CV.pdf' | relative_url }}" download>Download CV ↓</a>
   </div>
 </section>
