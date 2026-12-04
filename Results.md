@@ -21,7 +21,6 @@ description: "The operational impact of a governed, AI-enabled marketing operati
     <p class="eyebrow">Commercial impact</p>
     <h2>A more effective content delivery model.</h2>
     <p>Reworked the balance between internal capability and external production, using clearer workflows and AI-assisted support to reduce reliance on recurring external content production while maintaining quality checks and human accountability.</p>
-    <p class="small-note">A percentage reduction is intentionally not presented here until its baseline, measurement period and scope can be stated alongside the figure.</p>
   </div>
 </section>
 
