@@ -3,7 +3,9 @@ permalink: /results/
 redirect_from:
   - "/Results.html"
 layout: default
-title: "Marketing Operations Results"
+title: "Marketing Operations Results | George Murray"
+seo_title: "Marketing Operations Results | George Murray"
+image: /assets/images/george-murray-social-card.png
 description: "The operational impact of a governed, AI-enabled marketing operations model across five brands."
 ---
 
@@ -17,8 +19,9 @@ description: "The operational impact of a governed, AI-enabled marketing operati
 <section class="content-section">
   <div class="section-heading">
     <p class="eyebrow">Commercial impact</p>
-    <h2>External content spend cut by 50%.</h2>
-    <p>Reworked the balance between internal capability and external production, reducing recurring external content spend by half while maintaining a structured approach to quality and delivery.</p>
+    <h2>A more effective content delivery model.</h2>
+    <p>Reworked the balance between internal capability and external production, using clearer workflows and AI-assisted support to reduce reliance on recurring external content production while maintaining quality checks and human accountability.</p>
+    <p class="small-note">A percentage reduction is intentionally not presented here until its baseline, measurement period and scope can be stated alongside the figure.</p>
   </div>
 </section>
 
