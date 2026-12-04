@@ -3,8 +3,8 @@ layout: default
 title: "Governing AI Agents in Marketing Operations | George Murray"
 description: "How I approach AI governance in marketing operations through clear accountability, proportionate controls and human oversight."
 permalink: /insights/governing-ai-agents-marketing-operations/
-publish_date: "2026-10-24"
-datePublished: "2026-10-24"
+publish_date: "2026-10-17"
+datePublished: "2026-10-17"
 last_modified_at: "2026-12-02"
 ---
 
@@ -14,7 +14,7 @@ last_modified_at: "2026-12-02"
 <p class="page-lead">An agent is not production-ready simply because its workflow runs. It needs a clear purpose, accountable people, appropriate controls and a way to assess whether it is still doing the right job.</p>
   <div class="page-hero-identity"><img src="/assets/images/george-murray-profile.jpg?v=2" alt="George Murray" width="76" height="76" loading="eager" decoding="async"><span><strong>George Murray</strong><small>Marketing Operations &amp; MarTech · South Wales</small></span></div>
 <div class="hero-tags"><span>AI governance</span><span>Marketing operations</span><span>Human oversight</span></div>
-<p class="article-meta">Published 24 October 2026 · George Murray · Marketing Operations &amp; MarTech</p>
+<p class="article-meta">Published 17 October 2026 · George Murray · Marketing Operations &amp; MarTech</p>
 </section>
 
 <section class="content-section prose">
