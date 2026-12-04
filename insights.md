@@ -35,6 +35,13 @@ permalink: /insights/
       <p class="section-cta"><a href="{{ '/insights/high-performing-marketing-operations-function/' | relative_url }}">Read article ↗</a></p>
     </article>
     <article class="card">
+      <p class="kicker">Leadership · Team design</p>
+      <h2><a href="{{ '/insights/designing-marketing-operations-function/' | relative_url }}">Designing a Marketing Operations Function: Structure, Accountability and Capability</a></h2>
+      <p class="article-meta">Published 5 December 2026</p>
+      <p>How to design a Marketing Operations function around business priorities, clear accountability, the right capabilities and an effective operating model.</p>
+      <p class="section-cta"><a href="{{ '/insights/designing-marketing-operations-function/' | relative_url }}">Read article ↗</a></p>
+    </article>
+    <article class="card">
       <p class="kicker">Operating model</p>
       <h2><a href="{{ '/insights/multi-brand-marketing-operations-operating-model/' | relative_url }}">Building a marketing operations model across multiple brands</a></h2>
       <p class="article-meta">Published 10 October 2026</p>
