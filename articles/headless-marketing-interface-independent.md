@@ -3,8 +3,8 @@ layout: default
 title: "Headless Marketing: The Future of Martech | George Murray"
 description: "How AI assistants, agents and connected platforms are changing marketing work — and why architecture, governance and Marketing Operations matter."
 permalink: /insights/headless-marketing-interface-independent/
-publish_date: "2026-11-14"
-datePublished: "2026-11-14"
+publish_date: "2026-11-07"
+datePublished: "2026-11-07"
 last_modified_at: "2026-12-02"
 ---
 
@@ -14,7 +14,7 @@ last_modified_at: "2026-12-02"
 <p class="page-lead">Marketing technology has traditionally been organised around platforms and the interfaces people use to operate them. AI assistants and agents are beginning to change that relationship. The next shift may be less about which platform marketers use and more about what their wider technology environment can do on their behalf.</p>
 <div class="page-hero-identity"><img src="/assets/images/george-murray-profile.jpg?v=2" alt="George Murray" width="76" height="76" loading="eager" decoding="async"><span><strong>George Murray</strong><small>Marketing Operations &amp; MarTech · South Wales</small></span></div>
 <div class="hero-tags"><span>Headless marketing</span><span>AI agents</span><span>MarTech</span><span>Marketing operations</span></div>
-<p class="article-meta">Published 14 November 2026 · George Murray · Marketing Operations &amp; MarTech</p>
+<p class="article-meta">Published 7 November 2026 · George Murray · Marketing Operations &amp; MarTech</p>
 </section>
 
 <section class="content-section prose">
