@@ -110,7 +110,7 @@ description: "George Murray is a marketing operations and MarTech leader special
     <div class="prose">
       <p>If you're building or changing a marketing operations or technology function, I'd be pleased to hear from you.</p>
       <div class="actions">
-        <a class="button primary" href="mailto:georgefwmurray@gmail.com">Email George ↗</a>
+        <a class="button primary" href="mailto:george@georgemurray.co.uk">Email George ↗</a>
         <a class="button secondary" href="https://www.linkedin.com/in/georgefwmurray/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
       </div>
     </div>
