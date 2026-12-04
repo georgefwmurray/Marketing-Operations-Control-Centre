@@ -3,8 +3,8 @@ layout: default
 title: "What Does a High-Performing Marketing Operations Function Actually Look Like? | George Murray"
 description: "What distinguishes high-performing Marketing Operations: commercial alignment, operating-model design, performance insight, MarTech strategy, team capability and accountable AI."
 permalink: /insights/high-performing-marketing-operations-function/
-publish_date: "2026-11-07"
-datePublished: "2026-11-07"
+publish_date: "2026-10-31"
+datePublished: "2026-10-31"
 dateModified: "2026-12-02"
 last_modified_at: "2026-12-02"
 ---
@@ -15,7 +15,7 @@ last_modified_at: "2026-12-02"
   <p class="page-lead">Marketing Operations is often associated with CRM administration, campaign execution and reporting. But its real value is much broader: connecting marketing strategy to the people, processes, data and technology needed to deliver measurable business results.</p>
   <div class="page-hero-identity"><img src="/assets/images/george-murray-profile.jpg?v=2" alt="George Murray" width="76" height="76" loading="eager" decoding="async"><span><strong>George Murray</strong><small>Marketing Operations &amp; MarTech · South Wales</small></span></div>
   <div class="hero-tags"><span>Marketing Operations</span><span>Operating model</span><span>Leadership</span></div>
-  <p class="article-meta">Published 7 November 2026 · George Murray · Marketing Operations &amp; MarTech</p>
+  <p class="article-meta">Published 31 October 2026 · George Murray · Marketing Operations &amp; MarTech</p>
 </section>
 
 <section class="content-section prose">
