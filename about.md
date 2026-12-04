@@ -8,7 +8,8 @@ permalink: /about/
 <section class="hero">
   <p class="eyebrow">Strategic marketing technology &amp; digital operations leadership</p>
   <h1>I shape the strategy, teams and technology behind high-performing marketing operations.</h1>
-  <p class="lead">I’m George Murray, a strategic marketing technology and digital operations leader based in South Wales. My work covers the people, platforms and processes behind marketing delivery — from CRM and automation to team structure, governance and business change.</p>
+  <p class="lead">I’m George Murray, a Marketing Operations and MarTech leader based in South Wales. I lead multi-brand operations, technology strategy and AI-enabled change, connecting commercial priorities with the people, platforms and processes that deliver them.</p>
+  <p class="small-note">Open to senior Marketing Operations and MarTech leadership roles across the UK, including Cardiff, Bristol and hybrid opportunities.</p>
   <div class="page-hero-identity">
     <img src="{{ '/assets/images/george-murray-profile.jpg?v=2' | relative_url }}" alt="George Murray" width="76" height="76" loading="eager" decoding="async">
     <span><strong>George Murray</strong><small>Marketing Operations &amp; MarTech · South Wales</small></span>
@@ -68,10 +69,10 @@ permalink: /about/
 <section class="section">
   <p class="eyebrow">Areas of responsibility</p>
   <div class="cards">
-    <article class="card"><p class="kicker">01 / Function</p><h3>Marketing operations</h3><p>Operating models, campaign delivery, workflow design, prioritisation, service standards, quality assurance and continuous improvement.</p></article>
-    <article class="card"><p class="kicker">02 / Platforms</p><h3>MarTech and CRM</h3><p>HubSpot ownership, CRM strategy, marketing automation, platform migration, integrations, lifecycle processes and data quality.</p></article>
-    <article class="card"><p class="kicker">03 / Change</p><h3>AI and automation</h3><p>Agent design, workflow automation, governance, human review, risk controls and adoption across marketing teams.</p></article>
-    <article class="card"><p class="kicker">04 / People</p><h3>Team leadership</h3><p>Developing capability, leading direct reports, working across functions and making ownership clear during change.</p></article>
+    <article class="card"><p class="kicker">01 / Organisation</p><h3>Function design and leadership</h3><p>Leading a four-person Digital Marketing Operations team, with three direct reports, supporting a 25-person marketing organisation across five brands.</p></article>
+    <article class="card"><p class="kicker">02 / Architecture</p><h3>Enterprise MarTech decisions</h3><p>Shaping CRM and marketing automation strategy, leading platform migration and integration, and maintaining reliable processes across regions.</p></article>
+    <article class="card"><p class="kicker">03 / Transformation</p><h3>AI governance and adoption</h3><p>Turning practical use cases into governed workflows with defined ownership, human review, quality controls and clear escalation.</p></article>
+    <article class="card"><p class="kicker">04 / Influence</p><h3>Cross-functional delivery</h3><p>Working with Marketing, Sales, IT and commercial stakeholders to prioritise change, resolve operational friction and connect delivery to business needs.</p></article>
   </div>
 </section>
 
@@ -92,7 +93,7 @@ permalink: /about/
   <div class="cards">
     <article class="card"><h3>HubSpot Academy</h3><p>13 certifications, including Super Admin Bootcamp, Reporting &amp; Analytics, Revenue Operations, Marketing Hub, Email Marketing, Content Marketing, Inbound Marketing, Inbound Sales and Sales Enablement.</p></article>
     <article class="card"><h3>Zapier</h3><p>Three certifications covering fundamentals, filters and paths, and webhooks.</p></article>
-    <article class="card"><h3>Industry and company recognition</h3><p>HubSpot Admin Arena 2026: Global Finalist (Top 8); selected by HubSpot as a mentor for its Agents in Action programme in 2026; Veriforce AI Mentor 2026; Rising Star Mentorship Programme 2025; Star of the Year 2024.</p><p><a href="https://www.linkedin.com/in/georgefwmurray/details/certifications/" target="_blank" rel="noopener noreferrer">View LinkedIn credentials ↗</a></p></article>
+    <article class="card"><h3>Industry and company recognition</h3><p>HubSpot Admin Arena 2026: Global Finalist (Top 8); selected by HubSpot as a mentor for its Agents in Action programme in 2026; Veriforce AI Mentor 2026; Star of the Year 2024.</p><p><a href="https://www.linkedin.com/in/georgefwmurray/details/certifications/" target="_blank" rel="noopener noreferrer">View LinkedIn credentials ↗</a></p></article>
   </div>
   <p class="small-note">Certification names and recognition are summarised from my CV. The full CV contains further detail.</p>
 </section>
