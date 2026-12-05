@@ -345,8 +345,8 @@ h3 { font-size:1.2rem; margin:0 0 .6rem; }
 .credential-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin:1.6rem 0 1rem; }
 .credential-card { display:grid; grid-template-columns:112px minmax(0,1fr); align-items:start; gap:1.2rem; padding:1.35rem; border:1px solid var(--line); border-radius:8px; background:rgba(255,255,255,.72); }
 .credential-card--featured { border-color:#b7cbc2; background:#edf2ee; }
-.credential-mark { display:flex; min-height:88px; align-items:center; justify-content:center; padding:.65rem; border-radius:6px; background:#fff; color:#176b67; text-align:center; font-family:"Manrope",sans-serif; font-size:.95rem; font-weight:800; line-height:1.05; letter-spacing:-.035em; }
-.credential-mark img { display:block; width:100%; max-width:100px; max-height:76px; object-fit:contain; }
+.credential-mark { display:flex; box-sizing:border-box; width:112px; height:88px; min-height:88px; align-items:center; justify-content:center; overflow:hidden; padding:.5rem; border-radius:6px; background:#fff; color:#176b67; text-align:center; font-family:"Manrope",sans-serif; font-size:.95rem; font-weight:800; line-height:1.05; letter-spacing:-.035em; }
+.credential-mark img { display:block !important; flex:0 1 auto; width:auto !important; height:auto !important; max-width:100% !important; max-height:58px !important; object-fit:contain !important; }
 .credential-mark--arena { color:#fff; background:#176b67; font-size:1.25rem; letter-spacing:-.06em; }
 .credential-mark--academy { color:#f26b38; border:1px solid #f2dfd5; font-size:.9rem; }
 .credential-mark--veriforce { color:#315d86; border:1px solid #d9e3ed; background:#f0f5fa; font-size:.74rem; letter-spacing:.025em; }
@@ -357,7 +357,7 @@ h3 { font-size:1.2rem; margin:0 0 .6rem; }
 .credential-card p { margin:0; color:var(--muted); font-size:.88rem; line-height:1.55; }
 .credential-footnote { margin:.9rem 0 0; color:var(--muted); font-size:.84rem; }
 @media(max-width:700px) { .credential-grid { grid-template-columns:1fr; } }
-@media(max-width:480px) { .credential-card { grid-template-columns:84px minmax(0,1fr); gap:.9rem; padding:1rem; } .credential-mark { min-height:76px; font-size:.82rem; } .credential-mark--arena { font-size:1.05rem; } }
+@media(max-width:480px) { .credential-card { grid-template-columns:84px minmax(0,1fr); gap:.9rem; padding:1rem; } .credential-mark { width:84px; height:76px; min-height:76px; font-size:.82rem; } .credential-mark img { max-width:100% !important; max-height:54px !important; } .credential-mark--arena { font-size:1.05rem; } }
 
 /* Standalone profile card beneath the HubSpot page closing panel. */
 .closing-profile {
