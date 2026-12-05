@@ -33,6 +33,7 @@ permalink: /about/
       <p>I work across marketing, commercial teams and technology. I set direction, make platform and process decisions, and lead the delivery needed to turn those decisions into day-to-day improvements.</p>
       <p>My current remit covers EMEA digital marketing operations for an international B2B SaaS business. I lead a four-person team, including three direct reports, oversee HubSpot operations across five brands and support a 25-person marketing organisation, working closely with senior marketing stakeholders.</p>
       <p>My interest in AI is practical. I look for work that can be made faster or more consistent, then put the right checks, ownership and escalation routes around it. The aim is better work and more capacity for the team, not automation for its own sake.</p>
+      <p>Alongside my broader leadership work, I maintain a dedicated <a href="{{ '/hubspot-south-wales/' | relative_url }}">HubSpot resource for businesses in South Wales</a>, covering local expertise and support.</p>
     </div>
   </div>
 </section>
