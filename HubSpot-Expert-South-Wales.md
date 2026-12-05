@@ -46,6 +46,17 @@ description: "Recognised HubSpot expertise grounded in real-world Marketing Oper
 </section>
 
 <section class="content-section">
+  <div class="section-heading"><p class="eyebrow">Selected outcomes</p><h2>HubSpot and operational improvements tied to measurable results.</h2><p>Examples from programmes where better processes, data and integrations improved the customer journey and commercial operation.</p></div>
+  <div class="featured-project-grid">
+    <article class="featured-project"><span class="project-category">Lead management</span><strong class="project-result">32% → 87%</strong><h3>Day-one contact rate</h3><p>Improved the proportion of leads contacted on day one through changes to lead handling and the supporting operational process.</p><a class="text-link" href="/projects/responseiq-telephony-integration/">Read the ResponseIQ case study →</a></article>
+    <article class="featured-project"><span class="project-category">CRM integration</span><strong class="project-result">40%</strong><h3>Less lead handover time</h3><p>Improved the marketing-to-sales handover through HubSpot and Microsoft Dynamics integration.</p><a class="text-link" href="/projects/microsoft-dynamics-hubspot-integration/">Read the integration case study →</a></article>
+    <article class="featured-project"><span class="project-category">Lifecycle performance</span><strong class="project-result">+7%</strong><h3>MQL-to-SQL conversion</h3><p>Improved lead qualification and scoring to help sales teams focus on better-qualified opportunities.</p><a class="text-link" href="/projects/lead-scoring-model/">Read the lead-scoring case study →</a></article>
+  </div>
+  <p class="section-cta"><a href="/projects/">Explore results and projects →</a></p>
+</section>
+
+
+<section class="content-section">
   <div class="section-heading"><p class="eyebrow">Credentials and recognition</p><h2>Platform knowledge recognised by the HubSpot community.</h2><p>Formal learning and industry recognition sit alongside hands-on platform ownership and team leadership.</p></div>
   <div class="credential-grid">
     <article class="credential-card credential-card--featured"><div class="credential-mark credential-mark--arena"><img src="/assets/images/admin-arena-logo.svg" alt="The Admin Arena logo" loading="lazy"></div><div><span class="credential-type">Global recognition · 2026</span><h3>HubSpot Admin Arena</h3><p>Global Top 8 finalist in the 2026 competition, recognising practical HubSpot administration knowledge and platform expertise.</p></div></article>
@@ -54,16 +65,6 @@ description: "Recognised HubSpot expertise grounded in real-world Marketing Oper
     <article class="credential-card"><div class="credential-mark credential-mark--veriforce"><img src="https://cdn.prod.website-files.com/66be00df0cf7a170e88dda3f/66e5201b8a1df228f472ca25_Footer%20Logo%20Option%202.png" alt="Supered logo" loading="lazy"></div><div><span class="credential-type">Industry feature</span><h3>Supered podcast guest and editorial feature</h3><p>Featured in Supered’s Becoming Admin interview, sharing a practical perspective on choosing between native HubSpot functionality, third-party apps and custom integrations. <a href="https://www.supered.io/blog/hubspot-custom-integration/" target="_blank" rel="noopener noreferrer">Read the Supered feature ↗</a></p></div></article>
   </div>
   <p class="credential-footnote">These recognitions complement practical responsibility for HubSpot across five brands and a wider marketing organisation.</p>
-</section>
-
-<section class="content-section">
-  <div class="section-heading"><p class="eyebrow">Selected outcomes</p><h2>HubSpot and operational improvements tied to measurable results.</h2><p>Examples from programmes where better processes, data and integrations improved the customer journey and commercial operation.</p></div>
-  <div class="featured-project-grid">
-    <article class="featured-project"><span class="project-category">Lead management</span><strong class="project-result">32% → 87%</strong><h3>Day-one contact rate</h3><p>Improved the proportion of leads contacted on day one through changes to lead handling and the supporting operational process.</p><a class="text-link" href="/projects/responseiq-telephony-integration/">Read the ResponseIQ case study →</a></article>
-    <article class="featured-project"><span class="project-category">CRM integration</span><strong class="project-result">40%</strong><h3>Less lead handover time</h3><p>Improved the marketing-to-sales handover through HubSpot and Microsoft Dynamics integration.</p><a class="text-link" href="/projects/microsoft-dynamics-hubspot-integration/">Read the integration case study →</a></article>
-    <article class="featured-project"><span class="project-category">Lifecycle performance</span><strong class="project-result">+7%</strong><h3>MQL-to-SQL conversion</h3><p>Improved lead qualification and scoring to help sales teams focus on better-qualified opportunities.</p><a class="text-link" href="/projects/lead-scoring-model/">Read the lead-scoring case study →</a></article>
-  </div>
-  <p class="section-cta"><a href="/projects/">Explore results and projects →</a></p>
 </section>
 
 <section class="content-section">
