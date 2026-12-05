@@ -2,25 +2,26 @@
 permalink: /projects/
 redirect_from:
   - "/Campaign-Commercial-Projects.html"
+  - "/results/"
 layout: default
-title: "Marketing Operations & Commercial Projects | George Murray"
-seo_title: "Marketing Operations & Commercial Projects | George Murray"
-description: "Selected Marketing Operations, MarTech and commercial projects across CRM, automation, customer experience and measurable growth."
+title: "Marketing Operations Results & Projects | George Murray"
+seo_title: "Marketing Operations Results & Projects | George Murray"
+description: "Commercial outcomes, operational impact and selected Marketing Operations, MarTech and CRM projects across multi-brand environments."
 image: /assets/images/george-murray-social-card.png
 ---
 
 <div class="page-hero">
-  <p class="eyebrow">Selected work · Campaigns, platforms and commercial growth</p>
-  <h1>Turning better systems into better outcomes.</h1>
-  <p class="page-lead">A selection of campaign, sales and platform projects across different businesses. The common thread is finding friction in the customer or commercial journey, then improving the process with data, technology and focused execution.</p>
-  <div class="hero-tags"><span>Lifecycle marketing</span><span>CRM and MarTech</span><span>Conversion optimisation</span></div>
+  <p class="eyebrow">Commercial outcomes · Marketing Operations · Selected projects</p>
+  <h1>Better operations. Better systems. Measurable outcomes.</h1>
+  <p class="page-lead">A combined view of commercial results, operational improvements and the projects behind them. Across multi-brand environments, I focus on finding friction in the customer or commercial journey, then improving the process with data, technology, clear ownership and focused execution.</p>
+  <div class="hero-tags"><span>Commercial impact</span><span>Marketing Operations</span><span>CRM and MarTech</span></div>
 </div>
 
 <section class="content-section">
   <div class="section-heading">
     <p class="eyebrow">Featured outcomes</p>
     <h2>Results at a glance</h2>
-    <p>Three examples where operational changes translated into a clear commercial or customer-facing result.</p>
+    <p>Selected examples where operational changes translated into a clear commercial or customer-facing result.</p>
   </div>
   <div class="featured-project-grid">
     <article class="featured-project"><span class="project-category">Sales operations · Veriforce · 2026</span><strong class="project-result">32% → 87%</strong><h3><a href="/projects/responseiq-telephony-integration/">Day-one contact rate</a></h3><p>Designed and built a four-platform instant callback and lead-routing workflow; PPC lead-to-sale conversion also rose from 36% to 44%.</p><a class="text-link" href="/projects/responseiq-telephony-integration/">Read project <span aria-hidden="true">↗</span></a></article>
@@ -51,10 +52,40 @@ image: /assets/images/george-murray-social-card.png
   </div>
 </section>
 
+
+<section class="content-section">
+  <div class="section-heading">
+    <p class="eyebrow">Operational impact</p>
+    <h2>Building a more effective marketing operation.</h2>
+    <p>Alongside individual campaigns and platform projects, I proposed and led the development of the Marketing Operations Control Centre for a B2B SaaS business across five brands. It connects quality assurance, production support, data operations, performance insight and governance into one operating model.</p>
+  </div>
+  <div class="outcome-grid">
+    <article class="outcome-card"><span class="outcome-number">01</span><h3>More capacity for higher-value work</h3><p>Repeatable preparation, quality checks and reporting are handled more consistently, giving specialists greater scope to focus on analysis, planning and improvement.</p></article>
+    <article class="outcome-card"><span class="outcome-number">02</span><h3>More consistent quality</h3><p>Common standards make campaign and website checks more repeatable, with issues surfaced before work reaches customers.</p></article>
+    <article class="outcome-card"><span class="outcome-number">03</span><h3>Stronger operational governance</h3><p>Clear business purpose, accountability, documentation and human oversight are built into the way automation is introduced and managed.</p></article>
+    <article class="outcome-card"><span class="outcome-number">04</span><h3>Better use of external support</h3><p>Internal capability and clearer processes reduced reliance on external content production without treating cost reduction as the only measure of success.</p></article>
+  </div>
+</section>
+
+<section class="content-section">
+  <div class="section-heading">
+    <p class="eyebrow">How value is assessed</p>
+    <h2>Separate cash impact from operational value.</h2>
+    <p>The approach distinguishes external spend reduction from capacity released, quality improvements and risk reduction. These benefits are not combined into a single savings figure: each should be assessed against its own evidence and baseline.</p>
+  </div>
+</section>
+
+<section class="content-section">
+  <div class="section-heading">
+    <p class="eyebrow">The wider lesson</p>
+    <h2>Measure what changes, not just what gets automated.</h2>
+    <p>The value of an operating model is not the number of automations it contains. It is whether the function becomes more effective: better work, clearer accountability, more useful insight and more time for people to focus on decisions that need judgement.</p>
+  </div>
+</section>
+
 <section class="closing-panel">
   <p class="eyebrow">A consistent approach</p>
   <h2>Understand the friction. Fix the system. Measure the result.</h2>
-  <p>Across campaigns, platforms and operations, the focus is on connecting customer experience, commercial outcomes and the systems that make consistent delivery possible.</p>
-  <a class="text-link" href="/results/">Explore the wider Marketing Operations results and operating-model impact <span aria-hidden="true">↗</span></a><br>
+  <p>Across campaigns, platforms and operations, the focus is on connecting customer experience, commercial outcomes and the systems that make consistent delivery possible. The <a href="/mocc/case-study/">MOCC case study</a> explains the operating-model architecture in more detail.</p>
   <a class="text-link" href="/mocc/case-study/">Read the MOCC marketing operations transformation case study <span aria-hidden="true">↗</span></a><br><a class="text-link" href="/leadership/">Read about the leadership approach <span aria-hidden="true">↗</span></a>
 </section>
