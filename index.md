@@ -54,7 +54,7 @@ description: "George Murray is a marketing operations and MarTech leader special
     <article class="card"><p class="kicker">Platform transformation</p><h3>Enterprise MarTech and CRM</h3><p>HubSpot platform ownership across five brands, including a migration from Salesforce Marketing Cloud and Pardot and support for teams across EMEA and North America.</p><p class="section-cta"><a href="/leadership/">Leadership experience ↗</a></p></article>
     <article class="card"><p class="kicker">Commercial performance</p><h3>Lifecycle and revenue programmes</h3><p>Work across lead management, partner integrations, customer journeys and conversion, including an increase in day-one contact rate from 32% to 87%.</p><p class="section-cta"><a href="/projects/">View selected projects ↗</a></p></article>
   </div>
-  <p class="section-cta"><a href="{{ '/projects/' | relative_url }}">Explore the project portfolio and case studies ↗</a></p>
+  <p class="section-cta"><a href="{{ '/projects/' | relative_url }}">Explore results and projects ↗</a></p>
 </section>
 
 <section class="section" id="operating-model">
@@ -78,7 +78,7 @@ description: "George Murray is a marketing operations and MarTech leader special
       <li><strong>40% reduction</strong> in lead-to-sales handover time through CRM integration.</li>
     </ul>
   </div>
-  <p class="section-cta"><a href="/projects/">See project outcomes and supporting detail ↗</a></p>
+  <p class="section-cta"><a href="/projects/">See all results and projects ↗</a></p>
 </section>
 
 <section class="section" id="recognition">
