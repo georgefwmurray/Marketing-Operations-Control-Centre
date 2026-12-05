@@ -57,5 +57,6 @@ description: "The operational impact of a governed, AI-enabled marketing operati
   <p class="eyebrow">The operating model</p>
   <h2>Governance and capability that can scale.</h2>
   <p>The public case study explains the principles and architecture. Detailed implementation records and supporting measures are reserved for relevant employer conversations.</p>
+  <a class="text-link" href="/projects/">Explore the project portfolio and individual case studies <span aria-hidden="true">↗</span></a><br>
   <a class="text-link" href="/mocc/case-study/">Explore the six-layer operating model <span aria-hidden="true">↗</span></a>
 </section>
