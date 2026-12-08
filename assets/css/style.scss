@@ -414,3 +414,35 @@ h3 { font-size:1.2rem; margin:0 0 .6rem; }
   .about-contact-panel .actions { align-items:stretch; flex-direction:column; }
   .about-contact-panel .button { width:100%; }
 }
+
+
+/* Subtle section rhythm: alternate white and pale green to make long pages easier to scan. */
+.site-main > section.section:nth-of-type(even),
+.site-main > section.content-section:nth-of-type(even) {
+  background: #edf3ef;
+  border-top-color: #e1e9e4;
+  margin-left: -24px;
+  margin-right: -24px;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+.site-main > section.section,
+.site-main > section.content-section {
+  scroll-margin-top: 1.5rem;
+}
+.site-main > section.section:nth-of-type(even) .metric,
+.site-main > section.content-section:nth-of-type(even) .stat-card {
+  background: rgba(255,255,255,.78);
+}
+.site-main > section.section .metrics {
+  margin-top: 1.8rem;
+}
+@media (max-width: 420px) {
+  .site-main > section.section:nth-of-type(even),
+  .site-main > section.content-section:nth-of-type(even) {
+    margin-left: -16px;
+    margin-right: -16px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
