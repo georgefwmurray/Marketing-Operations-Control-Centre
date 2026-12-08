@@ -52,7 +52,7 @@ permalink: /about/
       <p class="career-dates">June 2024 – June 2026</p>
       <h3>CRM &amp; Marketing Automation Manager</h3>
       <p class="career-employer">Veriforce</p>
-      <p>Led CRM operations and strategy across three HubSpot instances and multiple brands. Played a leading role in the cross-continental migration from Salesforce Marketing Cloud and Pardot to HubSpot, and the HubSpot–Microsoft Dynamics integration.</p>
+      <p>Led CRM operations and strategy across three HubSpot instances and multiple brands. Played a leading role in the cross-continental migration from Salesforce Marketing Cloud and Pardot to HubSpot, and represented marketing in the HubSpot–Microsoft Dynamics integration, mapping properties and designing workflows with technical stakeholders.</p>
     </article>
     <article class="career-entry">
       <p class="career-dates">October 2018 – June 2024</p>
@@ -71,7 +71,7 @@ permalink: /about/
   <p class="eyebrow">Areas of responsibility</p>
   <div class="cards">
     <article class="card"><p class="kicker">01 / Organisation</p><h3>Function design and leadership</h3><p>Leading a four-person Digital Marketing Operations team, with three direct reports, supporting a 25-person marketing organisation across five brands.</p></article>
-    <article class="card"><p class="kicker">02 / Architecture</p><h3>Enterprise MarTech decisions</h3><p>Shaping CRM and marketing automation strategy, leading platform migration and integration, and maintaining reliable processes across regions.</p></article>
+    <article class="card"><p class="kicker">02 / Architecture</p><h3>MarTech integration and data design</h3><p>Shaping CRM and marketing automation strategy, translating marketing requirements into property mappings and workflow designs, and working with technical teams on connected platforms.</p></article>
     <article class="card"><p class="kicker">03 / Transformation</p><h3>AI governance and adoption</h3><p>Turning practical use cases into governed workflows with defined ownership, human review, quality controls and clear escalation.</p></article>
     <article class="card"><p class="kicker">04 / Influence</p><h3>Cross-functional delivery</h3><p>Working with Marketing, Sales, IT and commercial stakeholders to prioritise change, resolve operational friction and connect delivery to business needs.</p></article>
   </div>
@@ -81,7 +81,7 @@ permalink: /about/
   <p class="eyebrow">Selected work</p>
   <h2>Platform ownership and operational change at scale.</h2>
   <div class="prose">
-    <p>I have led marketing technology and operations across multi-brand environments, including HubSpot ownership across five brands and a migration from Salesforce Marketing Cloud and Pardot to HubSpot. The work supported teams across EMEA and North America.</p>
+    <p>I have led marketing technology and operations across multi-brand environments, including HubSpot ownership across five brands and a migration from Salesforce Marketing Cloud and Pardot to HubSpot. I have also represented marketing in CRM integration projects involving Salesforce and Microsoft Dynamics, mapping properties and designing workflows with technical stakeholders. The work supported teams across EMEA and North America.</p>
     <p>I proposed and led the development of the Marketing Operations Control Centre (MOCC), a six-layer operating model bringing together quality assurance, production, data, intelligence and governance for a B2B SaaS business across five brands.</p>
     <p>Other programmes have included lead management and sales handover, telephony and CRM integration, partner integrations and customer journey improvements.</p>
   </div>
