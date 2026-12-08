@@ -40,7 +40,7 @@ description: "George Murray is a marketing operations and MarTech leader special
   </div>
   <div class="cards">
     <article class="card"><p class="kicker">01 / Function</p><h3>Marketing operations</h3><p>Operating models, campaign delivery, workflow design, service standards, quality assurance and continuous improvement.</p></article>
-    <article class="card"><p class="kicker">02 / Platforms</p><h3>MarTech and CRM</h3><p>HubSpot ownership, platform migration, integrations, lifecycle processes, data quality and technology decisions.</p></article>
+    <article class="card"><p class="kicker">02 / Platforms</p><h3>MarTech and connected CRM</h3><p>HubSpot ownership and experience across Salesforce and Microsoft Dynamics projects, including marketing requirements, property mapping, workflow design and lifecycle processes.</p></article>
     <article class="card"><p class="kicker">03 / Transformation</p><h3>AI and automation</h3><p>Agent design, workflow automation, governance, human review and adoption across marketing teams.</p></article>
   </div>
 </section>
@@ -51,7 +51,7 @@ description: "George Murray is a marketing operations and MarTech leader special
   <p class="section-intro">A selection of work across marketing platforms, operating processes and commercial performance.</p>
   <div class="cards">
     <article class="card"><p class="kicker">AI operating model</p><h3>Marketing Operations Control Centre</h3><p>Proposed and led a six-layer operating model for a B2B SaaS business across five brands, connecting quality, production, data, insight and governance.</p><p class="section-cta"><a href="/mocc/case-study/">Read the MOCC leadership case study ↗</a> · <a href="/mocc/">Explore the six-layer model ↗</a></p></article>
-    <article class="card"><p class="kicker">Platform transformation</p><h3>Enterprise MarTech and CRM</h3><p>HubSpot platform ownership across five brands, including a migration from Salesforce Marketing Cloud and Pardot and support for teams across EMEA and North America.</p><p class="section-cta"><a href="/leadership/">Leadership experience ↗</a></p></article>
+    <article class="card"><p class="kicker">Platform transformation</p><h3>Enterprise MarTech and CRM</h3><p>HubSpot platform ownership across five brands, a migration from Salesforce Marketing Cloud and Pardot, and marketing-side involvement in Salesforce and Microsoft Dynamics integration projects.</p><p class="section-cta"><a href="/leadership/">Leadership experience ↗</a></p></article>
     <article class="card"><p class="kicker">Commercial performance</p><h3>Lifecycle and revenue programmes</h3><p>Work across lead management, partner integrations, customer journeys and conversion, including an increase in day-one contact rate from 32% to 87%.</p><p class="section-cta"><a href="/projects/">View selected projects ↗</a></p></article>
   </div>
   <p class="section-cta"><a href="{{ '/projects/' | relative_url }}">Explore results and projects ↗</a></p>
