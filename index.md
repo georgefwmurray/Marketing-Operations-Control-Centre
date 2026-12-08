@@ -25,7 +25,7 @@ description: "George Murray is a marketing operations and MarTech leader special
     <a class="button secondary" href="{{ '/about/' | relative_url }}">Leadership experience</a>
     <a class="button secondary" href="{{ '/hubspot-south-wales/' | relative_url }}">HubSpot expertise ↗</a>
     <a class="button secondary" href="https://www.linkedin.com/in/georgefwmurray/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
-    <a class="button secondary" href="{{ '/assets/files/George-Murray-CV.pdf' | relative_url }}" download>Download CV ↓</a>
+
   </div>
 </section>
 
