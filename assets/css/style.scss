@@ -446,3 +446,15 @@ h3 { font-size:1.2rem; margin:0 0 .6rem; }
     padding-right: 16px;
   }
 }
+
+/* Homepage operating-model proof: use the available width for its two metrics. */
+#operating-model .metrics {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+#operating-model .metric {
+  min-height: 150px;
+  padding: 1.8rem 2rem;
+}
+#operating-model .metric span {
+  max-width: 34rem;
+}
