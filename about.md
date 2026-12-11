@@ -19,10 +19,6 @@ permalink: /about/
     <span>MarTech · CRM · Revenue Operations</span>
     <span>AI Transformation · Marketing Automation · Governance</span>
   </div>
-  <div class="actions">
-    <a class="button primary" href="{{ '/assets/files/George-Murray-CV.pdf' | relative_url }}" download>Download CV ↓</a>
-    <a class="button secondary" href="https://www.linkedin.com/in/georgefwmurray/" target="_blank" rel="noopener noreferrer">LinkedIn profile ↗</a>
-  </div>
 </section>
 
 <section class="section">
@@ -109,17 +105,12 @@ permalink: /about/
   </div>
 </section>
 
-<section class="closing-panel about-contact-panel" aria-label="Connect with George Murray">
-  <div class="about-contact-panel__intro">
-    <div>
-      <p class="eyebrow">Next step</p>
-      <h2>Open to senior marketing operations roles.</h2>
-      <p>Based in South Wales, I’m open to senior marketing operations, MarTech and marketing technology leadership roles across the UK, including hybrid opportunities in Cardiff, Bristol and the wider South West.</p>
-    </div>
-  </div>
+<section class="closing-panel about-contact-panel" aria-label="Contact George Murray">
+  <p class="eyebrow">Get in touch</p>
+  <h2>Let's talk about the next challenge.</h2>
+  <p>I'm open to senior Marketing Operations and MarTech leadership opportunities across the UK, including hybrid roles in Cardiff, Bristol and the wider South West.</p>
   <div class="actions">
-    <a class="button primary" href="https://www.linkedin.com/in/georgefwmurray/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
-    <a class="button secondary" href="mailto:george@georgemurray.co.uk">Email George ↗</a>
-    <a class="button secondary" href="{{ '/assets/files/George-Murray-CV.pdf' | relative_url }}" download>Download CV ↓</a>
+    <a class="button primary" href="mailto:george@georgemurray.co.uk">Email George ↗</a>
+    <a class="button secondary" href="https://www.linkedin.com/in/georgefwmurray/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
   </div>
 </section>
