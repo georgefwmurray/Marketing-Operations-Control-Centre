@@ -66,6 +66,13 @@ permalink: /insights/
   </div>
   <div class="cards">
     <article class="card">
+      <p class="kicker">MarTech strategy · Architecture and operating models</p>
+      <h2><a href="{{ '/insights/beyond-the-crm-martech-architecture-operating-model/' | relative_url }}">Beyond the CRM: Why Your MarTech Architecture Is Really an Operating Model</a></h2>
+      <p class="article-meta">Published 11 December 2026</p>
+      <p>Why connected MarTech depends on clear data ownership, integration decisions, governance and an operating model that turns technology into business value.</p>
+      <p class="section-cta"><a href="{{ '/insights/beyond-the-crm-martech-architecture-operating-model/' | relative_url }}">Read article ↗</a></p>
+    </article>
+    <article class="card">
       <p class="kicker">Marketing operations · AI orchestration</p>
       <h2><a href="{{ '/insights/marketing-automation-to-marketing-orchestration/' | relative_url }}">From Marketing Automation to Marketing Orchestration</a></h2>
       <p class="article-meta">Published 14 November 2026</p>
