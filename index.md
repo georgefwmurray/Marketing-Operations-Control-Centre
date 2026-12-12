@@ -22,7 +22,7 @@ description: "George Murray is a marketing operations and MarTech leader special
   </div>
   <div class="actions">
     <a class="button primary" href="#work">Explore selected work</a>
-    <a class="button secondary" href="{{ '/about/' | relative_url }}">Leadership experience</a>
+    <a class="button secondary" href="{{ '/leadership/' | relative_url }}">Leadership experience</a>
     <a class="button secondary" href="{{ '/hubspot-south-wales/' | relative_url }}">HubSpot expertise ↗</a>
     <a class="button secondary" href="https://www.linkedin.com/in/georgefwmurray/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
 
