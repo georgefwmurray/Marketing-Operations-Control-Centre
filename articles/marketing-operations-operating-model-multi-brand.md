@@ -5,7 +5,7 @@ description: "How I balance shared standards, brand flexibility, team capability
 permalink: /insights/multi-brand-marketing-operations-operating-model/
 publish_date: "2026-10-10"
 datePublished: "2026-10-10"
-last_modified_at: "2026-12-02"
+last_modified_at: "2026-12-12"
 ---
 
 <section class="page-hero">
