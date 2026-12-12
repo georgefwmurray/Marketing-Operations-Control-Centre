@@ -126,6 +126,7 @@ permalink: /insights/
     <p class="eyebrow">Explore further</p>
     <h2>From ideas to practical application.</h2>
     <p>If you're interested in how Marketing Operations leadership, technology and AI governance come together in practice, explore the work behind the Marketing Operations Control Centre or learn more about my experience.</p>
-    <p><a href="{{ '/mocc/case-study/' | relative_url }}">Explore the MOCC case study ↗</a> &nbsp; <a href="{{ '/about/' | relative_url }}">About my work and experience ↗</a></p>
+    <p><a href="{{ '/marketing-operations/' | relative_url }}">Marketing Operations strategy and operating models ↗</a> &nbsp; <a href="{{ '/martech-strategy/' | relative_url }}">MarTech Strategy &amp; Architecture ↗</a></p>
+    <p><a href="{{ '/mocc/case-study/' | relative_url }}">Explore the MOCC case study ↗</a> &nbsp; <a href="{{ '/about/' | relative_url }}">About my work and experience ↗</a></p><p><a href="{{ '/mocc/case-study/' | relative_url }}">Explore the MOCC case study ↗</a> &nbsp; <a href="{{ '/about/' | relative_url }}">About my work and experience ↗</a></p>
   </div>
 </section>
