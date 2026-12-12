@@ -16,6 +16,7 @@ permalink: /insights/
     <p class="eyebrow">Featured case study</p>
     <h2>Marketing Operations transformation in practice.</h2>
     <p>The Marketing Operations Control Centre brings these themes together: operating-model design, MarTech, AI governance and measurable business value. Explore how the ideas translate into a working operational model.</p>
+    <p><a href="{{ '/marketing-operations/' | relative_url }}">Explore the Marketing Operations guide: strategy, leadership and operating models ↗</a></p>
     <p><a href="{{ '/mocc/case-study/' | relative_url }}">Read the MOCC leadership case study ↗</a></p>
   </div>
 </section>
