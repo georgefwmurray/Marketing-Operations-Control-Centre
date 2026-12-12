@@ -5,8 +5,8 @@ description: "A practical framework for designing a Marketing Operations functio
 permalink: /insights/designing-marketing-operations-function/
 publish_date: "2026-12-05"
 datePublished: "2026-12-05"
-last_modified_at: "2026-12-04"
-dateModified: "2026-12-04"
+last_modified_at: "2026-12-12"
+dateModified: "2026-12-12"
 ---
 
 <section class="page-hero">
