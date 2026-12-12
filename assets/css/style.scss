@@ -594,26 +594,7 @@ h3 { font-size:1.2rem; margin:0 0 .6rem; }
   .nav-toggle span { transition:none; }
 }
 
-/* Contact menu offers direct email and LinkedIn without adding another top-level link. */
-.nav-contact-group { position:relative; }
-.nav-contact-group > summary { list-style:none; cursor:pointer; }
-.nav-contact-group > summary::-webkit-details-marker { display:none; }
-.nav-contact-group > summary::after { content:""; display:inline-block; margin:0 0 .18rem .5rem; width:.42rem; height:.42rem; border-right:1.5px solid currentColor; border-bottom:1.5px solid currentColor; transform:rotate(45deg); }
-.nav-contact-group[open] > summary::after { transform:rotate(225deg); margin-bottom:0; }
-.nav-contact-options {
-  position:absolute; z-index:20; top:calc(100% + .65rem); right:0;
-  display:grid; min-width:190px; padding:.45rem;
-  border:1px solid var(--line); border-radius:5px;
-  background:var(--surface); box-shadow:0 12px 28px rgba(23,33,43,.12);
-}
-.nav-contact-options a { display:block; padding:.65rem .75rem; border-radius:3px; color:var(--ink); font-size:.86rem; text-decoration:none; }
-.nav-contact-options a:hover, .nav-contact-options a:focus-visible { background:var(--soft); color:var(--accent-dark); }
-@media (max-width:960px) {
-  .nav-contact-group { width:100%; margin-top:.65rem; }
-  .nav-contact-group > summary { width:100%; text-align:center; }
-  .nav-contact-options {
-    position:static; min-width:0; margin-top:.5rem;
-    border:0; border-radius:4px; box-shadow:none; background:rgba(232,239,235,.65);
-  }
-  .nav-contact-options a { padding:.75rem 1rem; text-align:center; }
-}
+/* Keep pillar section bands consistent while preserving a readable text measure. */
+.content-section.prose { max-width:none; }
+.content-section.prose > * { max-width:760px; }
+.content-section.prose > .prose { max-width:760px; }
