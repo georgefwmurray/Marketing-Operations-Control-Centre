@@ -5,8 +5,8 @@ description: "How to measure AI automation through cost reduction, released capa
 permalink: /insights/measuring-the-business-value-of-ai-automation/
 publish_date: "2026-10-24"
 datePublished: "2026-10-24"
-last_modified_at: "2026-12-02"
-dateModified: "2026-12-02"
+last_modified_at: "2026-12-12"
+dateModified: "2026-12-12"
 ---
 
 <section class="page-hero">
@@ -36,8 +36,8 @@ dateModified: "2026-12-02"
 
 <h2>What this looks like in practice</h2>
 <p>I proposed and led the development of a Marketing Operations Control Centre (MOCC) for a B2B SaaS business operating across five brands. The aim was to move beyond isolated experiments and establish a coordinated operating model for quality, production, data, insight and governance.</p>
-<p>The programme also contributed to a 50% reduction in external content spend by changing how content work was produced and supported. The important point is not a headline figure in isolation; it is the combination of a clear business problem, a change to the operating model and a measurable commercial outcome.</p>
-<p>Further implementation detail and supporting financial evidence are reserved for relevant employer conversations. This public example deliberately avoids presenting internal cost data or estimates as independently verified savings.</p>
+<p>The MOCC case study now provides examples of the operational evidence: email QA time released, faster onboarding communication turnaround, blog production shifting from manual preparation to review, and longer availability of website interaction history. These are different forms of value, not interchangeable financial savings.</p>
+<p>One November figure for QA time saved is a Copilot Studio estimate rather than a verified financial saving. The public case study labels it accordingly and separates it from measured process changes.</p>
 
 <h2>Separate cash savings from capacity value</h2>
 <p>When presenting automation to leadership, report direct reductions in external spend separately from time released to the team. If capacity is valued using an hourly rate, label it as an illustrative capacity value rather than a cash saving. Any estimates for rework, compliance or reliability should be shown separately, with their assumptions and confidence level made clear.</p>
@@ -50,6 +50,7 @@ dateModified: "2026-12-02"
 
 <h2>The principle</h2>
 <p>Automate work where there is a real operational case. Measure the impact in the right category. Keep human accountability visible. And never combine cash savings, released capacity and provisional estimates into one headline that suggests they are the same thing.</p>
-<p><a href="{{ '/mocc/case-study/' | relative_url }}">Read the MOCC leadership case study</a> or <a href="{{ '/about/' | relative_url }}">learn more about my marketing operations experience</a>.</p>
+<p>For the evidence behind these distinctions, read the <a href="{{ '/mocc/case-study/' | relative_url }}">MOCC implementation and leadership case study</a>. For the governance model behind the work, see <a href="{{ '/insights/governing-ai-agents-marketing-operations/' | relative_url }}">governing AI agents in Marketing Operations</a> and <a href="{{ '/insights/human-in-the-loop-marketing-operations/' | relative_url }}">where human review belongs</a>.</p>
+<p>You can also <a href="{{ '/about/' | relative_url }}">learn more about my Marketing Operations experience</a>.</p>
 <p>For the wider leadership approach behind this work, see my <a href="{{ '/leadership/' | relative_url }}">marketing operations leadership and MarTech strategy</a>.</p>
 </section>
