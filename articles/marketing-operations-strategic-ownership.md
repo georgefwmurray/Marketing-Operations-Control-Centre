@@ -11,7 +11,7 @@ last_modified_at: "2026-12-02"
 <section class="page-hero">
   <p class="eyebrow">Marketing operations · Leadership and strategy</p>
   <h1>From marketing operations delivery to strategic ownership</h1>
-  <p class="page-lead">How a marketing operations leader turns commercial priorities into direction, investment decisions and measurable performance.</p>
+  <p class="page-lead">How Marketing Operations leadership moves beyond managing delivery to set direction, prioritise work, make informed technology and resource decisions, and build a team accountable for outcomes.</p>
   <div class="page-hero-identity"><img src="/assets/images/george-murray-profile.jpg?v=2" alt="George Murray" width="76" height="76" loading="eager" decoding="async"><span><strong>George Murray</strong><small>Marketing Operations &amp; MarTech · South Wales</small></span></div>
   <div class="hero-tags"><span>Strategic ownership</span><span>Commercial judgement</span><span>Marketing operations</span></div>
   <p class="article-meta">Published 3 October 2026 · George Murray · Marketing Operations &amp; MarTech</p>
@@ -19,7 +19,7 @@ last_modified_at: "2026-12-02"
 
 <section class="content-section prose">
 <h2>Start with the commercial objective</h2>
-<p>Marketing operations is often judged on delivery: platforms managed, processes improved, campaigns supported. Those things matter, but at a certain level they are not enough. The real step up is taking ownership of the function's direction: deciding where to focus, where to invest and where to say no.</p>
+<p>Marketing Operations leadership is not just about managing delivery or designing a team structure. It is about taking responsibility for the function's direction: deciding where to focus, where to invest, how to build capability and when to say no. This article focuses on the leadership decisions behind that shift. For the broader function-design framework, see <a href="{{ '/insights/designing-marketing-operations-function/' | relative_url }}">Designing a Marketing Operations Function</a>, and for the overall discipline, the <a href="{{ '/marketing-operations/' | relative_url }}">Marketing Operations guide</a>.</p>
 <p>A marketing operations team should not exist simply to fulfil requests. Its priorities should come from what the business is trying to achieve.</p>
 <p>In my role, that starts with the twice-yearly H1 and H2 planning cycle. We begin with the overall marketing target, account for seasonality and the previous year's performance, then split monthly lead targets across teams and lead sources using historical results. Each morning I review leads, workable leads and revenue against target with senior leaders, so we can see early where activity needs to change.</p>
 <p>It also means challenging requests. When a proposal came forward to increase renewal communications, I mapped the customer lifecycle and identified email oversaturation. We reduced email volume by 17%. Click-through rates rose, without a negative impact on retention.</p>
@@ -34,7 +34,7 @@ last_modified_at: "2026-12-02"
 <li><strong>Cancel what is not delivering value.</strong> An A/B testing and personalisation subscription was underused, while in-house WordPress development already covered much of its capability. I recommended cancelling it to the SVP of Marketing, secured approval and implemented the change. The budget was redirected towards central marketing activity, including campaigns and PPC.</li>
 <li><strong>Consolidate where it makes sense.</strong> Following competitor analysis, I recommended moving a brand's marketing platform into our existing HubSpot environment. The assessment considered licence costs, internal expertise and training requirements. The SVP approved the recommendation.</li>
 <li><strong>Rationalise the technology stack.</strong> A review identified five subscriptions that could be retired, avoiding unnecessary recurring costs.</li>
-<li><strong>Reduce external dependency.</strong> Introducing our Content Agent reduced external content agency spend by 50%.</li>
+<li><strong>Reduce external dependency.</strong> Introducing our Content Agent changed the balance between internal capability and external content production. I do not quantify the financial impact here because the baseline and attribution need further definition.</li>
 </ul>
 <p>The best decision is not always to spend less. Sometimes additional investment is justified. The test is being able to explain the problem, the options, the trade-offs and why the chosen approach represents the best use of resources.</p>
 
