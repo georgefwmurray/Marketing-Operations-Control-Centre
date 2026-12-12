@@ -5,7 +5,8 @@ redirect_from:
   - "/Leadership-%26-Strategy.html"
 layout: default
 title: "Marketing Operations Leadership & MarTech Strategy"
-description: "George Murray’s approach to marketing operations leadership, commercial partnership, MarTech portfolio ownership, team development and AI-enabled transformation."
+seo_title: "Marketing Operations & MarTech Leadership | George Murray"
+description: "Explore George Murray’s Marketing Operations leadership: team development, MarTech strategy, portfolio decisions, commercial planning and AI-enabled transformation."
 ---
 
 <div class="page-hero">
@@ -93,6 +94,10 @@ description: "George Murray’s approach to marketing operations leadership, com
     <p>In a Becoming Admin interview with Supered, I discussed when to use native HubSpot functionality, when a third-party app is the better choice and when a custom integration is justified. I also shared why integration planning, documentation, testing and shared ownership matter as much as the technical build.</p>
     <p><a class="text-link" href="https://www.supered.io/blog/hubspot-custom-integration/" target="_blank" rel="noopener">Read the interview on Supered ↗</a></p>
   </div>
+</section>
+
+<section class="content-section">
+  <div class="section-heading"><p class="eyebrow">Related experience and evidence</p><h2>Leadership backed by platform delivery and operating-model design.</h2><p>Explore the <a href="/hubspot-south-wales/">HubSpot expertise profile</a>, the <a href="/projects/hubspot-enterprise-implementation/">HubSpot Enterprise implementation</a> and the <a href="/mocc/case-study/">MOCC transformation case study</a>. For a practical perspective on designing the function, read <a href="/insights/designing-marketing-operations-function/">Designing a Marketing Operations Function</a>.</p></div>
 </section>
 
 <section class="closing-panel">
