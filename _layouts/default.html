@@ -162,13 +162,12 @@
       <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
         <a class="mobile-home-link" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
         <details class="nav-dropdown">
-          <summary class="nav-dropdown-trigger"{% if page.url == '/marketing-operations/' or page.url == '/martech-strategy/' or page.url == '/ai-marketing-operations/' %} aria-current="page"{% endif %}>Expertise</summary>
+          <summary class="nav-dropdown-trigger"{% if page.url == '/marketing-operations/' or page.url == '/martech-strategy/' or page.url == '/ai-marketing-operations/' or page.url == '/hubspot-south-wales/' %} aria-current="page"{% endif %}>Expertise</summary>
           <div class="nav-dropdown-menu">
             <a href="{{ '/marketing-operations/' | relative_url }}"{% if page.url == '/marketing-operations/' %} aria-current="page"{% endif %}>Marketing Operations</a>
             <a href="{{ '/martech-strategy/' | relative_url }}"{% if page.url == '/martech-strategy/' %} aria-current="page"{% endif %}>MarTech Strategy</a>
             <a href="{{ '/ai-marketing-operations/' | relative_url }}"{% if page.url == '/ai-marketing-operations/' %} aria-current="page"{% endif %}>AI in Marketing Ops</a>
-            <a href="{{ '/hubspot-south-wales/' | relative_url }}"{% if page.url == '/hubspot-south-wales/' %} aria-current="page"{% endif %}>HubSpot Expertise</a>
-          </div>
+              </div>
         </details>
         <a href="{{ '/leadership/' | relative_url }}"{% if page.url == '/leadership/' %} aria-current="page"{% endif %}>Leadership</a>
         <a href="{{ '/hubspot-south-wales/' | relative_url }}"{% if page.url == '/hubspot-south-wales/' %} aria-current="page"{% endif %}>HubSpot Expertise</a>
