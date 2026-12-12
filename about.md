@@ -5,20 +5,16 @@ description: "George Murray is a strategic marketing technology and digital oper
 permalink: /about/
 ---
 
-<section class="hero">
+<section class="page-hero about-page-hero">
   <p class="eyebrow">Strategic marketing technology &amp; digital operations leadership</p>
   <h1>I shape the strategy, teams and technology behind high-performing marketing operations.</h1>
-  <p class="lead">I’m George Murray, a Marketing Operations and MarTech leader based in South Wales. I lead multi-brand operations, technology strategy and AI-enabled change, connecting commercial priorities with the people, platforms and processes that deliver them.</p>
+  <p class="page-lead">I’m George Murray, a Marketing Operations and MarTech leader based in South Wales. I lead multi-brand operations, technology strategy and AI-enabled change, connecting commercial priorities with the people, platforms and processes that deliver them.</p>
   <p class="small-note">Open to senior Marketing Operations and MarTech leadership roles across the UK, including Cardiff, Bristol and hybrid opportunities.</p>
   <div class="page-hero-identity">
     <img src="{{ '/assets/images/george-murray-profile.jpg?v=2' | relative_url }}" alt="George Murray" width="76" height="76" loading="eager" decoding="async">
     <span><strong>George Murray</strong><small>Marketing Operations &amp; MarTech · South Wales</small></span>
   </div>
-  <div class="hero-meta">
-    <span>Marketing Operations Leadership</span>
-    <span>MarTech · CRM · Revenue Operations</span>
-    <span>AI Transformation · Marketing Automation · Governance</span>
-  </div>
+  <div class="hero-tags"><span>Marketing Operations Leadership</span><span>MarTech · CRM · Revenue Operations</span><span>AI Transformation · Marketing Automation · Governance</span></div>
 </section>
 
 <section class="section">
