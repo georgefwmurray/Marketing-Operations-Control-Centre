@@ -4,7 +4,8 @@ redirect_from:
   - "/Campaign%20&%20Commercial%20Projects/HubSpot-Enterprise-Implementation.html"
   - "/Campaign%20%26%20Commercial%20Projects/HubSpot-Enterprise-Implementation.html"
 title: "HubSpot Enterprise Implementation: 125 per cent MQL Growth"
-description: "Led a six-month, business-wide HubSpot Enterprise implementation at Collett’s Mountain Holidays, replacing a legacy custom CRM and increasing MQLs by 125 per cent year on year."
+seo_title: "HubSpot Enterprise Implementation | 125% MQL Growth"
+description: "Six-month HubSpot Enterprise implementation replacing a legacy CRM at Collett’s Mountain Holidays. Led platform design, migration and adoption; MQLs grew 125% year on year."
 ---
 
 ## The challenge
@@ -39,3 +40,8 @@ Sales Sequences also improved the consistency of follow-up, helping reduce the t
 ## The outcome
 
 Within six months, the business had moved from a restrictive, custom-built CRM to a scalable HubSpot Enterprise platform. The implementation created the foundations for stronger campaign execution, automated nurture and more coordinated work across departments, with a 125 per cent increase in MQLs in the first full year.
+
+
+---
+
+**Related experience:** Explore my <a href="/hubspot-south-wales/">HubSpot expertise</a>, broader <a href="/leadership/">Marketing Operations leadership</a> and the <a href="/mocc/case-study/">MOCC operating-model case study</a>.
