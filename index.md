@@ -40,9 +40,9 @@ description: "George Murray is a marketing operations and MarTech leader special
     </div>
   </div>
   <div class="cards">
-    <article class="card"><p class="kicker">01 / Function</p><h3>Marketing operations</h3><p>Operating models, campaign delivery, workflow design, service standards, quality assurance and continuous improvement.</p></article>
-    <article class="card"><p class="kicker">02 / Platforms</p><h3>MarTech and connected CRM</h3><p>HubSpot ownership and experience across Salesforce and Microsoft Dynamics projects, including marketing requirements, property mapping, workflow design and lifecycle processes.</p></article>
-    <article class="card"><p class="kicker">03 / Transformation</p><h3>AI and automation</h3><p>Agent design, workflow automation, governance, human review and adoption across marketing teams.</p></article>
+    <article class="card"><p class="kicker">01 / Function</p><h3>Marketing operations</h3><p>Operating models, campaign delivery, workflow design, service standards, quality assurance and continuous improvement.</p><p class="section-cta"><a href="{{ '/marketing-operations/' | relative_url }}">Explore Marketing Operations ↗</a></p></article>
+    <article class="card"><p class="kicker">02 / Platforms</p><h3>MarTech and connected CRM</h3><p>HubSpot ownership and experience across Salesforce and Microsoft Dynamics projects, including marketing requirements, property mapping, workflow design and lifecycle processes.</p><p class="section-cta"><a href="{{ '/martech-strategy/' | relative_url }}">Explore MarTech Strategy ↗</a> · <a href="{{ '/hubspot-south-wales/' | relative_url }}">HubSpot Expertise ↗</a></p></article>
+    <article class="card"><p class="kicker">03 / Transformation</p><h3>AI and automation</h3><p>Agent design, workflow automation, governance, human review and adoption across marketing teams.</p><p class="section-cta"><a href="{{ '/ai-marketing-operations/' | relative_url }}">Explore AI in Marketing Ops ↗</a></p></article>
   </div>
 </section>
 
