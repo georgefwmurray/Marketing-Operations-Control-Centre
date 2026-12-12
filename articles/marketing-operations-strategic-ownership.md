@@ -50,5 +50,5 @@ last_modified_at: "2026-12-02"
 <p>Moving from delivery to strategic ownership does not mean stepping back from the detail. It means using that detail to decide when to challenge, when to invest, when to simplify and when to change direction.</p>
 <p>Strategic ownership is about taking responsibility for the conditions that make good delivery possible: clear priorities, informed investment, capable people, effective processes and measurable outcomes.</p>
 <p>The role of marketing operations leadership is to bring those elements together, ensuring the function does not simply respond to the business, but actively improves its ability to achieve its objectives.</p>
-<p>See how strategic ownership translates into an operating model in the <a href="{{ '/mocc/case-study/' | relative_url }}">MOCC leadership case study</a>, alongside my <a href="{{ '/leadership/' | relative_url }}">leadership profile</a>.</p>
+<p>For a wider overview of Marketing Operations strategy and operating models, visit the <a href="{{ '/marketing-operations/' | relative_url }}">Marketing Operations guide</a>. See how strategic ownership translates into an operating model in the <a href="{{ '/mocc/case-study/' | relative_url }}">MOCC leadership case study</a>, alongside my <a href="{{ '/leadership/' | relative_url }}">leadership profile</a>.</p>
 </section>
