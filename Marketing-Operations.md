@@ -88,6 +88,7 @@ description: "A practical guide to Marketing Operations: how to design the funct
   <div class="section-heading">
     <p>The structure should follow the work. Define the capabilities and decisions that need ownership first, then decide how responsibilities should be distributed. A useful design makes it clear who sets direction, who maintains standards, who delivers and who is accountable for outcomes.</p>
     <p><a href="{{ '/insights/designing-marketing-operations-function/' | relative_url }}">Read: Designing a Marketing Operations Function — Structure, Accountability and Capability ↗</a></p>
+    <p><a href="{{ '/insights/multi-brand-marketing-operations-operating-model/' | relative_url }}">Read: Building a Marketing Operations Model Across Multiple Brands ↗</a></p>
   </div>
 </section>
 
