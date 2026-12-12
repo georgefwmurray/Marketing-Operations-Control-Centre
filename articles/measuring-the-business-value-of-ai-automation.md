@@ -50,7 +50,7 @@ dateModified: "2026-12-12"
 
 <h2>The principle</h2>
 <p>Automate work where there is a real operational case. Measure the impact in the right category. Keep human accountability visible. And never combine cash savings, released capacity and provisional estimates into one headline that suggests they are the same thing.</p>
-<p>For the evidence behind these distinctions, read the <a href="{{ '/mocc/case-study/' | relative_url }}">MOCC implementation and leadership case study</a>. For the governance model behind the work, see <a href="{{ '/insights/governing-ai-agents-marketing-operations/' | relative_url }}">governing AI agents in Marketing Operations</a> and <a href="{{ '/insights/human-in-the-loop-marketing-operations/' | relative_url }}">where human review belongs</a>.</p>
+<p>For the evidence behind these distinctions, read the <a href="{{ '/mocc/case-study/' | relative_url }}">MOCC implementation and leadership case study</a>. For the operating model that connects these capabilities, see <a href="{{ '/insights/marketing-automation-to-marketing-orchestration/' | relative_url }}">Marketing Automation to Marketing Orchestration</a>. For the governance model, see <a href="{{ '/insights/governing-ai-agents-marketing-operations/' | relative_url }}">governing AI agents in Marketing Operations</a> and <a href="{{ '/insights/human-in-the-loop-marketing-operations/' | relative_url }}">where human review belongs</a>.</p>
 <p>You can also <a href="{{ '/about/' | relative_url }}">learn more about my Marketing Operations experience</a>.</p>
 <p>For the wider leadership approach behind this work, see my <a href="{{ '/leadership/' | relative_url }}">marketing operations leadership and MarTech strategy</a>.</p>
 </section>
