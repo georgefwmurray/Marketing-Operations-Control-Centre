@@ -142,5 +142,5 @@ last_modified_at: "2026-12-02"
 <h3>How do you measure the value of Marketing Operations?</h3>
 <p>Look at outcomes rather than volume of work. Useful measures include lead quality and conversion, speed of sales follow-up, pipeline visibility, technology adoption, reduced manual effort and cost, data quality, and the capacity released for strategic work.</p>
 
-<p>See how these principles work in practice in the <a href="{{ '/mocc/case-study/' | relative_url }}">Marketing Operations Control Centre case study</a>, explore my <a href="{{ '/leadership/' | relative_url }}">marketing operations leadership and strategy</a>, or <a href="{{ '/insights/' | relative_url }}">read more Insights articles</a>.</p>
+<p>For a structured overview of the discipline, visit the <a href="{{ '/marketing-operations/' | relative_url }}">Marketing Operations guide</a>. See how these principles work in practice in the <a href="{{ '/mocc/case-study/' | relative_url }}">Marketing Operations Control Centre case study</a>, explore my <a href="{{ '/leadership/' | relative_url }}">marketing operations leadership and strategy</a>, or <a href="{{ '/insights/' | relative_url }}">read more Insights articles</a>.</p>
 </section>
