@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Designing a Marketing Operations Function: Structure, Accountability and Capability | George Murray"
-description: "How to design a Marketing Operations function around business priorities, clear accountability, the right capabilities and an effective operating model."
+description: "A practical framework for designing a Marketing Operations function: assess business needs, choose an operating model, define accountability and build the capabilities required."
 permalink: /insights/designing-marketing-operations-function/
 publish_date: "2026-12-05"
 datePublished: "2026-12-05"
@@ -12,7 +12,7 @@ dateModified: "2026-12-04"
 <section class="page-hero">
   <p class="eyebrow">Marketing operations · Leadership and operating models</p>
   <h1>Designing a Marketing Operations Function: Structure, Accountability and Capability</h1>
-  <p class="page-lead">How to design a Marketing Operations function around business priorities, clear accountability, the right capabilities and an effective operating model.</p>
+  <p class="page-lead">A practical guide to the design decisions behind a Marketing Operations function: assessing organisational needs, choosing an operating model, defining accountability and building the right capabilities.</p>
   <div class="page-hero-identity"><img src="/assets/images/george-murray-profile.jpg?v=2" alt="George Murray" width="76" height="76" loading="eager" decoding="async"><span><strong>George Murray</strong><small>Marketing Operations &amp; MarTech · South Wales</small></span></div>
   <div class="hero-tags"><span>Marketing Operations</span><span>Team design</span><span>Leadership</span></div>
   <p class="article-meta">Published 5 December 2026 · George Murray · Marketing Operations &amp; MarTech</p>
@@ -22,6 +22,7 @@ dateModified: "2026-12-04"
 <p>Marketing Operations is often discussed in terms of platforms and technology. One of the most important decisions is how the function itself is designed.</p>
 <p>Who owns the strategy? Where does technical expertise sit? How do you divide responsibility between leadership and delivery without becoming a bottleneck?</p>
 <p>No single structure works for every business. The right design depends on size, complexity, commercial priorities, technology environment and operational maturity. What matters is that the function has the right accountability, capabilities and relationships to help marketing perform.</p>
+<p>This article focuses on the design process: what to assess, which decisions to make and how to translate the required capabilities into clear ownership. For the broader principles and measures of an effective function, start with the <a href="{{ '/marketing-operations/' | relative_url }}">Marketing Operations strategy and operating-model guide</a>.</p>
 
 <h2>1. Start with the business, not the org chart</h2>
 <p>Begin with what the business needs Marketing Operations to achieve. A single brand with a simple technology environment has very different requirements from an organisation operating across multiple brands, regions and business units.</p>
