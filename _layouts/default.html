@@ -156,16 +156,18 @@
   <header class="site-header">
     <div class="header-inner">
       <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="George Murray home">GM<span>.</span></a>
-      <nav class="site-nav" aria-label="Main navigation">
-        <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+        <a class="mobile-home-link" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
         <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
-        <a href="{{ '/leadership/' | relative_url }}"{% if page.url == '/leadership/' %} aria-current="page"{% endif %}>Leadership</a>
-        <a href="{{ '/marketing-operations/' | relative_url }}"{% if page.url == '/marketing-operations/' %} aria-current="page"{% endif %}>Marketing Operations</a>
-        <a href="{{ '/hubspot-south-wales/' | relative_url }}"{% if page.url == '/hubspot-south-wales/' %} aria-current="page"{% endif %}>HubSpot Expertise</a>
-        <a href="{{ '/projects/' | relative_url }}"{% if page.url == '/projects/' or page.path contains 'Campaign & Commercial Projects/' %} aria-current="page"{% endif %}>Results &amp; Projects</a>
-        <a href="{{ '/mocc/' | relative_url }}"{% if page.url == '/mocc/' or page.url == '/mocc/case-study/' or page.path contains 'agents/' %} aria-current="page"{% endif %}>MOCC</a>
+        <a href="{{ '/marketing-operations/' | relative_url }}"{% if page.url == '/marketing-operations/' %} aria-current="page"{% endif %}>Marketing Ops</a>
+        <a href="{{ '/martech-strategy/' | relative_url }}"{% if page.url == '/martech-strategy/' %} aria-current="page"{% endif %}>MarTech</a>
+        <a href="{{ '/ai-marketing-operations/' | relative_url }}"{% if page.url == '/ai-marketing-operations/' %} aria-current="page"{% endif %}>AI</a>
+        <a href="{{ '/hubspot-south-wales/' | relative_url }}"{% if page.url == '/hubspot-south-wales/' %} aria-current="page"{% endif %}>HubSpot</a>
         <a href="{{ '/insights/' | relative_url }}"{% if page.url == '/insights/' or page.path contains 'articles/' %} aria-current="page"{% endif %}>Insights</a>
-        <a href="https://www.linkedin.com/in/georgefwmurray/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a class="nav-contact" href="mailto:george@georgemurray.co.uk">Contact</a>
       </nav>
     </div>
   </header>
@@ -196,5 +198,36 @@
       <a href="mailto:george@georgemurray.co.uk">Get in touch ↗</a>
     </div>
   </footer>
+  <script>
+    (function () {
+      var toggle = document.querySelector('.nav-toggle');
+      var navigation = document.getElementById('primary-navigation');
+      if (!toggle || !navigation) return;
+
+      function closeNavigation() {
+        navigation.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Open navigation');
+      }
+
+      toggle.addEventListener('click', function () {
+        var isOpen = navigation.classList.toggle('is-open');
+        toggle.setAttribute('aria-expanded', String(isOpen));
+        toggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+      });
+
+      navigation.addEventListener('click', function (event) {
+        if (event.target.closest('a')) closeNavigation();
+      });
+
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') closeNavigation();
+      });
+
+      window.addEventListener('resize', function () {
+        if (window.innerWidth > 960) closeNavigation();
+      });
+    }());
+  </script>
 </body>
 </html>
