@@ -153,6 +153,11 @@ description: "A practical guide to MarTech strategy and architecture: platform o
 </section>
 
 <section class="content-section prose">
+  <h2>Explore AI-enabled Marketing Operations</h2>
+  <p>AI capabilities depend on connected platforms, clear permissions and accountable workflows. The <a href="{{ '/ai-marketing-operations/' | relative_url }}">AI in Marketing Operations guide</a> explores how to move from experimentation to governed orchestration.</p>
+</section>
+
+<section class="content-section prose">
   <h2>MarTech strategy is part of Marketing Operations leadership</h2>
   <p>MarTech strategy focuses on the technology portfolio, architecture and connected capabilities. Marketing Operations provides the wider operating context: the people, processes, data, governance and performance measures that make the technology effective.</p>
   <p>The two disciplines need to work together. A technically sound platform can still fail if teams do not adopt it, processes are unclear or nobody owns the data. Equally, a capable operations team is constrained by fragmented systems and poor technology decisions.</p>
