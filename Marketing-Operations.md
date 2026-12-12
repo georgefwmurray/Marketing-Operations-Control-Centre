@@ -183,6 +183,11 @@ description: "A practical guide to Marketing Operations: how to design the funct
 </section>
 
 <section class="content-section prose">
+  <h2>Explore AI in Marketing Operations</h2>
+  <p>For a practical framework covering AI strategy, orchestration, agent governance, human oversight and operational value, read the <a href="{{ '/ai-marketing-operations/' | relative_url }}">AI in Marketing Operations guide</a>.</p>
+</section>
+
+<section class="content-section prose">
   <h2>Marketing Operations and MarTech are connected, but not interchangeable</h2>
   <p>MarTech is the technology portfolio and architecture that enables marketing. Marketing Operations is broader: it connects that technology to people, processes, data, governance and performance. Strong MarTech decisions start with the operating requirements, not a preference for a particular platform.</p>
   <p>For platform-specific experience, see my <a href="{{ '/hubspot-south-wales/' | relative_url }}">HubSpot expertise</a>. For leadership experience across commercial planning, team development and technology investment, visit my <a href="{{ '/leadership/' | relative_url }}">Marketing Operations leadership profile</a>. For measurable programme outcomes, explore <a href="{{ '/projects/' | relative_url }}">selected results and projects</a>.</p>
