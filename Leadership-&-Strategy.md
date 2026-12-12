@@ -97,7 +97,7 @@ description: "Explore George Murray’s Marketing Operations leadership: team de
 </section>
 
 <section class="content-section">
-  <div class="section-heading"><p class="eyebrow">Related experience and evidence</p><h2>Leadership backed by platform delivery and operating-model design.</h2><p>Explore the <a href="/hubspot-south-wales/">HubSpot expertise profile</a>, the <a href="/projects/hubspot-enterprise-implementation/">HubSpot Enterprise implementation</a> and the <a href="/mocc/case-study/">MOCC transformation case study</a>. For a practical perspective on designing the function, read <a href="/insights/designing-marketing-operations-function/">Designing a Marketing Operations Function</a>.</p></div>
+  <div class="section-heading"><p class="eyebrow">Related experience and evidence</p><h2>Leadership backed by platform delivery and operating-model design.</h2><p>Explore the <a href="/marketing-operations/">Marketing Operations guide</a> for a subject-led overview of function design, operating models and performance. You can also explore the <a href="/hubspot-south-wales/">HubSpot expertise profile</a>, the <a href="/projects/hubspot-enterprise-implementation/">HubSpot Enterprise implementation</a> and the <a href="/mocc/case-study/">MOCC transformation case study</a>.</p></div>
 </section>
 
 <section class="closing-panel">
