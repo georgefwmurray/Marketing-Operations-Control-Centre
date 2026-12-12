@@ -36,6 +36,7 @@ description: "George Murray is a marketing operations and MarTech leader special
     <div class="prose">
       <p>I work with marketing leadership to translate commercial ambition into technology and operational priorities — shaping roadmaps, evaluating investment, challenging assumptions and leading delivery across teams and brands.</p>
       <p>My focus is building a marketing operation that can scale: the right platforms, clear accountability, trusted data, capable people and governance that supports confident decisions.</p>
+      <p><a href="{{ '/marketing-operations/' | relative_url }}">Explore the Marketing Operations guide: strategy, leadership and operating models ↗</a></p>
     </div>
   </div>
   <div class="cards">
