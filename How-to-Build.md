@@ -158,6 +158,11 @@ description: "A case study in marketing operations strategy, MarTech transformat
   </div>
 </section>
 
+<section class="content-section prose">
+  <h2>Explore the wider AI operating framework</h2>
+  <p>The <a href="/ai-marketing-operations/">AI in Marketing Operations guide</a> brings together the strategy, orchestration, governance, human oversight and measurement principles behind this implementation.</p>
+</section>
+
 <section class="content-section">
   <div class="section-heading">
     <p class="eyebrow">Related leadership approach</p>
