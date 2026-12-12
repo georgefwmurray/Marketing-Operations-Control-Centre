@@ -1,7 +1,8 @@
 ---
 layout: default
 title: "About"
-description: "George Murray is a strategic marketing technology and digital operations leader, currently Interim Head of Digital Marketing Operations, leading a team and multi-brand marketing technology operations."
+seo_title: "Marketing Operations & MarTech Leader | George Murray"
+description: "George Murray is a Marketing Operations and MarTech leader heading a four-person team across five brands, with experience in CRM strategy, AI transformation and commercial performance."
 permalink: /about/
 ---
 
@@ -74,10 +75,10 @@ permalink: /about/
   <h2>Platform ownership and operational change at scale.</h2>
   <div class="prose">
     <p>I have led marketing technology and operations across multi-brand environments, including HubSpot ownership across five brands and a migration from Salesforce Marketing Cloud and Pardot to HubSpot. I have also represented marketing in CRM integration projects involving Salesforce and Microsoft Dynamics, mapping properties and designing workflows with technical stakeholders. The work supported teams across EMEA and North America.</p>
-    <p>I proposed and led the development of the Marketing Operations Control Centre (MOCC), a six-layer operating model bringing together quality assurance, production, data, intelligence and governance for a B2B SaaS business across five brands.</p>
-    <p>Other programmes have included lead management and sales handover, telephony and CRM integration, partner integrations and customer journey improvements.</p>
+    <p>I proposed and led the development of the <a href="{{ '/mocc/' | relative_url }}">Marketing Operations Control Centre (MOCC)</a>, a six-layer operating model bringing together quality assurance, production, data, intelligence and governance for a B2B SaaS business across five brands. The <a href="{{ '/mocc/case-study/' | relative_url }}">MOCC case study</a> explains how the model is being put into practice, including its governed AI-agent workflows.</p>
+    <p>Other programmes have included lead management and sales handover, telephony and CRM integration, partner integrations and customer journey improvements. Earlier platform work includes a <a href="{{ '/projects/hubspot-enterprise-implementation/' | relative_url }}">business-wide HubSpot Enterprise implementation</a> and a <a href="{{ '/projects/microsoft-dynamics-hubspot-integration/' | relative_url }}">HubSpot–Microsoft Dynamics integration</a>.</p>
   </div>
-  <p class="section-cta"><a href="{{ '/mocc/' | relative_url }}">View the MOCC operating model ↗</a> &nbsp; <a href="{{ '/projects/' | relative_url }}">Explore selected projects ↗</a> &nbsp; <a href="{{ '/projects/' | relative_url }}">See results and projects ↗</a></p>
+  <p class="section-cta"><a href="{{ '/mocc/case-study/' | relative_url }}">Read the MOCC case study ↗</a> &nbsp; <a href="{{ '/projects/' | relative_url }}">Explore results and projects ↗</a></p>
 </section>
 
 <section class="section">
