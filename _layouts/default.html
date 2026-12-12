@@ -161,13 +161,19 @@
       </button>
       <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
         <a class="mobile-home-link" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
-        <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
-        <a href="{{ '/marketing-operations/' | relative_url }}"{% if page.url == '/marketing-operations/' %} aria-current="page"{% endif %}>Marketing Ops</a>
-        <a href="{{ '/martech-strategy/' | relative_url }}"{% if page.url == '/martech-strategy/' %} aria-current="page"{% endif %}>MarTech</a>
-        <a href="{{ '/ai-marketing-operations/' | relative_url }}"{% if page.url == '/ai-marketing-operations/' %} aria-current="page"{% endif %}>AI</a>
-        <a href="{{ '/hubspot-south-wales/' | relative_url }}"{% if page.url == '/hubspot-south-wales/' %} aria-current="page"{% endif %}>HubSpot</a>
+        <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>Profile</a>
+        <a href="{{ '/marketing-operations/' | relative_url }}"{% if page.url == '/marketing-operations/' %} aria-current="page"{% endif %}>Marketing Operations</a>
+        <a href="{{ '/martech-strategy/' | relative_url }}"{% if page.url == '/martech-strategy/' %} aria-current="page"{% endif %}>MarTech Strategy</a>
+        <a href="{{ '/ai-marketing-operations/' | relative_url }}"{% if page.url == '/ai-marketing-operations/' %} aria-current="page"{% endif %}>AI in Marketing Ops</a>
+        <a href="{{ '/hubspot-south-wales/' | relative_url }}"{% if page.url == '/hubspot-south-wales/' %} aria-current="page"{% endif %}>HubSpot Expertise</a>
         <a href="{{ '/insights/' | relative_url }}"{% if page.url == '/insights/' or page.path contains 'articles/' %} aria-current="page"{% endif %}>Insights</a>
-        <a class="nav-contact" href="mailto:george@georgemurray.co.uk">Contact</a>
+        <details class="nav-contact-group">
+          <summary class="nav-contact">Contact</summary>
+          <div class="nav-contact-options">
+            <a href="mailto:george@georgemurray.co.uk">Email me</a>
+            <a href="https://www.linkedin.com/in/georgefwmurray/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
+          </div>
+        </details>
       </nav>
     </div>
   </header>
