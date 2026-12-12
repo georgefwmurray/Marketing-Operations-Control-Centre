@@ -15,7 +15,7 @@ redirect_from:
   - "/HubSpot-Expert-South-Wales.html"
 layout: default
 title: "HubSpot Expertise | Marketing Operations & MarTech"
-description: "Recognised HubSpot expertise grounded in real-world Marketing Operations: multi-brand platform ownership, CRM architecture, automation, integrations, optimisation and practical advisory support."
+description: "HubSpot expertise grounded in multi-brand platform ownership: CRM architecture, marketing automation, integrations and optimisation, with focused advisory and fractional support."
 ---
 
 <section class="page-hero">
@@ -52,7 +52,7 @@ description: "Recognised HubSpot expertise grounded in real-world Marketing Oper
     <article class="featured-project"><span class="project-category">CRM integration</span><strong class="project-result">40%</strong><h3>Less lead handover time</h3><p>Improved the marketing-to-sales handover through HubSpot and Microsoft Dynamics integration.</p><a class="text-link" href="/projects/microsoft-dynamics-hubspot-integration/">Read the integration case study →</a></article>
     <article class="featured-project"><span class="project-category">Lifecycle performance</span><strong class="project-result">+7%</strong><h3>MQL-to-SQL conversion</h3><p>Improved lead qualification and scoring to help sales teams focus on better-qualified opportunities.</p><a class="text-link" href="/projects/lead-scoring-model/">Read the lead-scoring case study →</a></article>
   </div>
-  <p class="section-cta"><a href="/projects/">Explore results and projects →</a></p>
+  <p class="section-cta"><a href="/projects/hubspot-enterprise-implementation/">Read the HubSpot Enterprise implementation case study →</a> &nbsp; <a href="/projects/">Explore results and projects →</a></p>
 </section>
 
 
@@ -65,6 +65,10 @@ description: "Recognised HubSpot expertise grounded in real-world Marketing Oper
     <article class="credential-card"><div class="credential-mark credential-mark--veriforce"><img src="https://cdn.prod.website-files.com/66be00df0cf7a170e88dda3f/66e5201b8a1df228f472ca25_Footer%20Logo%20Option%202.png" alt="Supered logo" loading="lazy"></div><div><span class="credential-type">Industry feature</span><h3>Supered podcast guest and editorial feature</h3><p>Featured in Supered’s Becoming Admin interview, sharing a practical perspective on choosing between native HubSpot functionality, third-party apps and custom integrations. <a href="https://www.supered.io/blog/hubspot-custom-integration/" target="_blank" rel="noopener noreferrer">Read the Supered feature ↗</a></p></div></article>
   </div>
   <p class="credential-footnote">These recognitions complement practical responsibility for HubSpot across five brands and a wider marketing organisation.</p>
+</section>
+
+<section class="content-section">
+  <div class="section-heading"><p class="eyebrow">The wider operating model</p><h2>HubSpot is one part of a well-run Marketing Operations function.</h2><p>Platform decisions work best when they connect to team capability, data, governance and commercial priorities. The <a href="/mocc/case-study/">Marketing Operations Control Centre case study</a> shows how I approach that wider operating model, including quality assurance and governed AI workflows. For the broader leadership remit, see my <a href="/leadership/">Marketing Operations leadership profile</a>.</p></div>
 </section>
 
 <section class="content-section">
