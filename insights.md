@@ -94,7 +94,7 @@ permalink: /insights/
   <div class="section-heading">
     <p class="eyebrow">AI governance &amp; business value</p>
     <h2>Applying AI with purpose and accountability.</h2>
-    <p>Practical thinking on where AI belongs in marketing operations, how to govern it responsibly and how to understand the value it creates.</p>
+    <p>Practical thinking on how AI-enabled work is orchestrated, where human review belongs, how agents are governed and how operational value should be measured. The <a href="{{ '/mocc/case-study/' | relative_url }}">MOCC case study</a> shows how these principles are being applied in a live multi-brand operating model.</p>
   </div>
   <div class="cards">
     <article class="card">
