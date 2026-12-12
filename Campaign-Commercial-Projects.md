@@ -2,6 +2,7 @@
 permalink: /projects/
 redirect_from:
   - "/Campaign-Commercial-Projects.html"
+  - "/Results.html"
   - "/results/"
 layout: default
 title: "Marketing Operations Results & Projects | George Murray"
