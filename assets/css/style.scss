@@ -598,3 +598,44 @@ h3 { font-size:1.2rem; margin:0 0 .6rem; }
 .content-section.prose { max-width:none; }
 .content-section.prose > * { max-width:760px; }
 .content-section.prose > .prose { max-width:760px; }
+
+
+/* Insights index: tighter article cards with a clear editorial hierarchy. */
+.insights-grid .card {
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  padding:1.25rem 1.3rem;
+}
+.insights-grid .card .kicker {
+  margin-bottom:.55rem;
+  font-size:.66rem;
+  line-height:1.4;
+}
+.insights-grid .card h2 {
+  margin:.15rem 0 .55rem;
+  font-size:clamp(1.05rem,1.25vw,1.22rem);
+  line-height:1.32;
+  letter-spacing:-.025em;
+}
+.insights-grid .card h2 a {
+  color:var(--ink);
+  text-decoration:none;
+}
+.insights-grid .card h2 a:hover {
+  color:var(--accent);
+}
+.insights-grid .card .article-meta {
+  margin:.1rem 0 .55rem;
+  font-size:.74rem;
+  color:var(--muted);
+}
+.insights-grid .card > p:not(.kicker):not(.article-meta):not(.section-cta) {
+  font-size:.86rem;
+  line-height:1.55;
+}
+.insights-grid .card .section-cta {
+  margin-top:auto;
+  padding-top:.8rem;
+  font-size:.82rem;
+}
