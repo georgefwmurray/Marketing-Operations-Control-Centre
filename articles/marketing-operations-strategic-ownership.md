@@ -5,7 +5,7 @@ description: "How a marketing operations leader turns commercial priorities into
 permalink: /insights/marketing-operations-strategic-ownership/
 publish_date: "2026-10-03"
 datePublished: "2026-10-03"
-last_modified_at: "2026-12-02"
+last_modified_at: "2026-12-12"
 ---
 
 <section class="page-hero">
