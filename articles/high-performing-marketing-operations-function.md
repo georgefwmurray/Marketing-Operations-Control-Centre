@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "What Does a High-Performing Marketing Operations Function Actually Look Like? | George Murray"
-description: "What distinguishes high-performing Marketing Operations: commercial alignment, operating-model design, performance insight, MarTech strategy, team capability and accountable AI."
+description: "A practical framework for assessing Marketing Operations performance: strategic alignment, commercial insight, technology value, team capability and accountable AI."
 permalink: /insights/high-performing-marketing-operations-function/
 publish_date: "2026-10-31"
 datePublished: "2026-10-31"
@@ -12,7 +12,7 @@ last_modified_at: "2026-12-02"
 <section class="page-hero">
   <p class="eyebrow">Marketing operations · Leadership</p>
   <h1>What does a high-performing Marketing Operations function actually look like?</h1>
-  <p class="page-lead">Marketing Operations is often associated with CRM administration, campaign execution and reporting. But its real value is much broader: connecting marketing strategy to the people, processes, data and technology needed to deliver measurable business results.</p>
+  <p class="page-lead">How can you tell whether Marketing Operations is genuinely high-performing? Look beyond platforms managed and work completed to assess its strategic influence, commercial contribution, operational effectiveness and ability to build capability across marketing.</p>
   <div class="page-hero-identity"><img src="/assets/images/george-murray-profile.jpg?v=2" alt="George Murray" width="76" height="76" loading="eager" decoding="async"><span><strong>George Murray</strong><small>Marketing Operations &amp; MarTech · South Wales</small></span></div>
   <div class="hero-tags"><span>Marketing Operations</span><span>Operating model</span><span>Leadership</span></div>
   <p class="article-meta">Published 31 October 2026 · George Murray · Marketing Operations &amp; MarTech</p>
@@ -21,7 +21,7 @@ last_modified_at: "2026-12-02"
 <section class="content-section prose">
 <p>Marketing Operations is often seen as the function that keeps marketing systems running: managing the CRM, building automation, maintaining data and producing reports. That describes what it does, not what it is for.</p>
 <p>A high-performing Marketing Operations function understands the business, translates commercial priorities into operational capability, and gives marketing the structure, data and technology to deliver measurable results. It is judged not by how much it manages, but by how much better marketing performs because it exists.</p>
-<p>That requires a different way of thinking about the function: not simply as a technical support team, but as an operational and strategic partner to marketing leadership.</p>
+<p>That requires a shift in how performance is judged. This article is an assessment framework for leaders reviewing an existing function, rather than a step-by-step guide to designing its structure. For the design process, see <a href="{{ '/insights/designing-marketing-operations-function/' | relative_url }}">Designing a Marketing Operations Function</a>; for the wider discipline, use the <a href="{{ '/marketing-operations/' | relative_url }}">Marketing Operations guide</a>.</p>
 
 <h2>1. Start with business priorities, not technology</h2>
 <p>One of the biggest mistakes an organisation can make is defining its Marketing Operations strategy around the technology it owns.</p>
@@ -32,7 +32,7 @@ last_modified_at: "2026-12-02"
 <p>That means being involved early in planning, rather than being brought in once someone has already decided what needs to be built.</p>
 <p>It also means being prepared to challenge requests. Not every problem needs another platform, automation or dashboard. Sometimes the answer is a clearer process, better ownership or a more consistent definition of success.</p>
 
-<h2>2. Build an operating model people can work within</h2>
+<h2>2. Test whether the operating model works in practice</h2>
 <p>A strategy only becomes useful when people understand how to put it into practice.</p>
 <p>A strong Marketing Operations function establishes the operating model that connects marketing teams, activities and responsibilities.</p>
 <p>This includes:</p>
@@ -81,7 +81,7 @@ last_modified_at: "2026-12-02"
 <p>The question changes from <em>What can this platform do?</em> to <em>What does the business need, and what is the best way to deliver it?</em></p>
 <p>That distinction matters. It encourages better investment decisions and helps ensure technology remains an enabler of performance rather than a source of unnecessary complexity.</p>
 
-<h2>5. Build capability, not dependency</h2>
+<h2>5. Build capability beyond individual experts</h2>
 <p>A Marketing Operations function should not become a bottleneck where every decision, request or technical task depends on one person.</p>
 <p>As the function develops, its focus should shift towards building capability across the team.</p>
 <p>That means establishing clear responsibilities, developing technical and commercial understanding, documenting important processes and giving people ownership of outcomes.</p>
@@ -99,7 +99,7 @@ last_modified_at: "2026-12-02"
 <p>Not every process should be automated, and not every AI-generated output should be trusted without review.</p>
 <p>The objective is not to maximise the number of tools or agents in use. It is to improve how work gets done, release capacity for higher-value activity and make the function more effective as it scales.</p>
 
-<h2>7. Measure Marketing Operations' own contribution</h2>
+<h2>7. Measure whether the function is making a difference</h2>
 <p>Marketing Operations should be able to demonstrate its value, just as it expects other marketing functions to demonstrate theirs.</p>
 <p>That means looking beyond the number of campaigns supported, workflows built or tickets completed.</p>
 <p>Useful measures might include:</p>
@@ -117,7 +117,7 @@ last_modified_at: "2026-12-02"
 
 <h2>A practical example: measuring the impact of an AI-enabled operating model</h2>
 <p>The principles above are not theoretical. In my own Marketing Operations Control Centre work, the focus has been on changing the operating model and measuring what improves, rather than counting automations.</p>
-<p>One established commercial measure was a <strong>50% reduction in external content spend</strong>, achieved by changing the balance between internal capability and external production.</p>
+<p>The work has also involved changing the balance between internal capability and external production. I am not attaching a percentage saving to that change here because the baseline and attribution need to be defined before it can be presented as a verified financial result.</p>
 <p>At workflow level, one repeatable onboarding-asset preparation process reduced from around <strong>two hours to around 20 minutes</strong>. That is a reduction in preparation time for that specific workflow, not a claim that every asset or activity takes the same amount of time. Outputs still go through human review before they are used.</p>
 <p>These measures describe different kinds of value. The spend reduction is a direct cost outcome; the shorter preparation time is operational capacity released. They should be reported separately rather than combined into an assumed financial saving.</p>
 
