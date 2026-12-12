@@ -18,8 +18,8 @@ last_modified_at: "2026-12-02"
 </section>
 
 <section class="content-section prose">
-<h2>Make the operating model explicit</h2>
-<p>I lead HubSpot operations across five brands, supporting a 25-person marketing organisation across EMEA and North America. At that scale, informal agreements stop working. Teams need clarity about ownership of platforms, data, integrations and decisions about change, with specialist teams involved where enterprise controls apply.</p>
+<h2>Start with the decisions that need to be shared</h2>
+<p>This is a practical account of applying a multi-brand model, rather than a general guide to designing a Marketing Operations team. I lead HubSpot operations across five brands, supporting a 25-person marketing organisation across EMEA and North America. At that scale, informal agreements stop working. Teams need clarity about ownership of platforms, data, integrations and decisions about change, with specialist teams involved where enterprise controls apply.</p>
 
 <h2>Standardise the foundations</h2>
 <p>Some things should be consistent across brands: data definitions, lifecycle stages, quality expectations and reporting. Shared standards make performance easier to compare, reduce avoidable rework and help teams move between brands without relearning core processes.</p>
@@ -35,11 +35,11 @@ last_modified_at: "2026-12-02"
 
 <h2>Measure the outcomes that matter</h2>
 <p>I track response and handover time, conversion through lifecycle stages, campaign delivery quality and external spend. I keep different types of value separate: direct reductions in external spend, capacity released for other work, and wider quality or reliability improvements.</p>
-<p>One operational improvement programme contributed to a 50% reduction in external content spend. I avoid publishing internal cost baselines or combining cash reductions with capacity estimates. A useful value model explains what changed, how it was measured and how confidently the result can be attributed.</p>
+<p>Operational improvement should be measured carefully. I distinguish direct reductions in external spend from capacity released for other work, and avoid presenting a percentage saving without a clear baseline and attribution. A useful value model explains what changed, how it was measured and how confidently the result can be attributed.</p>
 
 <h2>Make governance part of normal operations</h2>
 <p>Good governance should be proportionate and practical. People need to understand who is accountable, what requires approval and where human judgement remains essential. Clear standards and ownership help new tools and processes remain dependable without creating unnecessary administration.</p>
 <p>The common thread is simple: standardise what makes the system reliable, protect what makes each brand distinct, and give people clear ownership of both.</p>
-<p><a href="{{ '/about/' | relative_url }}">Read about my experience</a> or explore the <a href="{{ '/projects/responseiq-telephony-integration/' | relative_url }}">Response iQ</a> and <a href="{{ '/projects/microsoft-dynamics-hubspot-integration/' | relative_url }}">Dynamics integration</a> case studies.</p>
+<p>For the wider principles, see the <a href="{{ '/marketing-operations/' | relative_url }}">Marketing Operations guide</a> and the article on <a href="{{ '/insights/designing-marketing-operations-function/' | relative_url }}">designing the function</a>. For related evidence, read about my <a href="{{ '/about/' | relative_url }}">experience</a> or explore the <a href="{{ '/projects/responseiq-telephony-integration/' | relative_url }}">Response iQ</a> and <a href="{{ '/projects/microsoft-dynamics-hubspot-integration/' | relative_url }}">Dynamics integration</a> case studies.</p>
 <p>See how these principles are applied in the <a href="{{ '/mocc/case-study/' | relative_url }}">MOCC multi-brand operating-model case study</a>, and how they fit into my wider <a href="{{ '/leadership/' | relative_url }}">marketing operations leadership and MarTech strategy</a>.</p>
 </section>
