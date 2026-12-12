@@ -52,7 +52,7 @@ description: "George Murray is a marketing operations and MarTech leader special
   <p class="section-intro">A selection of work across marketing platforms, operating processes and commercial performance.</p>
   <div class="cards">
     <article class="card"><p class="kicker">AI operating model</p><h3>Marketing Operations Control Centre</h3><p>Proposed and led a six-layer operating model for a B2B SaaS business across five brands, connecting quality, production, data, insight and governance.</p><p class="section-cta"><a href="/mocc/case-study/">Read the MOCC leadership case study ↗</a> · <a href="/mocc/">Explore the six-layer model ↗</a></p></article>
-    <article class="card"><p class="kicker">Platform transformation</p><h3>Enterprise MarTech and CRM</h3><p>HubSpot platform ownership across five brands, a migration from Salesforce Marketing Cloud and Pardot, and marketing-side involvement in Salesforce and Microsoft Dynamics integration projects.</p><p class="section-cta"><a href="/leadership/">Leadership experience ↗</a></p></article>
+    <article class="card"><p class="kicker">Platform transformation</p><h3>Enterprise MarTech and CRM</h3><p>HubSpot platform ownership across five brands, a migration from Salesforce Marketing Cloud and Pardot, and marketing-side involvement in Salesforce and Microsoft Dynamics integration projects.</p><p class="section-cta"><a href="/leadership/">Leadership experience ↗</a> · <a href="{{ '/hubspot-south-wales/' | relative_url }}">HubSpot platform experience ↗</a></p></article>
     <article class="card"><p class="kicker">Commercial performance</p><h3>Lifecycle and revenue programmes</h3><p>Work across lead management, partner integrations, customer journeys and conversion, including an increase in day-one contact rate from 32% to 87%.</p><p class="section-cta"><a href="/projects/">View selected projects ↗</a></p></article>
   </div>
   <p class="section-cta"><a href="{{ '/projects/' | relative_url }}">Explore results and projects ↗</a></p>
@@ -90,7 +90,7 @@ description: "George Murray is a marketing operations and MarTech leader special
     <article class="card"><p class="kicker">Professional learning</p><h3>13 HubSpot Academy certifications</h3><p>Formal learning across HubSpot administration, reporting, revenue operations, marketing and sales disciplines.</p></article>
     <article class="card"><p class="kicker">Mentoring and AI · 2026</p><h3>HubSpot Agents in Action</h3><p>Selected by HubSpot as a mentor for its Agents in Action programme, alongside the Veriforce AI Mentor role.</p></article>
   </div>
-  <p class="section-cta"><a href="{{ '/about/' | relative_url }}">See certifications, mentoring and career experience ↗</a></p>
+  <p class="section-cta"><a href="{{ '/hubspot-south-wales/' | relative_url }}">Explore HubSpot expertise and recognition ↗</a> · <a href="{{ '/about/' | relative_url }}">See wider career experience ↗</a></p>
 </section>
 
 <section class="section" id="principles">
