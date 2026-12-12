@@ -82,6 +82,32 @@ description: "A case study in marketing operations strategy, MarTech transformat
 
 <section class="content-section">
   <div class="section-heading">
+    <p class="eyebrow">Implementation in practice</p>
+    <h2>From an operating model to 15 live AI agents.</h2>
+    <p>MOCC has developed beyond an architecture into a working set of specialist capabilities. Fifteen AI agents are in live use across marketing workflows. They are not one autonomous system: each supports a defined activity within the wider operating model.</p>
+  </div>
+  <div class="prose">
+    <p>Examples include email and webpage quality assurance, content production, WordPress support, preparation of data imports from SSRS into HubSpot, onboarding communication packs and the use of Microsoft Clarity interaction data. The public <a href="/mocc/">MOCC capability map</a> describes the roles these capabilities perform without publishing internal agent identifiers or configuration.</p>
+    <p>The operating discipline matters as much as the agents themselves. Capabilities are recorded in a central repository, have named ownership, are documented and are monitored. New requests are assessed for duplication and suitability before development; live execution issues are reviewed and escalated. Human approval remains part of the workflow where actions affect customers or important business data. Final email sends and final data imports remain under human control.</p>
+  </div>
+  <div class="section-heading">
+    <p class="eyebrow">Operational evidence</p>
+    <h2>Measure the change in the work.</h2>
+    <p>Several practical indicators show how the model is changing operational activity. They describe different types of value and should not be combined into a single financial saving.</p>
+  </div>
+  <div class="prose">
+    <ul>
+      <li><strong>Email quality assurance:</strong> around 30 minutes of manual checking time saved per email. Copilot Studio estimated approximately 56 hours of QA time saved during November; this is a platform estimate, not a verified cash saving.</li>
+      <li><strong>Onboarding communications:</strong> turnaround reduced from a three-day service-level target to around one hour, including human review and approval.</li>
+      <li><strong>Blog production:</strong> a process that previously involved around two hours of manual production now focuses on reviewing and amending the prepared draft.</li>
+      <li><strong>Customer interaction insight:</strong> Microsoft Clarity interaction history available to the team increased from three days to 30 days.</li>
+    </ul>
+    <p>These measures represent time released, faster turnaround and improved information availability. They are not all direct cost reductions, and the November QA estimate is explicitly identified as an estimate.</p>
+  </div>
+</section>
+
+<section class="content-section">
+  <div class="section-heading">
     <p class="eyebrow">Governance principles</p>
     <h2>Build trust and accountability into the model.</h2>
   </div>
