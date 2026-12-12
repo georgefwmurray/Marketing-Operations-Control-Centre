@@ -692,7 +692,7 @@ h3 { font-size:1.2rem; margin:0 0 .6rem; }
   padding:.45rem .85rem;
   border:1px solid var(--line);
   border-radius:5px;
-  background:#fff;
+  background:var(--paper);
   box-shadow:0 12px 28px rgba(25,40,32,.10);
 }
 .site-nav .nav-dropdown-menu a {
