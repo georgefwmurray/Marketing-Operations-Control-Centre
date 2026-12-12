@@ -158,5 +158,5 @@ dateModified: "2026-12-04"
 <p>MarTech is the technology and architecture that supports marketing activity. Marketing Operations is broader: it connects technology with people, processes, data, governance and performance so the marketing organisation can operate effectively.</p>
 
 <p>The principles in this article connect to my wider thinking on <a href="{{ '/insights/high-performing-marketing-operations-function/' | relative_url }}">what a high-performing Marketing Operations function looks like</a>, <a href="{{ '/insights/marketing-operations-strategic-ownership/' | relative_url }}">moving from delivery to strategic ownership</a> and <a href="{{ '/insights/multi-brand-marketing-operations-operating-model/' | relative_url }}">building a multi-brand operating model</a>.</p>
-<p>For a practical example, explore the <a href="{{ '/mocc/case-study/' | relative_url }}">Marketing Operations Control Centre case study</a>.</p>
+<p>For an overview of the wider discipline, visit the <a href="{{ '/marketing-operations/' | relative_url }}">Marketing Operations guide</a>. For a practical example, explore the <a href="{{ '/mocc/case-study/' | relative_url }}">Marketing Operations Control Centre case study</a>.</p>
 </section>
