@@ -28,7 +28,7 @@ permalink: /insights/
     <h2>Designing the function and how it works.</h2>
     <p>Building the strategic ownership, team capability, structures and shared ways of working that connect marketing activity to business priorities.</p>
   </div>
-  <div class="cards">
+  <div class="cards insights-grid">
     <article class="card">
       <p class="kicker">Leadership · Marketing Operations</p>
       <h2><a href="{{ '/insights/high-performing-marketing-operations-function/' | relative_url }}">What does a high-performing Marketing Operations function actually look like?</a></h2>
@@ -66,7 +66,7 @@ permalink: /insights/
     <h2>Connecting technology to outcomes.</h2>
     <p>Exploring the architecture, platforms and orchestration approaches that shape how modern marketing work gets done.</p>
   </div>
-  <div class="cards">
+  <div class="cards insights-grid">
     <article class="card">
       <p class="kicker">MarTech strategy · Architecture and operating models</p>
       <h2><a href="{{ '/insights/beyond-the-crm-martech-architecture-operating-model/' | relative_url }}">Beyond the CRM: Why Your MarTech Architecture Is Really an Operating Model</a></h2>
@@ -97,7 +97,7 @@ permalink: /insights/
     <h2>Applying AI with purpose and accountability.</h2>
     <p>Practical thinking on how AI-enabled work is orchestrated, where human review belongs, how agents are governed and how operational value should be measured. The <a href="{{ '/mocc/case-study/' | relative_url }}">MOCC case study</a> shows how these principles are being applied in a live multi-brand operating model.</p>
   </div>
-  <div class="cards">
+  <div class="cards insights-grid">
     <article class="card">
       <p class="kicker">AI governance · Marketing operations</p>
       <h2><a href="{{ '/insights/human-in-the-loop-marketing-operations/' | relative_url }}">Human in the Loop: Where People Belong in AI-Enabled Marketing Operations</a></h2>
@@ -128,6 +128,6 @@ permalink: /insights/
     <h2>From ideas to practical application.</h2>
     <p>If you're interested in how Marketing Operations leadership, technology and AI governance come together in practice, explore the work behind the Marketing Operations Control Centre or learn more about my experience.</p>
     <p><a href="{{ '/marketing-operations/' | relative_url }}">Marketing Operations strategy and operating models ↗</a> &nbsp; <a href="{{ '/martech-strategy/' | relative_url }}">MarTech Strategy &amp; Architecture ↗</a></p>
-    <p><a href="{{ '/mocc/case-study/' | relative_url }}">Explore the MOCC case study ↗</a> &nbsp; <a href="{{ '/about/' | relative_url }}">About my work and experience ↗</a></p><p><a href="{{ '/mocc/case-study/' | relative_url }}">Explore the MOCC case study ↗</a> &nbsp; <a href="{{ '/about/' | relative_url }}">About my work and experience ↗</a></p>
+    <p><a href="{{ '/mocc/case-study/' | relative_url }}">Explore the MOCC case study ↗</a> &nbsp; <a href="{{ '/about/' | relative_url }}">About my work and experience ↗</a></p>
   </div>
 </section>
