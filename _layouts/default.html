@@ -161,10 +161,17 @@
       </button>
       <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
         <a class="mobile-home-link" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
-        <a href="{{ '/marketing-operations/' | relative_url }}"{% if page.url == '/marketing-operations/' %} aria-current="page"{% endif %}>Marketing Operations</a>
-        <a href="{{ '/martech-strategy/' | relative_url }}"{% if page.url == '/martech-strategy/' %} aria-current="page"{% endif %}>MarTech Strategy</a>
-        <a href="{{ '/ai-marketing-operations/' | relative_url }}"{% if page.url == '/ai-marketing-operations/' %} aria-current="page"{% endif %}>AI in Marketing Ops</a>
+        <details class="nav-dropdown">
+          <summary class="nav-dropdown-trigger"{% if page.url == '/marketing-operations/' or page.url == '/martech-strategy/' or page.url == '/ai-marketing-operations/' %} aria-current="page"{% endif %}>Expertise</summary>
+          <div class="nav-dropdown-menu">
+            <a href="{{ '/marketing-operations/' | relative_url }}"{% if page.url == '/marketing-operations/' %} aria-current="page"{% endif %}>Marketing Operations</a>
+            <a href="{{ '/martech-strategy/' | relative_url }}"{% if page.url == '/martech-strategy/' %} aria-current="page"{% endif %}>MarTech Strategy</a>
+            <a href="{{ '/ai-marketing-operations/' | relative_url }}"{% if page.url == '/ai-marketing-operations/' %} aria-current="page"{% endif %}>AI in Marketing Ops</a>
+          </div>
+        </details>
+        <a href="{{ '/leadership/' | relative_url }}"{% if page.url == '/leadership/' %} aria-current="page"{% endif %}>Leadership</a>
         <a href="{{ '/hubspot-south-wales/' | relative_url }}"{% if page.url == '/hubspot-south-wales/' %} aria-current="page"{% endif %}>HubSpot Expertise</a>
+        <a href="{{ '/projects/' | relative_url }}"{% if page.url == '/projects/' or page.path contains 'Campaign & Commercial Projects/' %} aria-current="page"{% endif %}>Projects</a>
         <a href="{{ '/insights/' | relative_url }}"{% if page.url == '/insights/' or page.path contains 'articles/' %} aria-current="page"{% endif %}>Insights</a>
         <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
         <a href="https://www.linkedin.com/in/georgefwmurray/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
