@@ -5,8 +5,8 @@ description: "A practical framework for assessing Marketing Operations performan
 permalink: /insights/high-performing-marketing-operations-function/
 publish_date: "2026-10-31"
 datePublished: "2026-10-31"
-dateModified: "2026-12-02"
-last_modified_at: "2026-12-02"
+dateModified: "2026-12-12"
+last_modified_at: "2026-12-12"
 ---
 
 <section class="page-hero">
@@ -142,5 +142,5 @@ last_modified_at: "2026-12-02"
 <h3>How do you measure the value of Marketing Operations?</h3>
 <p>Look at outcomes rather than volume of work. Useful measures include lead quality and conversion, speed of sales follow-up, pipeline visibility, technology adoption, reduced manual effort and cost, data quality, and the capacity released for strategic work.</p>
 
-<p>For a structured overview of the discipline, visit the <a href="{{ '/marketing-operations/' | relative_url }}">Marketing Operations guide</a>. See how these principles work in practice in the <a href="{{ '/mocc/case-study/' | relative_url }}">Marketing Operations Control Centre case study</a>, explore my <a href="{{ '/leadership/' | relative_url }}">marketing operations leadership and strategy</a>, or <a href="{{ '/insights/' | relative_url }}">read more Insights articles</a>.</p>
+<p>For a structured overview of the discipline, visit the <a href="{{ '/marketing-operations/' | relative_url }}">Marketing Operations guide</a>. If you are designing a function, read <a href="{{ '/insights/designing-marketing-operations-function/' | relative_url }}">the function-design guide</a>; for multi-brand implementation, see <a href="{{ '/insights/multi-brand-marketing-operations-operating-model/' | relative_url }}">the multi-brand operating-model article</a>; and for leadership decisions, explore <a href="{{ '/insights/marketing-operations-strategic-ownership/' | relative_url }}">strategic ownership</a>. See how these principles work in practice in the <a href="{{ '/mocc/case-study/' | relative_url }}">Marketing Operations Control Centre case study</a> or explore my <a href="{{ '/leadership/' | relative_url }}">leadership profile</a>.</p>
 </section>
