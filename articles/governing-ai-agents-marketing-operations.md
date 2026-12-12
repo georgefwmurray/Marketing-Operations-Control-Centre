@@ -5,7 +5,7 @@ description: "How I approach AI governance in marketing operations through clear
 permalink: /insights/governing-ai-agents-marketing-operations/
 publish_date: "2026-10-17"
 datePublished: "2026-10-17"
-last_modified_at: "2026-12-02"
+last_modified_at: "2026-12-12"
 ---
 
 <section class="page-hero">
@@ -37,9 +37,13 @@ last_modified_at: "2026-12-02"
 <p>Platforms change, source data shifts and business rules are updated. A workflow that was useful can quietly become unreliable or unnecessary. Review whether it is still needed, whether its information remains current and whether the outcomes justify the effort required to maintain it.</p>
 <p>New ideas should be assessed against business value, delivery effort, reliability, risk and overlap with capabilities already available. Not every request needs a new agent; sometimes an existing platform feature or a simpler process is the better answer.</p>
 
+<h2>What this looks like in practice</h2>
+<p>In the Marketing Operations Control Centre, 15 specialist AI agents are in live use across marketing workflows. Governance is supported through a central repository, named ownership, a defined intake and review process, checks for duplication, maintained documentation and daily monitoring of live executions with escalation when issues arise.</p>
+<p>This is deliberately more than a list of tools. The operating discipline makes it possible to understand what each capability is for, who is responsible for it and how it is reviewed. Human approval remains in place for actions that affect customers or important business data. The <a href="{{ '/mocc/case-study/' | relative_url }}">MOCC case study</a> sets out the implementation and the distinction between active capabilities and planned development.</p>
+
 <h2>What I would tell another operations leader</h2>
 <ul><li>Define the business purpose and accountable owner before building.</li><li>Set controls according to the consequences of failure.</li><li>Keep human approval for decisions that need judgement.</li><li>Review whether each automation remains useful and trustworthy.</li></ul>
 <p>The aim is not to maximise the number of agents. It is to make useful automation understandable, dependable and accountable for the teams who rely on it.</p>
-<p><a href="{{ '/mocc/case-study/' | relative_url }}">Read the MOCC leadership case study</a> or <a href="{{ '/results/' | relative_url }}">explore selected outcomes</a>.</p>
+<p>Read the <a href="{{ '/mocc/case-study/' | relative_url }}">MOCC implementation case study</a>, explore <a href="{{ '/projects/' | relative_url }}">selected results and projects</a>, or compare this approach with <a href="{{ '/insights/human-in-the-loop-marketing-operations/' | relative_url }}">the practical design of human review</a>.</p>
 <p>Explore the wider <a href="{{ '/leadership/' | relative_url }}">marketing operations leadership and MarTech strategy</a> behind this approach to governance.</p>
 </section>
