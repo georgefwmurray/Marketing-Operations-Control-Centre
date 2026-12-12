@@ -68,6 +68,10 @@ description: "HubSpot expertise grounded in multi-brand platform ownership: CRM 
 </section>
 
 <section class="content-section">
+  <div class="section-heading"><p class="eyebrow">MarTech strategy and architecture</p><h2>Connect HubSpot to the wider technology environment.</h2><p>HubSpot is one part of a connected MarTech ecosystem. My broader approach to platform strategy, CRM integration, data ownership and technology roadmaps is set out in the <a href="/martech-strategy/">MarTech Strategy &amp; Architecture guide</a>.</p></div>
+</section>
+
+<section class="content-section">
   <div class="section-heading"><p class="eyebrow">The wider operating model</p><h2>HubSpot is one part of a well-run Marketing Operations function.</h2><p>Platform decisions work best when they connect to team capability, data, governance and commercial priorities. The <a href="/mocc/case-study/">Marketing Operations Control Centre case study</a> shows how I approach that wider operating model, including quality assurance and governed AI workflows. For the broader leadership remit, see my <a href="/leadership/">Marketing Operations leadership profile</a>.</p></div>
 </section>
 
