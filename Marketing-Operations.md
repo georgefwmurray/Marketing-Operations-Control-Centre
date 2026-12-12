@@ -164,6 +164,16 @@ description: "A practical guide to Marketing Operations: how to design the funct
       <h3><a href="{{ '/insights/human-in-the-loop-marketing-operations/' | relative_url }}">Human in the Loop</a></h3>
       <p>Where human judgement, review and accountability belong in AI-enabled operations.</p>
     </article>
+    <article class="card">
+      <p class="kicker">Agent governance</p>
+      <h3><a href="{{ '/insights/governing-ai-agents-marketing-operations/' | relative_url }}">Governing AI Agents</a></h3>
+      <p>Ownership, permissions, monitoring and lifecycle controls for useful, dependable agents.</p>
+    </article>
+    <article class="card">
+      <p class="kicker">Business value</p>
+      <h3><a href="{{ '/insights/measuring-the-business-value-of-ai-automation/' | relative_url }}">Measuring AI Automation</a></h3>
+      <p>Separate released capacity, direct cost reduction, quality and operational control.</p>
+    </article>
   </div>
 </section>
 
