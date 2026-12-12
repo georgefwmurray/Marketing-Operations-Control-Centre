@@ -19,7 +19,7 @@ permalink: /about/
 
 <section class="section">
   <p class="eyebrow">Leadership profile</p>
-  <div class="split">
+  <div class="about-profile-intro">
     <div><h2>Start with the business problem.</h2></div>
     <div class="prose">
       <p>I work across marketing, commercial teams and technology. I set direction, make platform and process decisions, and lead the delivery needed to turn those decisions into day-to-day improvements.</p>
