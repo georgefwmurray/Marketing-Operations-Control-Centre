@@ -127,6 +127,8 @@ dateModified: "2026-12-11"
 
 <p>Sometimes the right move is the newest platform. Often it's simplifying, fixing a process, or making better use of what you already own.</p>
 
+<p>For a broader practical framework covering platform strategy, integration design, governance and technology roadmaps, see the <a href="{{ '/martech-strategy/' | relative_url }}">MarTech Strategy &amp; Architecture guide</a>.</p>
+
 <h2>The real value of MarTech</h2>
 
 <p>You can't judge the maturity of a MarTech environment by counting platforms.</p>
