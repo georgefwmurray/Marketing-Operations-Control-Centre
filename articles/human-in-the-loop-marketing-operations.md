@@ -5,7 +5,7 @@ description: "AI agents can prepare, check and recommend. People stay accountabl
 permalink: /insights/human-in-the-loop-marketing-operations/
 publish_date: "2026-11-21"
 datePublished: "2026-11-21"
-last_modified_at: "2026-12-02"
+last_modified_at: "2026-12-12"
 author: George Murray
 category: AI governance
 tags:
@@ -95,6 +95,8 @@ Every automated capability should have a named owner who understands its purpose
 
 That is why I treat human oversight as part of the design of the operating model, not as a safeguard added at the end. It is one of the governance principles behind my [Marketing Operations Control Centre](/mocc/): keep people in control, and keep accountability explicit.
 
+In MOCC, quality-assurance capabilities can prepare checks and highlight issues, but people remain responsible for decisions that affect live activity. Final email sends and final data imports remain human-controlled. Onboarding communications also retain a human review and approval step. The [MOCC case study](/mocc/case-study/) describes how those controls sit within the wider operating model.
+
 ## Measure the oversight itself
 
 Oversight should be measured, like anything else in operations. A few useful signals:
@@ -146,6 +148,8 @@ The person or team that owns the process. Accountability stays with people, whic
 
 - [From Marketing Automation to Marketing Orchestration](/insights/marketing-automation-to-marketing-orchestration/)
 - [The Marketing Operations Control Centre: a six-layer operating model](/mocc/)
+- [Governing AI agents in Marketing Operations](/insights/governing-ai-agents-marketing-operations/)
+- [Measuring the business value of AI automation](/insights/measuring-the-business-value-of-ai-automation/)
 - [Marketing operations leadership and MarTech strategy](/leadership/)
 - [All Insights](/insights/)
 
