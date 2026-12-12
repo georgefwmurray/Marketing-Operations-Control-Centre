@@ -5,7 +5,7 @@ description: "Automation speeds up tasks. Orchestration coordinates platforms, A
 permalink: /insights/marketing-automation-to-marketing-orchestration/
 publish_date: "2026-11-14"
 datePublished: "2026-11-14"
-last_modified_at: "2026-12-02"
+last_modified_at: "2026-12-12"
 author: George Murray
 category: Marketing operations
 tags:
@@ -198,6 +198,8 @@ Where is work being duplicated? Which hand-offs create delays? Where does inform
 
 Those questions should shape the architecture, not the other way around.
 
+In the Marketing Operations Control Centre, this approach has moved beyond a conceptual model. Fifteen specialist AI agents are in live use across marketing workflows, supported by a central capability repository, named ownership, documentation, monitoring and human review. The agents support defined activities such as quality assurance, content and data operations; they are not a single autonomous system. Five of the six MOCC layers are active, with the Knowledge layer still in planning. The <a href="{{ '/mocc/case-study/' | relative_url }}">MOCC case study</a> explains the operating model and the evidence behind it.
+
 ## Orchestration needs governance, not just connectivity
 
 There is a risk in treating orchestration as simply connecting more tools and giving AI more permissions.
@@ -269,6 +271,9 @@ No. Effective orchestration identifies where technology can handle repetitive or
 
 - [Human in the Loop: Where People Belong in AI-Enabled Marketing Operations](/insights/human-in-the-loop-marketing-operations/)
 - [The Marketing Operations Control Centre: a six-layer operating model](/mocc/)
+- [Governing AI agents in Marketing Operations](/insights/governing-ai-agents-marketing-operations/)
+- [Measuring the business value of AI automation](/insights/measuring-the-business-value-of-ai-automation/)
+- [Headless Marketing and interface-independent MarTech](/insights/headless-marketing-interface-independent/)
 - [Marketing operations leadership and MarTech strategy](/leadership/)
 - [All Insights](/insights/)
 
