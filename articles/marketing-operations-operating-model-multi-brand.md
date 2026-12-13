@@ -5,7 +5,7 @@ description: "How I balance shared standards, brand flexibility, team capability
 permalink: /insights/multi-brand-marketing-operations-operating-model/
 publish_date: "2026-10-10"
 datePublished: "2026-10-10"
-last_modified_at: "2026-12-12"
+last_modified_at: "2026-12-13"
 ---
 
 <section class="page-hero">
@@ -27,7 +27,7 @@ last_modified_at: "2026-12-12"
 
 <h2>Connect marketing and sales processes</h2>
 <p>CRM and automation work best when they support the whole lead journey. Agree how leads are captured, qualified, routed and measured, then use reporting to find where the process breaks.</p>
-<p>Analysis showed that leads contacted on the day they enquired were much more likely to progress. A coordinated callback process and CRM integration increased the day-one contact rate from 32% to 87%, while improving PPC lead-to-sale conversion from 36% to 44%. The integration also reduced average lead-to-sales handover time by 40%.</p>
+<p>Analysis showed that leads contacted on the day they enquired were much more likely to progress. A coordinated callback process and telephony/CRM integration increased the day-one contact rate from 32% to 87%, while improving PPC lead-to-sale conversion from 36% to 44%. Separately, the Dynamics–HubSpot integration reduced average lead-to-sales handover time from seven days to four (approximately 43%).</p>
 
 <h2>Build capability within the team</h2>
 <p>A central function should make the wider team more effective, not create a queue for every small change. I supported the development of a colleague from internship into a full-time digital operations role, building technical capability and creating more ownership within the team.</p>
