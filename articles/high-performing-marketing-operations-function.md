@@ -5,8 +5,8 @@ description: "A practical framework for assessing Marketing Operations performan
 permalink: /insights/high-performing-marketing-operations-function/
 publish_date: "2026-10-31"
 datePublished: "2026-10-31"
-dateModified: "2026-12-12"
-last_modified_at: "2026-12-12"
+dateModified: "2026-12-13"
+last_modified_at: "2026-12-13"
 ---
 
 <section class="page-hero">
@@ -118,8 +118,9 @@ last_modified_at: "2026-12-12"
 <h2>A practical example: measuring the impact of an AI-enabled operating model</h2>
 <p>The principles above are not theoretical. In my own Marketing Operations Control Centre work, the focus has been on changing the operating model and measuring what improves, rather than counting automations.</p>
 <p>The work has also involved changing the balance between internal capability and external production. I am not attaching a percentage saving to that change here because the baseline and attribution need to be defined before it can be presented as a verified financial result.</p>
-<p>At workflow level, one repeatable onboarding-asset preparation process reduced from around <strong>two hours to around 20 minutes</strong>. That is a reduction in preparation time for that specific workflow, not a claim that every asset or activity takes the same amount of time. Outputs still go through human review before they are used.</p>
-<p>These measures describe different kinds of value. The spend reduction is a direct cost outcome; the shorter preparation time is operational capacity released. They should be reported separately rather than combined into an assumed financial saving.</p>
+<p>Fifteen specialist AI agents are now in live use across marketing workflows, supported by a central repository, named owners, documentation and monitoring. Five of the six MOCC layers are active; the Knowledge layer remains in planning. The number of agents is not itself a measure of success. What matters is the operational change they support.</p>
+<p>For example, one repeatable campaign onboarding-asset preparation process reduced from around <strong>two hours to around 20 minutes</strong>. Separately, onboarding communication turnaround moved from a three-day service-level target to around <strong>one hour</strong>, including human review and approval. Website interaction history available to the team increased from three days to 30 days through the use of Microsoft Clarity data. These are distinct improvements across different workflows, not a single combined productivity claim.</p>
+<p>These measures describe different kinds of value. The spend reduction is a direct cost outcome; shorter preparation and turnaround times represent operational capacity and responsiveness; extended interaction history improves the information available for analysis. They should be reported separately rather than combined into an assumed financial saving. Outputs that affect live activity continue to receive human review.</p>
 
 <h2>So what does a high-performing function look like?</h2>
 <p>It is not necessarily the organisation with the largest technology stack, the most automation or the biggest team.</p>
