@@ -6,7 +6,7 @@ description: "George Murray works across MarTech strategy, AI transformation and
 
 <section class="hero">
   <p class="eyebrow">MarTech, AI and Marketing Operations · Five brands · Transformation</p>
-  <h1>Leading multi-brand Marketing Operations and MarTech transformation.</h1>
+  <h1>Leading MarTech, AI and Marketing Operations transformation across multiple brands.</h1>
   <h2>Setting direction, shaping technology investment and building the operating models that improve commercial performance.</h2>
   <p class="lead"><strong>Five brands supported · Day-one contact improved from 32% to 87% · 13% higher revenue from pricing-page optimisation.</strong></p>
   <p class="small-note">Open to senior Marketing Operations and MarTech leadership roles across the UK · South Wales, Cardiff, Bristol and hybrid.</p>
