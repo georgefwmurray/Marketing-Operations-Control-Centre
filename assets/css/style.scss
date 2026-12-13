@@ -730,3 +730,83 @@ h3 { font-size:1.2rem; margin:0 0 .6rem; }
 @media (prefers-reduced-motion: reduce) {
   .nav-dropdown > summary::before { transition:none; }
 }
+
+/* Four-pillar discovery and lightweight topic filtering on the Insights index. */
+.insights-pillar-links {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:.8rem;
+  margin:1.3rem 0 2rem;
+}
+.insights-pillar-links a {
+  display:flex;
+  flex-direction:column;
+  gap:.35rem;
+  min-width:0;
+  padding:1rem 1.05rem;
+  border:1px solid var(--line);
+  border-radius:5px;
+  background:var(--paper);
+  text-decoration:none;
+  transition:border-color .16s ease, background .16s ease;
+}
+.insights-pillar-links a:hover {
+  border-color:var(--accent);
+  background:var(--wash, #f4f7f3);
+}
+.insights-pillar-links strong { color:var(--ink); font-size:.91rem; }
+.insights-pillar-links span { color:var(--muted); font-size:.78rem; line-height:1.45; }
+.insights-filter-wrap {
+  padding:1.1rem 0 0;
+  border-top:1px solid var(--line);
+}
+.insights-filter-wrap .filter-label {
+  margin:0 0 .65rem;
+  color:var(--ink);
+  font-size:.82rem;
+  font-weight:650;
+}
+.insights-filters {
+  display:flex;
+  flex-wrap:wrap;
+  gap:.5rem;
+}
+.insights-filter {
+  appearance:none;
+  padding:.48rem .8rem;
+  border:1px solid var(--line);
+  border-radius:999px;
+  background:transparent;
+  color:var(--muted);
+  font:inherit;
+  font-size:.78rem;
+  cursor:pointer;
+}
+.insights-filter:hover,
+.insights-filter.is-active {
+  border-color:var(--accent);
+  background:rgba(120,148,127,.12);
+  color:var(--ink);
+}
+.insights-filter:focus-visible {
+  outline:2px solid var(--accent);
+  outline-offset:3px;
+}
+.insights-filter-count {
+  margin:.7rem 0 0;
+  color:var(--muted);
+  font-size:.75rem;
+}
+.insights-grid .card[hidden],
+.content-section[hidden] { display:none !important; }
+@media (max-width:850px) {
+  .insights-pillar-links { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (max-width:480px) {
+  .insights-pillar-links { grid-template-columns:1fr; }
+  .insights-filters { gap:.4rem; }
+  .insights-filter { font-size:.75rem; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .insights-pillar-links a { transition:none; }
+}
