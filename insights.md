@@ -29,28 +29,28 @@ permalink: /insights/
     <p>Building the strategic ownership, team capability, structures and shared ways of working that connect marketing activity to business priorities.</p>
   </div>
   <div class="cards insights-grid">
-    <article class="card">
+    <article class="card" data-pillars="marketing-operations,ai-marketing-operations">
       <p class="kicker">Leadership · Marketing Operations</p>
       <h2><a href="{{ '/insights/high-performing-marketing-operations-function/' | relative_url }}">What does a high-performing Marketing Operations function actually look like?</a></h2>
       <p class="article-meta">Published 31 October 2026</p>
       <p>Seven characteristics that distinguish a strategic Marketing Operations capability: commercial alignment, operating-model design, performance insight, MarTech strategy, team capability and accountable AI.</p>
       <p class="section-cta"><a href="{{ '/insights/high-performing-marketing-operations-function/' | relative_url }}">Read article ↗</a></p>
     </article>
-    <article class="card">
+    <article class="card" data-pillars="marketing-operations">
       <p class="kicker">Leadership · Team design</p>
       <h2><a href="{{ '/insights/designing-marketing-operations-function/' | relative_url }}">Designing a Marketing Operations Function: Structure, Accountability and Capability</a></h2>
       <p class="article-meta">Published 5 December 2026</p>
       <p>How to design a Marketing Operations function around business priorities, clear accountability, the right capabilities and an effective operating model.</p>
       <p class="section-cta"><a href="{{ '/insights/designing-marketing-operations-function/' | relative_url }}">Read article ↗</a></p>
     </article>
-    <article class="card">
+    <article class="card" data-pillars="marketing-operations,hubspot-expertise">
       <p class="kicker">Operating model</p>
       <h2><a href="{{ '/insights/multi-brand-marketing-operations-operating-model/' | relative_url }}">Building a marketing operations model across multiple brands</a></h2>
       <p class="article-meta">Published 10 October 2026</p>
       <p>How to balance shared standards, brand flexibility, team capability and technology ownership.</p>
       <p class="section-cta"><a href="{{ '/insights/multi-brand-marketing-operations-operating-model/' | relative_url }}">Read article ↗</a></p>
     </article>
-    <article class="card">
+    <article class="card" data-pillars="marketing-operations,martech-strategy,hubspot-expertise">
       <p class="kicker">Leadership · Strategic ownership</p>
       <h2><a href="{{ '/insights/marketing-operations-strategic-ownership/' | relative_url }}">From marketing operations delivery to strategic ownership</a></h2>
       <p class="article-meta">Published 3 October 2026</p>
@@ -67,21 +67,21 @@ permalink: /insights/
     <p>Exploring the architecture, platforms and orchestration approaches that shape how modern marketing work gets done.</p>
   </div>
   <div class="cards insights-grid">
-    <article class="card">
+    <article class="card" data-pillars="martech-strategy,ai-marketing-operations,hubspot-expertise">
       <p class="kicker">MarTech strategy · Architecture and operating models</p>
       <h2><a href="{{ '/insights/beyond-the-crm-martech-architecture-operating-model/' | relative_url }}">Beyond the CRM: Why Your MarTech Architecture Is Really an Operating Model</a></h2>
       <p class="article-meta">Published 11 December 2026</p>
       <p>Why connected MarTech depends on clear data ownership, integration decisions, governance and an operating model that turns technology into business value.</p>
       <p class="section-cta"><a href="{{ '/insights/beyond-the-crm-martech-architecture-operating-model/' | relative_url }}">Read article ↗</a></p>
     </article>
-    <article class="card">
+    <article class="card" data-pillars="ai-marketing-operations,marketing-operations,hubspot-expertise">
       <p class="kicker">Marketing operations · AI orchestration</p>
       <h2><a href="{{ '/insights/marketing-automation-to-marketing-orchestration/' | relative_url }}">From Marketing Automation to Marketing Orchestration</a></h2>
       <p class="article-meta">Published 14 November 2026</p>
       <p>Why the next evolution is coordinating platforms, AI capabilities and people around complete business processes.</p>
       <p class="section-cta"><a href="{{ '/insights/marketing-automation-to-marketing-orchestration/' | relative_url }}">Read article ↗</a></p>
     </article>
-    <article class="card">
+    <article class="card" data-pillars="martech-strategy,ai-marketing-operations,hubspot-expertise">
       <p class="kicker">MarTech strategy · AI-enabled marketing</p>
       <h2><a href="{{ '/insights/headless-marketing-interface-independent/' | relative_url }}">Headless Marketing: Why the Future of Martech May Be Interface-Independent</a></h2>
       <p class="article-meta">Published 7 November 2026</p>
@@ -98,21 +98,21 @@ permalink: /insights/
     <p>Practical thinking on how AI-enabled work is orchestrated, where human review belongs, how agents are governed and how operational value should be measured. The <a href="{{ '/mocc/case-study/' | relative_url }}">MOCC case study</a> shows how these principles are being applied in a live multi-brand operating model.</p>
   </div>
   <div class="cards insights-grid">
-    <article class="card">
+    <article class="card" data-pillars="ai-marketing-operations,marketing-operations">
       <p class="kicker">AI governance · Marketing operations</p>
       <h2><a href="{{ '/insights/human-in-the-loop-marketing-operations/' | relative_url }}">Human in the Loop: Where People Belong in AI-Enabled Marketing Operations</a></h2>
       <p class="article-meta">Published 21 November 2026</p>
       <p>Where human judgement belongs in AI-enabled workflows, how to design effective review and why accountability stays with people.</p>
       <p class="section-cta"><a href="{{ '/insights/human-in-the-loop-marketing-operations/' | relative_url }}">Read article ↗</a></p>
     </article>
-    <article class="card">
+    <article class="card" data-pillars="ai-marketing-operations,marketing-operations">
       <p class="kicker">AI automation · Commercial value</p>
       <h2><a href="{{ '/insights/measuring-the-business-value-of-ai-automation/' | relative_url }}">AI automation: what does the business actually get back?</a></h2>
       <p class="article-meta">Published 24 October 2026</p>
       <p>Five measures for assessing automation value, distinguishing direct cost reduction, released capacity and provisional estimates.</p>
       <p class="section-cta"><a href="{{ '/insights/measuring-the-business-value-of-ai-automation/' | relative_url }}">Read article ↗</a></p>
     </article>
-    <article class="card">
+    <article class="card" data-pillars="ai-marketing-operations,marketing-operations">
       <p class="kicker">AI governance</p>
       <h2><a href="{{ '/insights/governing-ai-agents-marketing-operations/' | relative_url }}">Governing AI agents in marketing operations</a></h2>
       <p class="article-meta">Published 17 October 2026</p>
@@ -131,3 +131,34 @@ permalink: /insights/
     <p><a href="{{ '/mocc/case-study/' | relative_url }}">Explore the MOCC case study ↗</a> &nbsp; <a href="{{ '/about/' | relative_url }}">About my work and experience ↗</a></p>
   </div>
 </section>
+
+<script>
+(function () {
+  var filters = document.querySelectorAll('[data-pillar-filter]');
+  var cards = document.querySelectorAll('.insights-grid .card[data-pillars]');
+  var count = document.querySelector('.insights-filter-count');
+  if (!filters.length || !cards.length) return;
+  function applyFilter(value) {
+    var visible = 0;
+    cards.forEach(function (card) {
+      var matches = value === 'all' || card.dataset.pillars.split(',').indexOf(value) !== -1;
+      card.hidden = !matches;
+      if (matches) visible++;
+    });
+    document.querySelectorAll('.content-section').forEach(function (section) {
+      var grid = section.querySelector('.insights-grid');
+      if (grid) section.hidden = !Array.from(grid.querySelectorAll('.card')).some(function (card) { return !card.hidden; });
+    });
+    filters.forEach(function (button) {
+      var active = button.dataset.pillarFilter === value;
+      button.classList.toggle('is-active', active);
+      button.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    if (count) count.textContent = 'Showing ' + visible + (visible === 1 ? ' article.' : ' articles.');
+  }
+  filters.forEach(function (button) {
+    button.addEventListener('click', function () { applyFilter(button.dataset.pillarFilter); });
+  });
+  applyFilter('all');
+}());
+</script>
