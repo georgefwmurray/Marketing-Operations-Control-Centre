@@ -110,6 +110,10 @@ last_modified_at: "2026-12-12"
 </section>
 
 <script type="application/ld+json">
+<p>Explore the <a href="{{ '/martech-strategy/' | relative_url }}">MarTech Strategy &amp; Architecture guide</a>, the <a href="{{ '/ai-marketing-operations/' | relative_url }}">AI in Marketing Operations guide</a> and my <a href="{{ '/hubspot-south-wales/' | relative_url }}">HubSpot expertise</a> for the practical platform context behind these ideas.</p>
+</section>
+
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
