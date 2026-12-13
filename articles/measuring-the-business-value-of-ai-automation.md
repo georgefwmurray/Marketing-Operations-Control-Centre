@@ -5,8 +5,8 @@ description: "How to measure AI automation through cost reduction, released capa
 permalink: /insights/measuring-the-business-value-of-ai-automation/
 publish_date: "2026-10-24"
 datePublished: "2026-10-24"
-last_modified_at: "2026-12-12"
-dateModified: "2026-12-12"
+last_modified_at: "2026-12-13"
+dateModified: "2026-12-13"
 ---
 
 <section class="page-hero">
@@ -36,8 +36,8 @@ dateModified: "2026-12-12"
 
 <h2>What this looks like in practice</h2>
 <p>I proposed and led the development of a Marketing Operations Control Centre (MOCC) for a B2B SaaS business operating across five brands. The aim was to move beyond isolated experiments and establish a coordinated operating model for quality, production, data, insight and governance.</p>
-<p>The MOCC case study now provides examples of the operational evidence: email QA time released, faster onboarding communication turnaround, blog production shifting from manual preparation to review, and longer availability of website interaction history. These are different forms of value, not interchangeable financial savings.</p>
-<p>One November figure for QA time saved is a Copilot Studio estimate rather than a verified financial saving. The public case study labels it accordingly and separates it from measured process changes.</p>
+<p>The MOCC case study provides several distinct examples of operational value. Onboarding communication turnaround moved from a three-day service-level target to around one hour, including human review and approval. A separate campaign onboarding-asset preparation workflow reduced from around two hours to approximately 20 minutes. Blog production has shifted from roughly two hours of manual preparation towards review and amendment; that is a change in the work involved, not a claim that the entire editorial process now takes two hours less. Microsoft Clarity interaction history available to the team increased from three days to 30 days.</p>
+<p>Fifteen specialist agents are in live use across marketing workflows, supported by central documentation, named ownership and monitoring. One November estimate from Copilot Studio indicated approximately 56 hours released through email QA activity. That figure is an estimate of time saved, not a verified financial saving or a guaranteed recurring monthly benefit. It should remain separate from the process measures above.</p>
 
 <h2>Separate cash savings from capacity value</h2>
 <p>When presenting automation to leadership, report direct reductions in external spend separately from time released to the team. If capacity is valued using an hourly rate, label it as an illustrative capacity value rather than a cash saving. Any estimates for rework, compliance or reliability should be shown separately, with their assumptions and confidence level made clear.</p>
