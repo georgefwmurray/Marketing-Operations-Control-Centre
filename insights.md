@@ -11,6 +11,32 @@ permalink: /insights/
   <p class="page-lead">Perspectives on the leadership, operating models, technology and governance that help marketing teams work more effectively and deliver measurable business value.</p>
 </section>
 
+<section class="content-section insights-browse">
+  <div class="section-heading">
+    <p class="eyebrow">Explore by expertise</p>
+    <h2>Follow the subject that matters to you.</h2>
+    <p>These four guides bring together the core themes. The articles below add practical detail, examples and deeper perspectives.</p>
+  </div>
+  <div class="insights-pillar-links">
+    <a href="{{ '/marketing-operations/' | relative_url }}"><strong>Marketing Operations</strong><span>Leadership, function design and operating models</span></a>
+    <a href="{{ '/martech-strategy/' | relative_url }}"><strong>MarTech Strategy</strong><span>Architecture, platforms, integration and data</span></a>
+    <a href="{{ '/ai-marketing-operations/' | relative_url }}"><strong>AI in Marketing Operations</strong><span>Orchestration, agents, governance and value</span></a>
+    <a href="{{ '/hubspot-south-wales/' | relative_url }}"><strong>HubSpot Expertise</strong><span>CRM, lifecycle, automation and platform operations</span></a>
+  </div>
+  <div class="insights-filter-wrap">
+    <p class="filter-label">Filter articles by topic</p>
+    <div class="insights-filters" role="group" aria-label="Filter Insights articles by expertise area">
+      <button type="button" class="insights-filter is-active" data-pillar-filter="all" aria-pressed="true">All insights</button>
+      <button type="button" class="insights-filter" data-pillar-filter="marketing-operations" aria-pressed="false">Marketing Operations</button>
+      <button type="button" class="insights-filter" data-pillar-filter="martech-strategy" aria-pressed="false">MarTech Strategy</button>
+      <button type="button" class="insights-filter" data-pillar-filter="ai-marketing-operations" aria-pressed="false">AI in Marketing Ops</button>
+      <button type="button" class="insights-filter" data-pillar-filter="hubspot-expertise" aria-pressed="false">HubSpot</button>
+    </div>
+    <p class="insights-filter-count" aria-live="polite">Showing all articles.</p>
+  </div>
+</section>
+
+
 <section class="content-section">
   <div class="section-heading">
     <p class="eyebrow">Featured case study</p>
