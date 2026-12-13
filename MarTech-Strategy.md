@@ -1,9 +1,21 @@
 ---
+last_modified_at: "2026-12-13"
 layout: default
 permalink: /martech-strategy/
 title: "MarTech Strategy & Architecture | George Murray"
 seo_title: "MarTech Strategy & Architecture | George Murray"
-description: "A practical guide to MarTech strategy and architecture: platform ownership, CRM, integrations, data governance, technology roadmaps and commercial value."
+description: "MarTech strategy for connected CRM, integrations, data governance, technology roadmaps and measurable business value."
+faq:
+  - question: "What is MarTech strategy?"
+    answer: "MarTech strategy defines the platforms, data, integrations, governance and operating responsibilities needed to support marketing and customer capabilities. It starts with business requirements, not a software shopping list."
+  - question: "What belongs in a connected MarTech architecture?"
+    answer: "A connected architecture can include CRM, marketing automation, web and content platforms, analytics, customer data, sales systems and specialist services, with clear data ownership and integration responsibilities."
+  - question: "Who should own MarTech architecture?"
+    answer: "Marketing should lead business requirements, marketing-side architecture, platform priorities and operating design. IT and engineering typically own infrastructure, security and technical delivery, working in partnership with marketing."
+  - question: "How should a MarTech roadmap be prioritised?"
+    answer: "Prioritise business and customer problems, assess existing platform capability and cost, compare improve/integrate/replace/retire options, sequence dependencies and define measurable outcomes."
+  - question: "How do you measure MarTech value?"
+    answer: "Use a balanced view of adoption, reliability, data quality, cycle time, conversion, operational capacity, platform utilisation and direct cost, distinguishing measured financial savings from estimated or shared benefits."
 ---
 
 <section class="page-hero">
@@ -14,15 +26,16 @@ description: "A practical guide to MarTech strategy and architecture: platform o
 </section>
 
 <section class="content-section prose">
+  <p class="small-note">Last updated: 13 December 2026</p>
   <p>MarTech decisions are often made one request at a time: a new automation tool, another reporting platform, a point solution for a particular team or an integration to solve an immediate problem. Each decision can make sense in isolation, but the overall environment can become fragmented, expensive and difficult to govern.</p>
   <p>A more deliberate approach starts with business and customer requirements, maps the capabilities needed to support them, and then determines which platforms, integrations and operating responsibilities belong in the design.</p>
-  <p>This guide explains the practical principles behind that approach and connects them to examples from my Marketing Operations and MarTech experience. It is about marketing-side strategy, requirements, platform ownership and operating design—not a claim to own enterprise infrastructure engineering or every technical component of an integration.</p>
+  <p>This guide explains the practical principles behind that approach and connects them to examples from my Marketing Operations and MarTech experience, including platform strategy, requirements, architecture and operating design.</p>
 </section>
 
 <section class="content-section">
   <div class="section-heading">
     <p class="eyebrow">Start with strategy</p>
-    <h2>Design around business capabilities, not the software catalogue.</h2>
+    <h2>How should a MarTech strategy start?</h2>
     <p>Before selecting or changing technology, establish what the organisation needs to do better. The architecture should enable those capabilities rather than dictate the operating model.</p>
   </div>
   <div class="featured-project-grid">
@@ -62,7 +75,7 @@ description: "A practical guide to MarTech strategy and architecture: platform o
 <section class="content-section">
   <div class="section-heading">
     <p class="eyebrow">Integration and data design</p>
-    <h2>The difficult decisions are usually about ownership and process.</h2>
+    <h2>What makes MarTech integrations work?</h2>
     <p>An integration is not successful simply because records move between systems. The business needs to agree what the data means, which platform is authoritative, what happens when information changes and who resolves exceptions.</p>
   </div>
   <div class="cards">
@@ -83,6 +96,7 @@ description: "A practical guide to MarTech strategy and architecture: platform o
     </article>
   </div>
   <div class="section-heading">
+    <p>I lead marketing-side MarTech architecture: translating business requirements into platform, data, integration and workflow designs, and working with IT and engineering colleagues who own infrastructure, security and technical delivery.</p>
     <p>My experience includes leading the HubSpot workstream in a Microsoft Dynamics integration and representing Marketing in wider Salesforce and Dynamics projects. That has involved translating marketing requirements into property mappings, lifecycle rules and workflow designs with technical stakeholders. Technical delivery and enterprise infrastructure ownership remain with the relevant engineering and IT teams.</p>
     <p><a href="{{ '/insights/beyond-the-crm-martech-architecture-operating-model/' | relative_url }}">Read: Beyond the CRM — why MarTech architecture is really an operating model ↗</a></p>
     <p><a href="{{ '/projects/microsoft-dynamics-hubspot-integration/' | relative_url }}">View the Microsoft Dynamics–HubSpot integration case study ↗</a></p>
@@ -90,7 +104,7 @@ description: "A practical guide to MarTech strategy and architecture: platform o
 </section>
 
 <section class="content-section prose">
-  <h2>Build a roadmap that makes trade-offs explicit</h2>
+  <h2>How do you build a practical MarTech roadmap?</h2>
   <p>A MarTech roadmap should be more than a list of platform projects. It should show which business capabilities need attention, why they matter, what dependencies exist and how progress will be assessed.</p>
   <ul>
     <li><strong>Prioritise business problems:</strong> start with customer, commercial or operational friction rather than a preferred product.</li>
@@ -104,7 +118,7 @@ description: "A practical guide to MarTech strategy and architecture: platform o
 </section>
 
 <section class="content-section prose">
-  <h2>Governance makes the architecture sustainable</h2>
+  <h2>How do you govern a connected MarTech stack?</h2>
   <p>Governance should make decisions and responsibilities clearer, not create unnecessary bureaucracy. At a practical level, the organisation needs to know who owns each platform, who can approve changes, how data and integrations are maintained, and how risks or failures are handled.</p>
   <ul>
     <li>Named business and technical owners for platforms and integrations.</li>
@@ -162,6 +176,14 @@ description: "A practical guide to MarTech strategy and architecture: platform o
   <p>MarTech strategy focuses on the technology portfolio, architecture and connected capabilities. Marketing Operations provides the wider operating context: the people, processes, data, governance and performance measures that make the technology effective.</p>
   <p>The two disciplines need to work together. A technically sound platform can still fail if teams do not adopt it, processes are unclear or nobody owns the data. Equally, a capable operations team is constrained by fragmented systems and poor technology decisions.</p>
   <p>For the wider function-design and leadership perspective, explore the <a href="{{ '/marketing-operations/' | relative_url }}">Marketing Operations strategy and operating-model guide</a> and my <a href="{{ '/leadership/' | relative_url }}">Marketing Operations leadership profile</a>. For platform-specific experience, visit <a href="{{ '/hubspot-south-wales/' | relative_url }}">HubSpot Expertise</a>.</p>
+</section>
+
+<section class="content-section prose"><h2>MarTech strategy: common questions</h2>
+<h3>What is MarTech strategy?</h3><p>MarTech strategy defines the platforms, data, integrations, governance and operating responsibilities needed to support marketing and customer capabilities. It starts with business requirements, not a software shopping list.</p>
+<h3>What belongs in a connected MarTech architecture?</h3><p>A connected architecture can include CRM, marketing automation, web and content platforms, analytics, customer data, sales systems and specialist services, with clear data ownership and integration responsibilities.</p>
+<h3>Who should own MarTech architecture?</h3><p>Marketing should lead business requirements, marketing-side architecture, platform priorities and operating design. IT and engineering typically own infrastructure, security and technical delivery, working in partnership with marketing.</p>
+<h3>How should a MarTech roadmap be prioritised?</h3><p>Prioritise business and customer problems, assess existing platform capability and cost, compare improve/integrate/replace/retire options, sequence dependencies and define measurable outcomes.</p>
+<h3>How do you measure MarTech value?</h3><p>Use a balanced view of adoption, reliability, data quality, cycle time, conversion, operational capacity, platform utilisation and direct cost, distinguishing measured financial savings from estimated or shared benefits.</p>
 </section>
 
 <section class="closing-panel">
