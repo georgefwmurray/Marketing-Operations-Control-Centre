@@ -5,7 +5,7 @@ description: "Automation speeds up tasks. Orchestration coordinates platforms, A
 permalink: /insights/marketing-automation-to-marketing-orchestration/
 publish_date: "2026-11-14"
 datePublished: "2026-11-14"
-last_modified_at: "2026-12-12"
+last_modified_at: "2026-12-13"
 author: George Murray
 category: Marketing operations
 tags:
