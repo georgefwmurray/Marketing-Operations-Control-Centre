@@ -5,7 +5,7 @@ description: "How AI assistants, agents and connected platforms are changing mar
 permalink: /insights/headless-marketing-interface-independent/
 publish_date: "2026-11-07"
 datePublished: "2026-11-07"
-last_modified_at: "2026-12-12"
+last_modified_at: "2026-12-13"
 ---
 
 <section class="page-hero">
