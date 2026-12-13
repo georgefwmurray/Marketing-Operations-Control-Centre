@@ -3,13 +3,13 @@ permalink: /projects/microsoft-dynamics-hubspot-integration/
 redirect_from:
   - "/Campaign%20&%20Commercial%20Projects/Microsoft-Dynamics-HubSpot-Integration.html"
   - "/Campaign%20%26%20Commercial%20Projects/Microsoft-Dynamics-HubSpot-Integration.html"
-title: "Microsoft Dynamics and HubSpot Integration: 40% Faster Handover"
+title: "Microsoft Dynamics and HubSpot Integration: 43% Faster Handover"
 description: "Led the HubSpot side of a Microsoft Dynamics integration, connecting contact, account, lead, deal and activity data. Average lead-to-sales handover time fell from 7 days to 4."
 ---
 
 <div class="case-study-facts">
   <div class="case-study-fact"><strong>7 → 4 days</strong><span>Average lead-to-sales handover</span></div>
-  <div class="case-study-fact"><strong>40%+</strong><span>Reduction in handover time</span></div>
+  <div class="case-study-fact"><strong>≈43%</strong><span>Reduction in average handover time</span></div>
   <div class="case-study-fact"><strong>2024</strong><span>Veriforce</span></div>
 </div>
 
@@ -40,6 +40,6 @@ description: "Led the HubSpot side of a Microsoft Dynamics integration, connecti
 
 <section class="case-study-section">
   <h2>The result</h2>
-  <p><strong>Average lead-to-sales handover time reduced from seven days to four — a reduction of more than 40%.</strong></p>
+  <p><strong>Average lead-to-sales handover time reduced from seven days to four — an approximate 43% reduction.</strong></p>
   <p>The integration improved the flow of lead and engagement information between marketing and sales systems, helping teams act on leads sooner with better context.</p>
 </section>
