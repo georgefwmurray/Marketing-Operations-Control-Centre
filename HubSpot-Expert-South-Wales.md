@@ -3,19 +3,15 @@ permalink: /hubspot-south-wales/
 faq:
   - question: "What HubSpot experience does George Murray have?"
     answer: "George has led HubSpot operations across five brands, including CRM and lifecycle management, marketing automation, reporting, data quality, platform integration and a migration from Salesforce Marketing Cloud and Pardot to HubSpot."
-  - question: "What HubSpot services and consulting support does he offer?"
-    answer: "His areas of focus include HubSpot audits, CRM and lifecycle architecture, marketing automation, platform optimisation, integrations and practical implementation advice. He is open to focused advisory and fractional engagements."
   - question: "What recognition has he received?"
     answer: "He was a Global Top 8 finalist in HubSpot Admin Arena 2026, was selected as a HubSpot Agents in Action mentor in 2026, has 13 HubSpot Academy certifications and has been featured by Supered."
   - question: "What outcomes has his work delivered?"
     answer: "Selected public examples include a day-one contact rate improvement from 32% to 87%, a reduction in average lead handover time from seven days to four (approximately 43%) and a 7% improvement in MQL-to-SQL conversion."
-  - question: "Is he available for HubSpot consulting or leadership roles?"
-    answer: "George is open to senior Marketing Operations, MarTech and HubSpot leadership roles, as well as focused advisory and fractional consulting engagements."
 redirect_from:
   - "/HubSpot-Expert-South-Wales.html"
 layout: default
-title: "HubSpot Expertise in South Wales | Marketing Operations & MarTech"
-description: "HubSpot expertise in South Wales and across the UK, grounded in multi-brand platform ownership: CRM architecture, marketing automation, integrations and optimisation, with focused advisory and fractional support."
+title: "HubSpot Expertise | MarTech, CRM & Marketing Operations"
+description: "George Murray’s HubSpot experience across five brands, covering CRM architecture, automation, integrations, lifecycle management and AI-enabled operations."
 ---
 
 <section class="page-hero">
@@ -24,7 +20,7 @@ description: "HubSpot expertise in South Wales and across the UK, grounded in mu
   <p class="page-lead">I’m George Murray, a Marketing Operations and MarTech leader with hands-on responsibility for HubSpot across five brands. I connect platform decisions to the wider operating model: CRM architecture, lifecycle processes, automation, integrations, reporting, team capability and commercial performance.</p>
   <div class="page-hero-identity"><img src="/assets/images/george-murray-profile.jpg?v=2" alt="George Murray" width="76" height="76" loading="eager" decoding="async"><span><strong>George Murray</strong><small>Marketing Operations &amp; MarTech leadership</small></span></div>
   <div class="hero-tags" aria-label="Areas of expertise"><span>HubSpot platform strategy</span><span>CRM architecture</span><span>Marketing automation</span><span>Integrations and data</span><span>AI-enabled operations</span></div>
-  <div class="actions"><a class="button primary" href="#expertise">Explore my HubSpot experience</a><a class="button secondary" href="mailto:george@georgemurray.co.uk">Discuss an advisory engagement</a></div>
+  <div class="actions"><a class="button primary" href="#expertise">Explore my HubSpot experience</a></div>
 </section>
 
 <section class="content-section">
@@ -76,16 +72,12 @@ description: "HubSpot expertise in South Wales and across the UK, grounded in mu
   <div class="section-heading"><p class="eyebrow">The wider operating model</p><h2>HubSpot is one part of a well-run Marketing Operations function.</h2><p>Platform decisions work best when they connect to team capability, data, governance and commercial priorities. The <a href="/mocc/case-study/">Marketing Operations Control Centre case study</a> shows how I approach that wider operating model, including quality assurance and governed AI workflows. For the broader leadership remit, see my <a href="/leadership/">Marketing Operations leadership profile</a>.</p></div>
 </section>
 
-<section class="content-section">
-  <div class="split"><div><p class="eyebrow">Advisory and consulting</p><h2>Practical help with the platform and the operating model around it.</h2></div><div class="prose"><p>I’m interested in focused engagements where experienced HubSpot and Marketing Operations input can make a clear difference. That could mean reviewing an existing portal, improving CRM and lifecycle architecture, untangling automation, assessing integrations or helping shape a practical optimisation roadmap. My integration experience includes translating marketing requirements into property mappings and workflow designs across Salesforce and Microsoft Dynamics projects.</p><p>I’m open to fractional and short advisory engagements as well as broader consulting and implementation support. The starting point is the business problem, the current setup and the change that would make the biggest difference.</p><p>For senior in-house roles, I bring the same hands-on platform knowledge alongside function leadership, team development and cross-functional transformation experience.</p></div></div>
-</section>
+
 
 <section class="content-section"><div class="section-heading"><p class="eyebrow">HubSpot expertise · FAQs</p><h2>Common questions.</h2></div><div class="prose">
 <h3>What HubSpot experience do you have?</h3><p>I have led HubSpot operations across five brands, including CRM and lifecycle management, marketing automation, reporting, data quality, platform integrations and a migration from Salesforce Marketing Cloud and Pardot to HubSpot.</p>
-<h3>Can you help with a HubSpot audit or optimisation project?</h3><p>Yes. My areas of focus include portal and process reviews, CRM architecture, lifecycle design, automation, integrations, reporting and prioritised optimisation roadmaps.</p>
-<h3>Are you available for short or fractional engagements?</h3><p>I’m open to focused advisory and fractional engagements, including work scoped around a specific platform, process or operational challenge.</p>
 <h3>What HubSpot recognition have you received?</h3><p>I was a Global Top 8 finalist in HubSpot Admin Arena 2026, was selected as a HubSpot Agents in Action mentor in 2026, hold 13 HubSpot Academy certifications and have been featured by Supered.</p>
 <h3>What is your wider Marketing Operations experience?</h3><p>I lead a four-person Digital Marketing Operations team, including three direct reports, supporting a 25-person marketing organisation across five brands. My work spans MarTech strategy, CRM, automation, integrations, AI-enabled operations and commercial performance.</p>
 </div></section>
 
-<section class="closing-panel"><p class="eyebrow">Start a conversation</p><h2>HubSpot expertise grounded in operational reality.</h2><p>If you’re looking for experienced HubSpot input, a focused advisory engagement or a senior Marketing Operations and MarTech leader, I’d be happy to discuss the challenge.</p><div class="actions"><a class="button primary" href="mailto:george@georgemurray.co.uk">Discuss an engagement</a><a class="button secondary" href="https://www.linkedin.com/in/georgefwmurray/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a><a class="button secondary" href="/about/">View leadership experience</a></div></section>
+<section class="closing-panel"><p class="eyebrow">Further experience</p><h2>HubSpot expertise grounded in operational reality.</h2><p>Explore the wider Marketing Operations and MarTech experience behind this platform work.</p><div class="actions"><a class="button secondary" href="https://www.linkedin.com/in/georgefwmurray/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a><a class="button secondary" href="/about/">View leadership experience</a></div></section>
