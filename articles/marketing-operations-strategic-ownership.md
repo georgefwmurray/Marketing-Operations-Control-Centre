@@ -51,4 +51,5 @@ last_modified_at: "2026-12-13"
 <p>Strategic ownership is about taking responsibility for the conditions that make good delivery possible: clear priorities, informed investment, capable people, effective processes and measurable outcomes.</p>
 <p>The role of marketing operations leadership is to bring those elements together, ensuring the function does not simply respond to the business, but actively improves its ability to achieve its objectives.</p>
 <p>For a wider overview of Marketing Operations strategy and operating models, visit the <a href="{{ '/marketing-operations/' | relative_url }}">Marketing Operations guide</a>. See how strategic ownership translates into an operating model in the <a href="{{ '/mocc/case-study/' | relative_url }}">MOCC leadership case study</a>, alongside my <a href="{{ '/leadership/' | relative_url }}">leadership profile</a>.</p>
+<p>For the connected technology and CRM perspective, explore the <a href="{{ '/martech-strategy/' | relative_url }}">MarTech Strategy &amp; Architecture guide</a> and my <a href="{{ '/hubspot-south-wales/' | relative_url }}">HubSpot expertise</a>.</p>
 </section>
