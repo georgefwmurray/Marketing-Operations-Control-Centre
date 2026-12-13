@@ -1,16 +1,15 @@
 ---
 layout: default
 title: "About"
-seo_title: "Marketing Operations & MarTech Leader | George Murray"
-description: "George Murray is a Marketing Operations and MarTech leader heading a four-person team across five brands, with experience in CRM strategy, AI transformation and commercial performance."
+seo_title: "About George Murray | MarTech, AI & Marketing Operations Leader, South Wales"
+description: "Meet George Murray, a MarTech and AI leader working across CRM strategy, connected platforms and multi-brand Marketing Operations."
 permalink: /about/
 ---
 
 <section class="page-hero about-page-hero">
-  <p class="eyebrow">Strategic marketing technology &amp; digital operations leadership</p>
-  <h1>I shape the strategy, teams and technology behind high-performing marketing operations.</h1>
+  <p class="eyebrow">MarTech strategy · AI transformation · Marketing Operations</p>
+  <h1>I shape MarTech strategy and AI-enabled transformation, connecting technology to commercial performance.</h1>
   <p class="page-lead">I’m George Murray, a Marketing Operations and MarTech leader based in South Wales. I lead multi-brand operations, technology strategy and AI-enabled change, connecting commercial priorities with the people, platforms and processes that deliver them.</p>
-  <p class="small-note">Open to senior Marketing Operations and MarTech leadership roles across the UK, including Cardiff, Bristol and hybrid opportunities.</p>
   <div class="page-hero-identity">
     <img src="{{ '/assets/images/george-murray-profile.jpg?v=2' | relative_url }}" alt="George Murray" width="76" height="76" loading="eager" decoding="async">
     <span><strong>George Murray</strong><small>Marketing Operations &amp; MarTech · South Wales</small></span>
@@ -26,7 +25,7 @@ permalink: /about/
       <p>I work across marketing, commercial teams and technology. I set direction, make platform and process decisions, and lead the delivery needed to turn those decisions into day-to-day improvements.</p>
       <p>My current remit covers EMEA digital marketing operations for an international B2B SaaS business. I lead a four-person team, including three direct reports, oversee HubSpot operations across five brands and support a 25-person marketing organisation, working closely with senior marketing stakeholders.</p>
       <p>My interest in AI is practical. I look for work that can be made faster or more consistent, then put the right checks, ownership and escalation routes around it. The aim is better work and more capacity for the team, not automation for its own sake.</p>
-      <p>Alongside my broader leadership work, I maintain a dedicated <a href="{{ '/hubspot-south-wales/' | relative_url }}">HubSpot expertise profile</a>, bringing together my platform experience, industry recognition and advisory interests.</p>
+      <p>Alongside my broader leadership work, I maintain a dedicated <a href="{{ '/hubspot-south-wales/' | relative_url }}">HubSpot expertise profile</a>, bringing together my platform experience, industry recognition and industry recognition.</p>
     </div>
   </div>
 </section>
@@ -104,8 +103,8 @@ permalink: /about/
 
 <section class="closing-panel about-contact-panel" aria-label="Contact George Murray">
   <p class="eyebrow">Get in touch</p>
-  <h2>Let's talk about the next challenge.</h2>
-  <p>I'm open to senior Marketing Operations and MarTech leadership opportunities across the UK, including hybrid roles in Cardiff, Bristol and the wider South West.</p>
+  <h2>Let’s talk about MarTech, AI and operational transformation.</h2>
+  <p>My work connects marketing strategy, technology and operational delivery. Explore selected projects and the Marketing Operations Control Centre case study to see that approach in practice.</p>
   <div class="actions">
     <a class="button primary" href="mailto:george@georgemurray.co.uk">Email George ↗</a>
     <a class="button secondary" href="https://www.linkedin.com/in/georgefwmurray/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
