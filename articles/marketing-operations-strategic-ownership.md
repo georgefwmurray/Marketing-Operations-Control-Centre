@@ -5,7 +5,7 @@ description: "How a marketing operations leader turns commercial priorities into
 permalink: /insights/marketing-operations-strategic-ownership/
 publish_date: "2026-10-03"
 datePublished: "2026-10-03"
-last_modified_at: "2026-12-12"
+last_modified_at: "2026-12-13"
 ---
 
 <section class="page-hero">
@@ -33,14 +33,14 @@ last_modified_at: "2026-12-12"
 <ul>
 <li><strong>Cancel what is not delivering value.</strong> An A/B testing and personalisation subscription was underused, while in-house WordPress development already covered much of its capability. I recommended cancelling it to the SVP of Marketing, secured approval and implemented the change. The budget was redirected towards central marketing activity, including campaigns and PPC.</li>
 <li><strong>Consolidate where it makes sense.</strong> Following competitor analysis, I recommended moving a brand's marketing platform into our existing HubSpot environment. The assessment considered licence costs, internal expertise and training requirements. The SVP approved the recommendation.</li>
-<li><strong>Rationalise the technology stack.</strong> A review identified five subscriptions that could be retired, avoiding unnecessary recurring costs.</li>
+<li><strong>Rationalise the technology stack.</strong> A review identified five overlapping subscriptions that were retired, delivering £14,000 in annual savings.</li>
 <li><strong>Reduce external dependency.</strong> Introducing our Content Agent changed the balance between internal capability and external content production. I do not quantify the financial impact here because the baseline and attribution need further definition.</li>
 </ul>
 <p>The best decision is not always to spend less. Sometimes additional investment is justified. The test is being able to explain the problem, the options, the trade-offs and why the chosen approach represents the best use of resources.</p>
 
 <h2>Lead change through people</h2>
 <p>Process and technology changes rarely succeed through design alone. I developed an intern into a Digital Operations Executive, who now owns the continued development of our Data Import Agent. Agent ideas come from the people closest to the work, are refined together and then built by the team.</p>
-<p>The aim is an operation where specialists own delivery, develop their expertise and have the confidence to make decisions within their areas of responsibility. I should not be the person every decision has to pass through.</p>
+<p>The aim is an operation where specialists own delivery, develop their expertise and have the confidence to make decisions within their areas of responsibility. I should not be the person every decision has to pass through. That principle now extends to AI-enabled operations: 15 specialist agents are live across marketing workflows, supported by a central repository, named ownership, documented processes and monitoring. The objective is to build a capability the team can govern and improve, rather than a collection of tools dependent on one individual.</p>
 
 <h2>Measure contribution, not activity</h2>
 <p>I look at commercial contribution, operational efficiency, technology value, team capability and reliability. Not every outcome can be credited to marketing operations alone, so I distinguish contribution from sole ownership.</p>
