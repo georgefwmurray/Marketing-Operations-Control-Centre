@@ -1,9 +1,21 @@
 ---
+last_modified_at: "2026-12-13"
 layout: default
 permalink: /marketing-operations/
 title: "Marketing Operations: Strategy, Leadership & Operating Models | George Murray"
 seo_title: "Marketing Operations: Strategy, Leadership & Operating Models"
-description: "A practical guide to Marketing Operations: how to design the function, connect commercial priorities to people, process, data and MarTech, and measure its contribution."
+description: "Marketing Operations strategy: function design, team leadership, operating models, MarTech and performance measurement."
+faq:
+  - question: "What does Marketing Operations do?"
+    answer: "Marketing Operations connects commercial priorities to the people, processes, data, technology and governance needed to deliver effective marketing and improve performance."
+  - question: "What should a Marketing Operations function own?"
+    answer: "The remit commonly includes planning, MarTech and architecture, lifecycle processes, data and insight, governance and quality, and people, delivery and change. Accountability should be explicit."
+  - question: "How should a Marketing Operations team be structured?"
+    answer: "Centralised, decentralised and hybrid models can all work. Choose based on where consistency, specialist ownership and local flexibility are most important."
+  - question: "How does Marketing Operations contribute strategically?"
+    answer: "It becomes a strategic partner by shaping priorities before decisions are made, building roadmaps, evaluating options, explaining trade-offs and connecting technology and process decisions to business outcomes."
+  - question: "How should Marketing Operations performance be measured?"
+    answer: "Use commercial, operational, technology, data, people and governance measures. Distinguish direct financial savings from capacity released, estimates and outcomes shared with other teams."
 ---
 
 <section class="page-hero">
@@ -14,6 +26,7 @@ description: "A practical guide to Marketing Operations: how to design the funct
 </section>
 
 <section class="content-section prose">
+  <p class="small-note">Last updated: 13 December 2026</p>
   <p>There is no single structure or technology stack that makes a Marketing Operations function effective. The right approach depends on the organisation's size, brands, markets, customer lifecycle, commercial priorities and operational maturity.</p>
   <p>The starting point is not the org chart or the platform. It is understanding what the business needs marketing to achieve, then building the capabilities, ownership and operating discipline to support those outcomes.</p>
   <p>This guide brings together the core elements of Marketing Operations leadership and design, with links to deeper articles and practical examples.</p>
@@ -22,7 +35,7 @@ description: "A practical guide to Marketing Operations: how to design the funct
 <section class="content-section">
   <div class="section-heading">
     <p class="eyebrow">The purpose</p>
-    <h2>Connect marketing ambition to the way work gets done.</h2>
+    <h2>What should Marketing Operations enable?</h2>
     <p>Marketing Operations creates the conditions for effective marketing: clear priorities, defined responsibilities, reliable processes, useful information and technology that supports the work rather than dictating it.</p>
   </div>
   <div class="featured-project-grid">
@@ -65,7 +78,7 @@ description: "A practical guide to Marketing Operations: how to design the funct
 <section class="content-section">
   <div class="section-heading">
     <p class="eyebrow">Operating model design</p>
-    <h2>Choose a structure that fits the organisation.</h2>
+    <h2>Which Marketing Operations model fits the organisation?</h2>
     <p>Centralised, decentralised and hybrid models each have advantages. The right choice depends on where consistency matters, where local flexibility adds value and how decisions should be made.</p>
   </div>
   <div class="cards">
@@ -93,7 +106,7 @@ description: "A practical guide to Marketing Operations: how to design the funct
 </section>
 
 <section class="content-section prose">
-  <h2>From operational delivery to strategic ownership</h2>
+  <h2>How does Marketing Operations become a strategic partner?</h2>
   <p>Marketing Operations becomes a strategic partner when it is involved before decisions are made, not simply asked to implement them afterwards. That means understanding commercial priorities, challenging requests that do not solve a real problem, shaping the roadmap and explaining the trade-offs behind technology and process decisions.</p>
   <p>Strategic ownership does not mean stepping away from delivery. Leaders need enough understanding of the detail to make sound decisions, while building a team with clear responsibilities and the authority to own day-to-day work.</p>
   <p>It also means being precise about investment authority. Marketing Operations may research options, build recommendations, negotiate with suppliers and manage delivery, while final budget approval sits with the relevant executive.</p>
@@ -118,7 +131,7 @@ description: "A practical guide to Marketing Operations: how to design the funct
 <section class="content-section">
   <div class="section-heading">
     <p class="eyebrow">A practical example</p>
-    <h2>Putting the operating model into practice.</h2>
+    <h2>What does the operating model look like in practice?</h2>
     <p>In my current remit, I lead a four-person Digital Marketing Operations team, including three direct reports, supporting a marketing organisation of approximately 25 people across five brands in EMEA and North America.</p>
     <p>The work spans commercial planning, people leadership, CRM and MarTech, process improvement and AI-enabled operations. The challenge is to create shared standards and governance while staying close to the needs of individual brands and teams.</p>
     <p>The Marketing Operations Control Centre (MOCC) is one practical expression of this approach. I proposed the model and led its development with the team: a six-layer architecture connecting quality, production, data, intelligence, governance and a knowledge capability in planning. Fifteen AI agents are in live use, with centralised ownership, documentation, monitoring and human review.</p>
@@ -191,6 +204,14 @@ description: "A practical guide to Marketing Operations: how to design the funct
   <h2>Marketing Operations and MarTech are connected, but not interchangeable</h2>
   <p>MarTech is the technology portfolio and architecture that enables marketing. Marketing Operations is broader: it connects that technology to people, processes, data, governance and performance. Strong MarTech decisions start with the operating requirements, not a preference for a particular platform.</p>
   <p>For platform-specific experience, see my <a href="{{ '/hubspot-south-wales/' | relative_url }}">HubSpot expertise</a>. For leadership experience across commercial planning, team development and technology investment, visit my <a href="{{ '/leadership/' | relative_url }}">Marketing Operations leadership profile</a>. For measurable programme outcomes, explore <a href="{{ '/projects/' | relative_url }}">selected results and projects</a>.</p>
+</section>
+
+<section class="content-section prose"><h2>Marketing Operations: common questions</h2>
+<h3>What does Marketing Operations do?</h3><p>Marketing Operations connects commercial priorities to the people, processes, data, technology and governance needed to deliver effective marketing and improve performance.</p>
+<h3>What should a Marketing Operations function own?</h3><p>The remit commonly includes planning, MarTech and architecture, lifecycle processes, data and insight, governance and quality, and people, delivery and change. Accountability should be explicit.</p>
+<h3>How should a Marketing Operations team be structured?</h3><p>Centralised, decentralised and hybrid models can all work. Choose based on where consistency, specialist ownership and local flexibility are most important.</p>
+<h3>How does Marketing Operations contribute strategically?</h3><p>It becomes a strategic partner by shaping priorities before decisions are made, building roadmaps, evaluating options, explaining trade-offs and connecting technology and process decisions to business outcomes.</p>
+<h3>How should Marketing Operations performance be measured?</h3><p>Use commercial, operational, technology, data, people and governance measures. Distinguish direct financial savings from capacity released, estimates and outcomes shared with other teams.</p>
 </section>
 
 <section class="closing-panel">
