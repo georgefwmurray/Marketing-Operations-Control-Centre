@@ -5,7 +5,7 @@ description: "How I approach AI governance in marketing operations through clear
 permalink: /insights/governing-ai-agents-marketing-operations/
 publish_date: "2026-10-17"
 datePublished: "2026-10-17"
-last_modified_at: "2026-12-12"
+last_modified_at: "2026-12-13"
 ---
 
 <section class="page-hero">
