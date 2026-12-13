@@ -5,7 +5,7 @@ description: "AI agents can prepare, check and recommend. People stay accountabl
 permalink: /insights/human-in-the-loop-marketing-operations/
 publish_date: "2026-11-21"
 datePublished: "2026-11-21"
-last_modified_at: "2026-12-12"
+last_modified_at: "2026-12-13"
 author: George Murray
 category: AI governance
 tags:
