@@ -154,3 +154,7 @@ The person or team that owns the process. Accountability stays with people, whic
 - [All Insights](/insights/)
 
 </section>
+- [All Insights](/insights/)
+
+<p>For the wider framework, explore the <a href="{{ '/ai-marketing-operations/' | relative_url }}">AI in Marketing Operations guide</a> and the <a href="{{ '/marketing-operations/' | relative_url }}">Marketing Operations guide</a>.</p>
+</section>
