@@ -178,6 +178,36 @@ faq:
   <p>For the wider function-design and leadership perspective, explore the <a href="{{ '/marketing-operations/' | relative_url }}">Marketing Operations strategy and operating-model guide</a> and my <a href="{{ '/leadership/' | relative_url }}">Marketing Operations leadership profile</a>. For platform-specific experience, visit <a href="{{ '/hubspot-south-wales/' | relative_url }}">HubSpot Expertise</a>.</p>
 </section>
 
+
+<section class="content-section">
+  <div class="section-heading">
+    <p class="eyebrow">Related insights</p>
+    <h2>Explore MarTech architecture in more depth.</h2>
+    <p>These articles extend the guide into connected architecture, interface-independent platforms and the operating model behind orchestration.</p>
+  </div>
+  <div class="cards insights-grid">
+    <article class="card">
+      <p class="kicker">Architecture and operating models</p>
+      <h3><a href="{{ '/insights/beyond-the-crm-martech-architecture-operating-model/' | relative_url }}">Beyond the CRM: Why Your MarTech Architecture Is Really an Operating Model</a></h3>
+      <p>Why connected MarTech depends on data ownership, integration decisions, governance and the way teams work.</p>
+      <p class="section-cta"><a href="{{ '/insights/beyond-the-crm-martech-architecture-operating-model/' | relative_url }}">Read article ↗</a></p>
+    </article>
+    <article class="card">
+      <p class="kicker">Interface-independent MarTech</p>
+      <h3><a href="{{ '/insights/headless-marketing-interface-independent/' | relative_url }}">Headless Marketing: Why the Future of MarTech May Be Interface-Independent</a></h3>
+      <p>How APIs, MCP and AI assistants change access to platform capabilities without removing the need for sound architecture.</p>
+      <p class="section-cta"><a href="{{ '/insights/headless-marketing-interface-independent/' | relative_url }}">Read article ↗</a></p>
+    </article>
+    <article class="card">
+      <p class="kicker">Orchestration and connected systems</p>
+      <h3><a href="{{ '/insights/marketing-automation-to-marketing-orchestration/' | relative_url }}">From Marketing Automation to Marketing Orchestration</a></h3>
+      <p>Why connecting platforms, AI capabilities and people requires more than a collection of separate automations.</p>
+      <p class="section-cta"><a href="{{ '/insights/marketing-automation-to-marketing-orchestration/' | relative_url }}">Read article ↗</a></p>
+    </article>
+  </div>
+  <p class="section-cta"><a href="{{ '/insights/' | relative_url }}">Browse all Insights and filter by expertise area ↗</a></p>
+</section>
+
 <section class="content-section prose"><h2>MarTech strategy: common questions</h2>
 <h3>What is MarTech strategy?</h3><p>MarTech strategy defines the platforms, data, integrations, governance and operating responsibilities needed to support marketing and customer capabilities. It starts with business requirements, not a software shopping list.</p>
 <h3>What belongs in a connected MarTech architecture?</h3><p>A connected architecture can include CRM, marketing automation, web and content platforms, analytics, customer data, sales systems and specialist services, with clear data ownership and integration responsibilities.</p>
