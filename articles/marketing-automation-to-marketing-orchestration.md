@@ -278,3 +278,7 @@ No. Effective orchestration identifies where technology can handle repetitive or
 - [All Insights](/insights/)
 
 </section>
+- [All Insights](/insights/)
+
+<p>Explore the <a href="{{ '/ai-marketing-operations/' | relative_url }}">AI in Marketing Operations guide</a> for the wider orchestration and governance framework, and my <a href="{{ '/hubspot-south-wales/' | relative_url }}">HubSpot expertise</a> for platform-specific experience.</p>
+</section>
