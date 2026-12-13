@@ -53,4 +53,5 @@ dateModified: "2026-12-13"
 <p>For the evidence behind these distinctions, read the <a href="{{ '/mocc/case-study/' | relative_url }}">MOCC implementation and leadership case study</a>. For the operating model that connects these capabilities, see <a href="{{ '/insights/marketing-automation-to-marketing-orchestration/' | relative_url }}">Marketing Automation to Marketing Orchestration</a>. For the governance model, see <a href="{{ '/insights/governing-ai-agents-marketing-operations/' | relative_url }}">governing AI agents in Marketing Operations</a> and <a href="{{ '/insights/human-in-the-loop-marketing-operations/' | relative_url }}">where human review belongs</a>.</p>
 <p>You can also <a href="{{ '/about/' | relative_url }}">learn more about my Marketing Operations experience</a>.</p>
 <p>For the wider leadership approach behind this work, see my <a href="{{ '/leadership/' | relative_url }}">marketing operations leadership and MarTech strategy</a>.</p>
+<p>For the wider framework, visit the <a href="{{ '/ai-marketing-operations/' | relative_url }}">AI in Marketing Operations guide</a>.</p>
 </section>
