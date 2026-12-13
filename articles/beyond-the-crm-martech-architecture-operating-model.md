@@ -136,4 +136,5 @@ dateModified: "2026-12-11"
 <p>Judge it by how effectively, responsibly and commercially the business can use them together, and by how safely and consistently it can build on them, including with AI.</p>
 
 <p><strong>The architecture is the technology. The operating model is what makes it valuable.</strong></p>
+<p>Explore the wider <a href="{{ '/martech-strategy/' | relative_url }}">MarTech Strategy &amp; Architecture guide</a>, the <a href="{{ '/marketing-operations/' | relative_url }}">Marketing Operations guide</a> and my <a href="{{ '/hubspot-south-wales/' | relative_url }}">HubSpot platform experience</a>.</p>
 </section>
