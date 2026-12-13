@@ -3,7 +3,7 @@ description: "George Murray works across MarTech strategy, AI transformation and
 url: "https://georgemurray.co.uk"
 baseurl: ""
 lang: en-GB
-image: /assets/images/george-murray-social-card.png
+image: /assets/images/george-murray-social-card.svg
 twitter:
   card: summary_large_image
 # Add the GA4 Measurement ID (G-XXXXXXXXXX) to enable page-level analytics.
