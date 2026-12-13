@@ -5,7 +5,7 @@ description: "Why connected MarTech depends on clear data ownership, integration
 permalink: /insights/beyond-the-crm-martech-architecture-operating-model/
 publish_date: "2026-12-11"
 datePublished: "2026-12-11"
-last_modified_at: "2026-12-11"
+last_modified_at: "2026-12-13"
 dateModified: "2026-12-11"
 ---
 
