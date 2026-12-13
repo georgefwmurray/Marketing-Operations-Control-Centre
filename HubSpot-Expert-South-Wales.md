@@ -74,6 +74,42 @@ description: "George Murray’s HubSpot experience across five brands, covering 
 
 
 
+
+<section class="content-section">
+  <div class="section-heading">
+    <p class="eyebrow">Related insights</p>
+    <h2>Ideas behind effective HubSpot operations.</h2>
+    <p>These articles explore the wider operating principles behind CRM ownership, connected platforms, campaign orchestration and multi-brand delivery.</p>
+  </div>
+  <div class="cards insights-grid">
+    <article class="card">
+      <p class="kicker">Multi-brand CRM operations</p>
+      <h3><a href="{{ '/insights/multi-brand-marketing-operations-operating-model/' | relative_url }}">Building a Marketing Operations Model Across Multiple Brands</a></h3>
+      <p>Shared CRM standards, brand flexibility, lifecycle processes and clear platform ownership across a multi-brand organisation.</p>
+      <p class="section-cta"><a href="{{ '/insights/multi-brand-marketing-operations-operating-model/' | relative_url }}">Read article ↗</a></p>
+    </article>
+    <article class="card">
+      <p class="kicker">HubSpot and AI orchestration</p>
+      <h3><a href="{{ '/insights/marketing-automation-to-marketing-orchestration/' | relative_url }}">From Marketing Automation to Marketing Orchestration</a></h3>
+      <p>How a Claude and HubSpot-connected workflow can support campaign preparation while keeping marketer review in the process.</p>
+      <p class="section-cta"><a href="{{ '/insights/marketing-automation-to-marketing-orchestration/' | relative_url }}">Read article ↗</a></p>
+    </article>
+    <article class="card">
+      <p class="kicker">CRM architecture</p>
+      <h3><a href="{{ '/insights/beyond-the-crm-martech-architecture-operating-model/' | relative_url }}">Beyond the CRM: Why MarTech Architecture Is Really an Operating Model</a></h3>
+      <p>Why platform integration, data ownership, governance and business processes matter as much as the CRM itself.</p>
+      <p class="section-cta"><a href="{{ '/insights/beyond-the-crm-martech-architecture-operating-model/' | relative_url }}">Read article ↗</a></p>
+    </article>
+    <article class="card">
+      <p class="kicker">Connected platforms and MCP</p>
+      <h3><a href="{{ '/insights/headless-marketing-interface-independent/' | relative_url }}">Headless Marketing: Why the Future of MarTech May Be Interface-Independent</a></h3>
+      <p>How connected tools and AI assistants change the way people interact with marketing platforms, without removing the need for governance.</p>
+      <p class="section-cta"><a href="{{ '/insights/headless-marketing-interface-independent/' | relative_url }}">Read article ↗</a></p>
+    </article>
+  </div>
+  <p class="section-cta"><a href="{{ '/insights/' | relative_url }}">Browse all Insights and filter by expertise area ↗</a></p>
+</section>
+
 <section class="content-section"><div class="section-heading"><p class="eyebrow">HubSpot expertise · FAQs</p><h2>Common questions.</h2></div><div class="prose">
 <h3>What HubSpot experience do you have?</h3><p>I have led HubSpot operations across five brands, including CRM and lifecycle management, marketing automation, reporting, data quality, platform integrations and a migration from Salesforce Marketing Cloud and Pardot to HubSpot.</p>
 <h3>What HubSpot recognition have you received?</h3><p>I was a Global Top 8 finalist in HubSpot Admin Arena 2026, was selected as a HubSpot Agents in Action mentor in 2026, hold 13 HubSpot Academy certifications and have been featured by Supered.</p>
