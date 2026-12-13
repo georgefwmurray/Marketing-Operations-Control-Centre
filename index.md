@@ -5,7 +5,7 @@ description: "George Murray is a marketing operations and MarTech leader special
 ---
 
 <section class="hero">
-  <p class="eyebrow">Marketing Operations &amp; MarTech leadership · Five brands · AI-enabled transformation</p>
+  <p class="eyebrow">MarTech, AI and Marketing Operations · Five brands · Transformation</p>
   <h1>Leading multi-brand Marketing Operations and MarTech transformation.</h1>
   <h2>Setting direction, shaping technology investment and building the operating models that improve commercial performance.</h2>
   <p class="lead"><strong>Five brands supported · Day-one contact improved from 32% to 87% · 13% higher revenue from pricing-page optimisation.</strong></p>
@@ -14,7 +14,7 @@ description: "George Murray is a marketing operations and MarTech leader special
   <p class="lead">My work connects commercial planning, people leadership, MarTech strategy and AI-enabled transformation — making marketing more effective, scalable and accountable.</p>
   <div class="page-hero-identity">
     <img src="{{ '/assets/images/george-murray-profile.jpg?v=2' | relative_url }}" alt="George Murray" width="76" height="76" loading="eager" decoding="async">
-    <span><strong>George Murray</strong><small>Marketing Operations &amp; MarTech · South Wales</small></span>
+    <span><strong>George Murray</strong><small>MarTech, AI &amp; Marketing Operations · South Wales</small></span>
   </div>
   <div class="hero-meta">
     <span>Interim Head of Digital Marketing Operations · Veriforce</span>
