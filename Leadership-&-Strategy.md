@@ -7,6 +7,7 @@ layout: default
 title: "Marketing Operations Leadership & MarTech Strategy"
 seo_title: "Marketing Operations & MarTech Leadership | George Murray"
 description: "Explore George Murray’s Marketing Operations leadership: team development, MarTech strategy, portfolio decisions, commercial planning and AI-enabled transformation."
+image: /assets/images/george-murray-social-card.png
 ---
 
 <div class="page-hero">
