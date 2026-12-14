@@ -5,8 +5,19 @@ description: "Why connected MarTech depends on clear data ownership, integration
 permalink: /insights/beyond-the-crm-martech-architecture-operating-model/
 publish_date: "2026-12-11"
 datePublished: "2026-12-11"
-last_modified_at: "2026-12-13"
-dateModified: "2026-12-11"
+last_modified_at: "2026-12-14"
+dateModified: "2026-12-14"
+faq:
+  - question: "Is the CRM the centre of a MarTech architecture?"
+    answer: "The CRM is an important part of the environment, but the architecture also includes marketing automation, web platforms, analytics, telephony and other systems. Design around customer journeys and business capabilities rather than allowing one platform to dictate the whole model."
+  - question: "What should be agreed before connecting two CRM or marketing platforms?"
+    answer: "Define system and property ownership, lifecycle stages, field mappings, update rules, duplicate handling, exception processes and accountability. These decisions determine whether the integration supports the way teams actually work."
+  - question: "How can an organisation control MarTech sprawl?"
+    answer: "Audit existing capabilities and overlapping subscriptions, assess utilisation and business need, then decide what to improve, integrate, consolidate or retire. In one stack review, retiring five overlapping tools delivered £14,000 in annual savings."
+  - question: "Who should own MarTech architecture?"
+    answer: "Marketing should lead business requirements, marketing-side architecture, platform priorities and operating design. IT and engineering should partner on infrastructure, security and technical delivery, with responsibilities agreed clearly."
+  - question: "How should the value of MarTech architecture be measured?"
+    answer: "Measure the operational and commercial outcomes enabled by the architecture, such as faster lead handover, better data quality, reduced duplication, platform utilisation and direct cost savings. Distinguish measured outcomes from estimates and capacity released."
 ---
 
 <section class="page-hero">
@@ -15,7 +26,7 @@ dateModified: "2026-12-11"
   <p class="page-lead">The value of marketing technology comes from how platforms, data and people connect, not from the tools themselves. The CRM is one component of the architecture, not the architecture. Connected systems need clear data ownership, and AI agents only perform as well as the governance underneath them.</p>
   <div class="page-hero-identity"><img src="/assets/images/george-murray-profile.jpg?v=2" alt="George Murray" width="76" height="76" loading="eager" decoding="async"><span><strong>George Murray</strong><small>Marketing Operations &amp; MarTech · South Wales</small></span></div>
   <div class="hero-tags"><span>MarTech strategy</span><span>Integration</span><span>Data governance</span><span>AI operating models</span></div>
-  <p class="article-meta">Published 11 December 2026 · George Murray · Marketing Operations &amp; MarTech</p>
+  <p class="article-meta">Published 11 December 2026 · Updated 14 December 2026 · George Murray · Marketing Operations &amp; MarTech</p>
 </section>
 
 <section class="content-section prose">
@@ -137,4 +148,19 @@ dateModified: "2026-12-11"
 
 <p><strong>The architecture is the technology. The operating model is what makes it valuable.</strong></p>
 <p>Explore the wider <a href="{{ '/martech-strategy/' | relative_url }}">MarTech Strategy &amp; Architecture guide</a>, the <a href="{{ '/marketing-operations/' | relative_url }}">Marketing Operations guide</a> and my <a href="{{ '/hubspot-south-wales/' | relative_url }}">HubSpot platform experience</a>.</p>
+</section>
+
+<section class="content-section prose">
+  <h2>Beyond the CRM: common questions</h2>
+  <h3>Is the CRM the centre of a MarTech architecture?</h3>
+  <p>The CRM is an important part of the environment, but the architecture also includes marketing automation, web platforms, analytics, telephony and other systems. Design around customer journeys and business capabilities rather than allowing one platform to dictate the whole model.</p>
+  <h3>What should be agreed before connecting two CRM or marketing platforms?</h3>
+  <p>Define system and property ownership, lifecycle stages, field mappings, update rules, duplicate handling, exception processes and accountability. These decisions determine whether the integration supports the way teams actually work.</p>
+  <h3>How can an organisation control MarTech sprawl?</h3>
+  <p>Audit existing capabilities and overlapping subscriptions, assess utilisation and business need, then decide what to improve, integrate, consolidate or retire. In one stack review, retiring five overlapping tools delivered £14,000 in annual savings.</p>
+  <h3>Who should own MarTech architecture?</h3>
+  <p>Marketing should lead business requirements, marketing-side architecture, platform priorities and operating design. IT and engineering should partner on infrastructure, security and technical delivery, with responsibilities agreed clearly.</p>
+  <h3>How should the value of MarTech architecture be measured?</h3>
+  <p>Measure the operational and commercial outcomes enabled by the architecture, such as faster lead handover, better data quality, reduced duplication, platform utilisation and direct cost savings. Distinguish measured outcomes from estimates and capacity released.</p>
+  <p class="small-note">Last updated: 14 December 2026</p>
 </section>
