@@ -76,7 +76,7 @@ description: "George Murray works across MarTech strategy, AI transformation and
       <li><strong>17% revenue uplift</strong> from an abandoned-cart recovery programme.</li>
       <li><strong>12% year-on-year revenue uplift</strong> following a partner integration.</li>
       <li><strong>63% increase in lead volume and 13% higher revenue</strong> from a pricing-page optimisation test.</li>
-      <li><strong>40% reduction</strong> in lead-to-sales handover time through CRM integration.</li>
+      <li><strong>Approximately 43% faster</strong> lead-to-sales handover, reduced from seven days to four through CRM integration.</li>
     </ul>
   </div>
   <p class="section-cta"><a href="/projects/">See all results and projects ↗</a></p>
