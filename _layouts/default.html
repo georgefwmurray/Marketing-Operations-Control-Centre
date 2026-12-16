@@ -171,7 +171,14 @@
               </div>
         </details>
         <a href="{{ '/leadership/' | relative_url }}"{% if page.url == '/leadership/' %} aria-current="page"{% endif %}>Leadership</a>
-        <a href="{{ '/projects/' | relative_url }}"{% if page.url == '/projects/' or page.path contains 'Campaign & Commercial Projects/' %} aria-current="page"{% endif %}>Projects</a>
+        <details class="nav-dropdown">
+          <summary class="nav-dropdown-trigger"{% if page.url == '/projects/' or page.url == '/results/' or page.url == '/mocc/case-study/' or page.path contains 'Campaign & Commercial Projects/' %} aria-current="page"{% endif %}>Projects</summary>
+          <div class="nav-dropdown-menu">
+            <a href="{{ '/projects/' | relative_url }}"{% if page.url == '/projects/' or page.path contains 'Campaign & Commercial Projects/' %} aria-current="page"{% endif %}>Selected projects</a>
+            <a href="{{ '/results/' | relative_url }}"{% if page.url == '/results/' %} aria-current="page"{% endif %}>Results</a>
+            <a href="{{ '/mocc/case-study/' | relative_url }}"{% if page.url == '/mocc/case-study/' %} aria-current="page"{% endif %}>MOCC case study</a>
+          </div>
+        </details>
         <a href="{{ '/insights/' | relative_url }}"{% if page.url == '/insights/' or page.path contains 'articles/' %} aria-current="page"{% endif %}>Insights</a>
         <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
         <a href="https://www.linkedin.com/in/georgefwmurray/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
