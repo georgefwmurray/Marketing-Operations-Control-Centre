@@ -17,8 +17,8 @@ description: "George Murray works across MarTech strategy, AI transformation and
     <span><strong>George Murray</strong><small>MarTech, AI &amp; Marketing Operations · South Wales</small></span>
   </div>
   <div class="hero-meta">
-    <span>Interim Head of Digital Marketing Operations · Veriforce</span>
-    <span>South Wales, UK</span>
+    <span class="hero-meta-role">Interim Head of Digital Marketing Operations · Veriforce</span>
+    <span class="hero-meta-location">South Wales, UK</span>
   </div>
   <div class="actions">
     <a class="button primary" href="#work">Explore selected work</a>
@@ -103,6 +103,34 @@ description: "George Murray works across MarTech strategy, AI transformation and
       <div class="callout"><p>I'm interested in senior leadership opportunities in marketing operations, MarTech and AI transformation.</p></div>
     </div>
   </div>
+</section>
+
+
+<section class="section home-insights" id="insights">
+  <p class="eyebrow">Insights</p>
+  <h2>Ideas from the work, not just the theory.</h2>
+  <p class="section-intro">Recent perspectives on MarTech architecture, Marketing Operations leadership and responsible AI adoption.</p>
+  <div class="cards insights-grid">
+    <article class="card">
+      <p class="kicker">MarTech strategy · 11 December 2026</p>
+      <h3><a href="{{ '/insights/beyond-the-crm-martech-architecture-operating-model/' | relative_url }}">Beyond the CRM: Why Your MarTech Architecture Is Really an Operating Model</a></h3>
+      <p>Why connected MarTech depends on clear data ownership, integration decisions, governance and an operating model that turns technology into business value.</p>
+      <p class="section-cta"><a href="{{ '/insights/beyond-the-crm-martech-architecture-operating-model/' | relative_url }}">Read the article ↗</a></p>
+    </article>
+    <article class="card">
+      <p class="kicker">Leadership · 5 December 2026</p>
+      <h3><a href="{{ '/insights/designing-marketing-operations-function/' | relative_url }}">Designing a Marketing Operations Function: Structure, Accountability and Capability</a></h3>
+      <p>How to shape a function around business priorities, clear accountability, the right capabilities and an effective operating model.</p>
+      <p class="section-cta"><a href="{{ '/insights/designing-marketing-operations-function/' | relative_url }}">Read the article ↗</a></p>
+    </article>
+    <article class="card">
+      <p class="kicker">AI governance · 21 November 2026</p>
+      <h3><a href="{{ '/insights/human-in-the-loop-marketing-operations/' | relative_url }}">Human in the Loop: Where People Belong in AI-Enabled Marketing Operations</a></h3>
+      <p>Where human judgement belongs in AI-enabled workflows, how to design effective review and why accountability stays with people.</p>
+      <p class="section-cta"><a href="{{ '/insights/human-in-the-loop-marketing-operations/' | relative_url }}">Read the article ↗</a></p>
+    </article>
+  </div>
+  <p class="section-cta"><a href="{{ '/insights/' | relative_url }}">Explore all Insights ↗</a></p>
 </section>
 
 <section class="section" id="contact">
