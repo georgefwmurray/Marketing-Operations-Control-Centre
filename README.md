@@ -19,4 +19,4 @@ This is a public professional portfolio, not the complete internal technical doc
 
 ## Contact
 
-[Connect on LinkedIn](https://www.linkedin.com/in/georgefwmurray/) · [Email George](mailto:georgefwmurray@gmail.com)
+[Connect on LinkedIn](https://www.linkedin.com/in/georgefwmurray/) · [Email George](mailto:george@georgemurray.co.uk)
