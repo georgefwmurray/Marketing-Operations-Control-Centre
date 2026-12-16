@@ -180,6 +180,6 @@ description: "A case study in marketing operations strategy, MarTech transformat
   <div class="actions">
     <a class="button primary" href="/assets/files/George-Murray-CV.pdf">Download my CV</a>
     <a class="button secondary" href="https://www.linkedin.com/in/georgefwmurray/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
-    <a class="button secondary" href="mailto:georgefwmurray@gmail.com">Email me</a>
+    <a class="button secondary" href="mailto:george@georgemurray.co.uk">Email me</a>
   </div>
 </section>
