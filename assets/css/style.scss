@@ -810,3 +810,30 @@ h3 { font-size:1.2rem; margin:0 0 .6rem; }
 @media (prefers-reduced-motion:reduce) {
   .insights-pillar-links a { transition:none; }
 }
+
+
+/* Homepage hero metadata: keep role and location visually distinct. */
+.hero-meta {
+  align-items:baseline;
+  column-gap:1.1rem;
+  row-gap:.55rem;
+}
+.hero-meta-role {
+  padding-right:1.35rem;
+  border-right:1px solid var(--line);
+  font-weight:600;
+  color:var(--ink);
+}
+.hero-meta-location::before {
+  margin-right:.55rem;
+}
+@media(max-width:560px) {
+  .hero-meta { align-items:flex-start; flex-direction:column; gap:.55rem; }
+  .hero-meta-role { padding-right:0; border-right:0; }
+  .hero-meta-location::before { margin-right:.65rem; }
+}
+
+/* Homepage editorial cards reuse the established Insights card treatment. */
+.home-insights .insights-grid .card { min-height:100%; }
+.home-insights .insights-grid .card h3 a { color:var(--ink); text-decoration:none; }
+.home-insights .insights-grid .card h3 a:hover { color:var(--accent); }
