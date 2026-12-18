@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "From Marketing Operations Delivery to Strategic Ownership | George Murray"
+title: "Marketing Operations: From Delivery to Strategic Ownership | George Murray"
 description: "How a marketing operations leader turns commercial priorities into direction, investment decisions and measurable performance."
 permalink: /insights/marketing-operations-strategic-ownership/
 publish_date: "2026-10-03"
