@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "What Does a High-Performing Marketing Operations Function Actually Look Like? | George Murray"
-description: "A practical framework for assessing Marketing Operations performance: strategic alignment, commercial insight, technology value, team capability and accountable AI."
+title: "What High-Performing Marketing Operations Looks Like | George Murray"
+description: "Assess Marketing Operations performance across strategic alignment, commercial insight, MarTech value, team capability and accountable AI."
 permalink: /insights/high-performing-marketing-operations-function/
 publish_date: "2026-10-31"
 datePublished: "2026-10-31"
