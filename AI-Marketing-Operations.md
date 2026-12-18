@@ -2,9 +2,9 @@
 last_modified_at: "2026-12-13"
 layout: default
 permalink: /ai-marketing-operations/
-title: "AI in Marketing Operations | Strategy, Orchestration & Governance"
-seo_title: "AI in Marketing Operations | Strategy, Orchestration & Governance"
-description: "AI strategy for marketing: Claude, HubSpot MCP, governed agents, human oversight and measurable operational value."
+title: "AI in Marketing Operations | George Murray"
+seo_title: "AI in Marketing Operations | George Murray"
+description: "Explore practical AI in Marketing Operations: agent workflows, automation, governance, human oversight and measurable business value."
 faq:
   - question: "What is AI orchestration in Marketing Operations?"
     answer: "AI orchestration coordinates people, agents, automation, data and platforms around an end-to-end business process, with defined ownership and human decision points."
