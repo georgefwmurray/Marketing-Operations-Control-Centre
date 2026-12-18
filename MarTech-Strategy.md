@@ -4,7 +4,7 @@ layout: default
 permalink: /martech-strategy/
 title: "MarTech Strategy & Architecture | George Murray"
 seo_title: "MarTech Strategy & Architecture | George Murray"
-description: "MarTech strategy for connected CRM, integrations, data governance, technology roadmaps and measurable business value."
+description: "Plan a connected MarTech stack with clear CRM ownership, integrations, data governance and a technology roadmap tied to business value."
 faq:
   - question: "What is MarTech strategy?"
     answer: "MarTech strategy defines the platforms, data, integrations, governance and operating responsibilities needed to support marketing and customer capabilities. It starts with business requirements, not a software shopping list."
