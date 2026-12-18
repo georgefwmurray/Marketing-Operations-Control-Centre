@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Designing a Marketing Operations Function: Structure, Accountability and Capability | George Murray"
-description: "A practical framework for designing a Marketing Operations function: assess business needs, choose an operating model, define accountability and build the capabilities required."
+title: "Designing a Marketing Operations Function | George Murray"
+description: "A practical guide to Marketing Operations function design, team structure, accountability, operating models and the capabilities needed to scale."
 permalink: /insights/designing-marketing-operations-function/
 publish_date: "2026-12-05"
 datePublished: "2026-12-05"
