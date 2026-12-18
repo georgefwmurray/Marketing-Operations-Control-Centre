@@ -1,8 +1,8 @@
 ---
 layout: default
 title: "About"
-seo_title: "About George Murray | MarTech, AI & Marketing Operations Leader, South Wales"
-description: "Meet George Murray, a MarTech and AI leader working across CRM strategy, connected platforms and multi-brand Marketing Operations."
+seo_title: "About George Murray | MarTech & Operations Leader"
+description: "Meet George Murray, a Marketing Operations and MarTech leader in South Wales, specialising in multi-brand teams, CRM strategy and AI-enabled change."
 permalink: /about/
 ---
 
