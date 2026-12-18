@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "MarTech, AI & Marketing Operations | George Murray"
-description: "George Murray works across MarTech strategy, AI transformation and Marketing Operations, with experience in HubSpot, CRM and multi-brand change."
+title: "MarTech & Marketing Operations Leader | George Murray"
+description: "Marketing Operations and MarTech leader across five brands. Explore CRM strategy, AI transformation, team leadership and measurable commercial results."
 ---
 
 <section class="hero">
