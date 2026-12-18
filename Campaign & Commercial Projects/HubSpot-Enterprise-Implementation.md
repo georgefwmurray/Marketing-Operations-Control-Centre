@@ -3,9 +3,9 @@ permalink: /projects/hubspot-enterprise-implementation/
 redirect_from:
   - "/Campaign%20&%20Commercial%20Projects/HubSpot-Enterprise-Implementation.html"
   - "/Campaign%20%26%20Commercial%20Projects/HubSpot-Enterprise-Implementation.html"
-title: "HubSpot Enterprise Implementation: 125 per cent MQL Growth"
+title: "HubSpot Enterprise Implementation | 125% MQL Growth"
 seo_title: "HubSpot Enterprise Implementation | 125% MQL Growth"
-description: "Six-month HubSpot Enterprise implementation replacing a legacy CRM at Collett’s Mountain Holidays. Led platform design, migration and adoption; MQLs grew 125% year on year."
+description: "How a six-month HubSpot Enterprise implementation replaced a legacy CRM at Collett’s Mountain Holidays and helped grow marketing-qualified leads by 125% year on year."
 ---
 
 ## The challenge
