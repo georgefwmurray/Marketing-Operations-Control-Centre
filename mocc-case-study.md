@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Marketing Operations Control Centre: From Operating Model to AI Transformation | George Murray"
-description: "How I proposed and led a six-layer Marketing Operations Control Centre, connecting people, process, technology, data and AI governance across a five-brand Marketing organisation."
+title: "Marketing Operations Control Centre Case Study | George Murray"
+description: "How a six-layer Marketing Operations Control Centre connects teams, processes, data and AI governance across a five-brand marketing organisation."
 permalink: /mocc/case-study/
 ---
 
