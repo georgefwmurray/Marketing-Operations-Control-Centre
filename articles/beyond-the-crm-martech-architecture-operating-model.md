@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Beyond the CRM: Why Your MarTech Architecture Is Really an Operating Model | George Murray"
-description: "Why connected MarTech depends on clear data ownership, integration decisions, governance and an operating model that turns technology into business value."
+title: "Beyond the CRM: MarTech Architecture & Operating Model | George Murray"
+description: "Why MarTech architecture needs clear data ownership, integration decisions and governance to turn connected technology into business value."
 permalink: /insights/beyond-the-crm-martech-architecture-operating-model/
 publish_date: "2026-12-11"
 datePublished: "2026-12-11"
