@@ -5,8 +5,8 @@ redirect_from:
   - "/Leadership-%26-Strategy.html"
 layout: default
 title: "Marketing Operations Leadership & MarTech Strategy"
-seo_title: "Marketing Operations & MarTech Leadership | George Murray"
-description: "Explore George Murray’s Marketing Operations leadership: team development, MarTech strategy, portfolio decisions, commercial planning and AI-enabled transformation."
+seo_title: "Marketing Operations & MarTech Leader | George Murray"
+description: "Explore Marketing Operations leadership, team development, MarTech investment, commercial planning and responsible AI transformation."
 image: /assets/images/george-murray-social-card.png
 ---
 
