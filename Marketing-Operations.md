@@ -2,9 +2,9 @@
 last_modified_at: "2026-12-13"
 layout: default
 permalink: /marketing-operations/
-title: "Marketing Operations: Strategy, Leadership & Operating Models | George Murray"
-seo_title: "Marketing Operations: Strategy, Leadership & Operating Models"
-description: "Marketing Operations strategy: function design, team leadership, operating models, MarTech and performance measurement."
+title: "Marketing Operations Leadership & Strategy | George Murray"
+seo_title: "Marketing Operations Leadership | George Murray"
+description: "How to build and lead Marketing Operations: function design, team structure, MarTech ownership, governance and commercial performance."
 faq:
   - question: "What does Marketing Operations do?"
     answer: "Marketing Operations connects commercial priorities to the people, processes, data, technology and governance needed to deliver effective marketing and improve performance."
