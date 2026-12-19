@@ -57,7 +57,17 @@ description: "HubSpot 2027 Customer Advisory Board selectee and Global Top 8 Adm
 </section>
 
 
-<section class="content-section">
+<style>
+  #hubspot-recognition .credential-grid > .credential-card:nth-child(odd) {
+    background: #e6eeea;
+    border-color: #b6ccc5;
+  }
+  #hubspot-recognition .credential-grid > .credential-card:nth-child(even) {
+    background: #ffffff;
+    border-color: #d8e0dc;
+  }
+</style>
+<section class="content-section" id="hubspot-recognition">
   <div class="section-heading"><p class="eyebrow">Credentials and recognition</p><h2>Platform knowledge recognised by the HubSpot community.</h2><p>Formal learning and industry recognition sit alongside hands-on platform ownership and team leadership.</p></div>
   <div class="credential-grid">
     <article class="credential-card credential-card--featured"><div class="credential-mark credential-mark--hubspot-agents"><img src="/assets/images/hubspot-logo.svg" alt="HubSpot logo" loading="lazy"></div><div><span class="credential-type">Selected by HubSpot · 2027</span><h3>2027 Customer Advisory Board</h3><p>Selected as one of 60 customer advisors for HubSpot’s 2027 Customer Advisory Board, contributing a customer perspective as HubSpot explores business transformation in the AI era.</p></div></article>
